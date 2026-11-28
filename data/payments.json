@@ -25757,18 +25757,19 @@
     "customerName": "Blessing emele",
     "email": "blessingemele39@gmail.com",
     "phone": "09040245422",
-    "passwordHash": "scrypt$39eba46f3ba845f4bb6c282d37a0061f$9aa21543149c280af1f14012f4704c284109e946382b699e060e5506a34b1fd6a485bcd9f8377658b7fa7a3c94b8dec7988d6e5f3231ef6fcc69adbff481d5c9",
+    "passwordHash": null,
     "amount": 3700,
     "amountKobo": 370000,
     "method": "paga",
     "provider": "movantra",
     "reference": "rc_1795890617582_9760dcf2ca",
-    "status": "pending",
+    "status": "approved",
     "statusTokenHash": "ff4368f8f1fc3787052fb1d29d871c37ce049e040c78665ed20b5ff8d4d99cde",
     "activation": true,
     "createdAt": "2026-11-28T18:30:18.461Z",
-    "processedAt": null,
-    "activationExpiresAt": "2026-11-28T19:20:18.461Z"
+    "processedAt": "2026-11-28T18:37:33.050Z",
+    "activationExpiresAt": "2026-11-28T19:20:18.461Z",
+    "approvalSource": "movantra_webhook"
   },
   {
     "id": "PAY-RIDELESSCHAT-BFFDB60DB926EE4E",
