@@ -29236,5 +29236,23 @@
     "createdAt": "2026-11-28T23:29:40.752Z",
     "processedAt": null,
     "activationExpiresAt": "2026-11-29T00:19:40.752Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-1C98BD465E22744C",
+    "customerName": "Abdullahi maryam",
+    "email": "abdullahimariam934@gmail.com",
+    "phone": "09129135931",
+    "passwordHash": "scrypt$bd345cef04684664945c88431a24e979$82641a72cad05d2d1537bf38236a190e8d8c3fcfe874cd7baabc0973650239e983a053876d68a322580ffdcaecf8d1f269ebc1f3de3a76cdd9828e73202e3092",
+    "amount": 5200,
+    "amountKobo": 520000,
+    "method": "paga",
+    "provider": "movantra",
+    "reference": "rc_1795909083030_9efb47ae91",
+    "status": "pending",
+    "statusTokenHash": "0ad3eeabc8b02ecaf57eaaaf90466f0c2033d7e2c5a55de45fbff824ee602f14",
+    "activation": true,
+    "createdAt": "2026-11-28T23:38:04.215Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-11-29T00:28:04.215Z"
   }
 ]
