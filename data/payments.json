@@ -26721,18 +26721,19 @@
     "customerName": "Esther victory goodluck",
     "email": "estherwillianwillianssj@gmail.com",
     "phone": "07083829218",
-    "passwordHash": "scrypt$e3f2bad83c22079bde523d3c86c4dd0a$c95a383ff3503595be06878b6a561809b65936a378c1263182189101c70c475ba46ce23acc7f905683acf5e9f9f592e3884836ea9bf9ea20b64f452dec312b77",
+    "passwordHash": null,
     "amount": 3700,
     "amountKobo": 370000,
     "method": "paga",
     "provider": "movantra",
     "reference": "rc_1795892335817_cd417c4145",
-    "status": "pending",
+    "status": "approved",
     "statusTokenHash": "3b5b8b18a864a2bd07fdd4722ebceed73cdb6cfb749884be86ac0256b0d1be5e",
     "activation": true,
     "createdAt": "2026-11-28T18:58:56.861Z",
-    "processedAt": null,
-    "activationExpiresAt": "2026-11-28T19:48:56.861Z"
+    "processedAt": "2026-11-28T19:02:04.653Z",
+    "activationExpiresAt": "2026-11-28T19:48:56.861Z",
+    "approvalSource": "movantra_webhook"
   },
   {
     "id": "PAY-RIDELESSCHAT-58FCCAE4B0088375",
