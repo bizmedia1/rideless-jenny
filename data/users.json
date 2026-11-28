@@ -3276,5 +3276,16 @@
     "paymentId": "PAY-RIDELESSCHAT-17DD70BB9C8326EC",
     "createdAt": "2026-11-28T19:57:44.012Z",
     "activatedAt": "2026-11-28T19:57:44.012Z"
+  },
+  {
+    "id": "RC-USER-13D24341022FA48E",
+    "fullName": "Chigozie Collins Okwudili",
+    "email": "chigoziecollins957@gmail.com",
+    "phone": "08117695762",
+    "passwordHash": "scrypt$f1633c7d6b94cf5deb0aed7d9628b4cc$f68c38db6c5b5843a18ef4cd434cc02f355ad09e505012ab6850e1f8ae5d3bf1d60f164101e051e6c947bdf4230b712f498dad12738ae3bdbb3d96aa0fb3b1c1",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-4B1BEF0BD225D06A",
+    "createdAt": "2026-11-28T20:02:56.827Z",
+    "activatedAt": "2026-11-28T20:02:56.827Z"
   }
 ]
