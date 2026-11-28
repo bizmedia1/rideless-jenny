@@ -2990,5 +2990,16 @@
     "paymentId": "PAY-RIDELESSCHAT-76CF6BB42BC4118A",
     "createdAt": "2026-11-28T17:18:38.275Z",
     "activatedAt": "2026-11-28T17:18:38.275Z"
+  },
+  {
+    "id": "RC-USER-1439CDEB2B5B5BE1",
+    "fullName": "Divine favor",
+    "email": "udehdivineifechukwu@gmail.com",
+    "phone": "07025726771",
+    "passwordHash": "scrypt$4a298e51045b68ea4184f56122de6409$d90c3bcc838a88b7d615b9c848d6867b3af38a107f34f272283b52f9248939655e89e13c3dd9a95660343ea015b5c3f3393816c736674aa2735c186135f047c0",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-F6035FFBE13DDC7E",
+    "createdAt": "2026-11-28T17:19:27.845Z",
+    "activatedAt": "2026-11-28T17:19:27.845Z"
   }
 ]
