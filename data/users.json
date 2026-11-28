@@ -3122,5 +3122,16 @@
     "paymentId": "PAY-RIDELESSCHAT-02B8B5791A05EC7D",
     "createdAt": "2026-11-28T18:34:24.460Z",
     "activatedAt": "2026-11-28T18:34:24.460Z"
+  },
+  {
+    "id": "RC-USER-38C3F361C9B1C54D",
+    "fullName": "Olorunfemiomotolani",
+    "email": "olorunfemiomotolani01@gmail.com",
+    "phone": "08130732871",
+    "passwordHash": "scrypt$083261b61fcbed00a7da865d7c7120a7$5f4b37fca103cbc6fec4055b148555cd3c80e1344578b9a8ea4b284e450c6de8611bbb0a1207440f80ae77eafd067ab9c0cdfd728c86e09905bea08b6759aefe",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-239CEF0469348E8B",
+    "createdAt": "2026-11-28T18:35:29.059Z",
+    "activatedAt": "2026-11-28T18:35:29.059Z"
   }
 ]
