@@ -3243,5 +3243,16 @@
     "paymentId": "PAY-RIDELESSCHAT-F545DAF3DC3A8B21",
     "createdAt": "2026-11-28T19:34:03.330Z",
     "activatedAt": "2026-11-28T19:34:03.330Z"
+  },
+  {
+    "id": "RC-USER-745CBB007533B6C1",
+    "fullName": "Claire",
+    "email": "c.emmanuelate@gmail.com",
+    "phone": "08147555566",
+    "passwordHash": "scrypt$0ac6d5dce980b7cb88dfae21260449bb$db7b24f3ad79a2daa8c55371c8433415403265de9c76bd399c7886c65544586b1283b99aad85221cdd16cb741b45bde1a1072b88484130e538313cbffabe55cf",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-2B6A528C88863960",
+    "createdAt": "2026-11-28T19:40:02.437Z",
+    "activatedAt": "2026-11-28T19:40:02.437Z"
   }
 ]
