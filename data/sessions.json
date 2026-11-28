@@ -1686,5 +1686,13 @@
     "paymentId": "PAY-RIDELESSCHAT-5211D29D18D44544",
     "createdAt": "2026-11-28T18:29:48.826Z",
     "expiresAt": "2026-12-28T18:29:48.826Z"
+  },
+  {
+    "id": "3c3dee95-d0a9-450f-a1ca-f4be1d19fc0c",
+    "tokenHash": "414ea1db3f0fcfe931e8ee03549a6da2261c5cf7a93cd2bb38cdeba1ec41c53c",
+    "userId": "RC-USER-EE96E755D8858E15",
+    "paymentId": "PAY-RIDELESSCHAT-2B08AABBA32698C3",
+    "createdAt": "2026-11-28T18:30:53.887Z",
+    "expiresAt": "2026-12-28T18:30:53.887Z"
   }
 ]
