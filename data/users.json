@@ -3045,5 +3045,16 @@
     "paymentId": "PAY-RIDELESSCHAT-10C81C7B911D5BAB",
     "createdAt": "2026-11-28T17:32:51.944Z",
     "activatedAt": "2026-11-28T17:32:51.944Z"
+  },
+  {
+    "id": "RC-USER-2E4D819BFC051C1B",
+    "fullName": "Osoko folasade oluwaseun",
+    "email": "osokooluwaseun194@gmail.com",
+    "phone": "09064080745",
+    "passwordHash": "scrypt$4a0e053a4363328d51b7f8b12160994e$a46c67c85c5c7c2eecb21aa8aa68bbd3edaf366924d94c5efecbc25cfc5c96ef891513124428c8e0e6e416ab82fbb3f24894a7ac1ba497e3687ecea5392ab241",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-6EB03EF74DFC99E3",
+    "createdAt": "2026-11-28T17:36:01.199Z",
+    "activatedAt": "2026-11-28T17:36:01.199Z"
   }
 ]
