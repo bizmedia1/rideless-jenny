@@ -27459,17 +27459,18 @@
     "customerName": "Prosper Ernest",
     "email": "prosperernest009@gmail.com",
     "phone": "07012335096",
-    "passwordHash": "scrypt$ff8d77f5713a1fb665339d2b94558cbb$c1d490ce91802193cd7a21a883460c5d2af65c1638bacf7834feb665580e132853cdef1d73fe2c8b8f6ced22813298dbd02bb20b9591099bfe17778a2ba2a527",
+    "passwordHash": null,
     "amount": 3700,
     "amountKobo": 370000,
     "method": "paga",
     "provider": "movantra",
     "reference": "rc_1795894286922_eb033c68de",
-    "status": "pending",
+    "status": "approved",
     "statusTokenHash": "9d3f8dac3a79d52aaf4bc107f8d19b49f9ad22b419df6864544d583162f15a6f",
     "activation": true,
     "createdAt": "2026-11-28T19:31:28.025Z",
-    "processedAt": null,
-    "activationExpiresAt": "2026-11-28T20:21:28.025Z"
+    "processedAt": "2026-11-28T19:34:04.625Z",
+    "activationExpiresAt": "2026-11-28T20:21:28.025Z",
+    "approvalSource": "movantra_webhook"
   }
 ]
