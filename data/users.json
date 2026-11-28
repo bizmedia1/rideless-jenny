@@ -3287,5 +3287,16 @@
     "paymentId": "PAY-RIDELESSCHAT-4B1BEF0BD225D06A",
     "createdAt": "2026-11-28T20:02:56.827Z",
     "activatedAt": "2026-11-28T20:02:56.827Z"
+  },
+  {
+    "id": "RC-USER-BF71E0B7374A449C",
+    "fullName": "Justina nwosu munachiso",
+    "email": "munachir39@gmail.com",
+    "phone": "07045951679",
+    "passwordHash": "scrypt$8006a6594f914f64719dda94c8ac5c19$5ce8dbff1cb8d4704126db5bab2afd4209278ff4db719a84b1d3ba0704c2a1a43cccdf86c9acfbb817ddacd5822d82f43ef5874bd05752c224562a074d89f9be",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-F028CA71491B3679",
+    "createdAt": "2026-11-28T20:14:16.512Z",
+    "activatedAt": "2026-11-28T20:14:16.512Z"
   }
 ]
