@@ -3254,5 +3254,16 @@
     "paymentId": "PAY-RIDELESSCHAT-2B6A528C88863960",
     "createdAt": "2026-11-28T19:40:02.437Z",
     "activatedAt": "2026-11-28T19:40:02.437Z"
+  },
+  {
+    "id": "RC-USER-6E562DA14C744978",
+    "fullName": "Sarah etim echu",
+    "email": "sarahechu8@gmail.com",
+    "phone": "08101321813",
+    "passwordHash": "scrypt$8be6bf59a8abb56a181c02e2c6b27d14$f5d723777b5f7f4a1ad6729c3f46402a37397e27bddecc5b5b1e9216ff8e485b074e3992146a45425916bde31edc6592da4bf111f7e7645a711c70f5d33185a1",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-BA7A4D990C225DC5",
+    "createdAt": "2026-11-28T19:41:26.853Z",
+    "activatedAt": "2026-11-28T19:41:26.853Z"
   }
 ]
