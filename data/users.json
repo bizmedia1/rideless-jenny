@@ -3001,5 +3001,16 @@
     "paymentId": "PAY-RIDELESSCHAT-F6035FFBE13DDC7E",
     "createdAt": "2026-11-28T17:19:27.845Z",
     "activatedAt": "2026-11-28T17:19:27.845Z"
+  },
+  {
+    "id": "RC-USER-E3F07FA6B9847312",
+    "fullName": "Orji Oluomachukwu Beyonce",
+    "email": "beyonceoluoma2008@gmail.com",
+    "phone": "09162475373",
+    "passwordHash": "scrypt$4bb7013bc6169f74bf3235919c425f12$f6946dc3ee45e7dee543a8c80a45d7b4f5e38439b973fdbfb2b2977557e0861316f6f18bb60d418689dfa86be86d1b57541455531cbb91b5192c61afcd9bc622",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-4417FBE0DEE8F3CD",
+    "createdAt": "2026-11-28T17:23:55.918Z",
+    "activatedAt": "2026-11-28T17:23:55.918Z"
   }
 ]
