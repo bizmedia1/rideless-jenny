@@ -25252,5 +25252,23 @@
     "createdAt": "2026-11-28T17:35:09.443Z",
     "processedAt": null,
     "activationExpiresAt": "2026-11-28T18:25:09.443Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-0AF532F6D79E1581",
+    "customerName": "promise",
+    "email": "anthonychialuka64@gmail.com",
+    "phone": "07073680806",
+    "passwordHash": "scrypt$ba6dddc5e3d5e7882bcead12c201d5f4$7d499aa30839d037d4ef68483f3772772ebdf3861c99fc762962b21379676305f3684a92429c9043d01e779119b021af1ec97f1c342fe1548797c6520b9c5f26",
+    "amount": 5200,
+    "amountKobo": 520000,
+    "method": "paga",
+    "provider": "movantra",
+    "reference": "rc_1795887320163_f643a3b755",
+    "status": "pending",
+    "statusTokenHash": "e6a3b5b4c5cb60d57b02e2dd14e70963420dc116395fd5aefb12b4457fd277a7",
+    "activation": true,
+    "createdAt": "2026-11-28T17:35:21.427Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-11-28T18:25:21.427Z"
   }
 ]
