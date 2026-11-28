@@ -3188,5 +3188,16 @@
     "paymentId": "PAY-RIDELESSCHAT-EB2965EA0F043AEC",
     "createdAt": "2026-11-28T19:02:03.486Z",
     "activatedAt": "2026-11-28T19:02:03.486Z"
+  },
+  {
+    "id": "RC-USER-4DA56C2AADE4AE20",
+    "fullName": "Opeyemi blessing",
+    "email": "blessingopeyemi733@gmail.com",
+    "phone": "09064346025",
+    "passwordHash": "scrypt$a882aecfc4f601b2f86b5fba4c903b99$4a93ec02f90c6a3ce9d1a8f086b570badc93b5e4db0bd296dacb285f3bf3550ae2ae609b5642bd2d03e6b5e6ab6143b9f7476d5bd7c85967ae8b59abd4ce2dda",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-9B92E7A4FD70E1A7",
+    "createdAt": "2026-11-28T19:08:00.726Z",
+    "activatedAt": "2026-11-28T19:08:00.726Z"
   }
 ]
