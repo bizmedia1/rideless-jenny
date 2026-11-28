@@ -26852,5 +26852,23 @@
     "createdAt": "2026-11-28T19:06:34.598Z",
     "processedAt": null,
     "activationExpiresAt": "2026-11-28T19:56:34.598Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-CA77D94BBA3A24CE",
+    "customerName": "Okoroudo Agatha",
+    "email": "okoroudoagatha@gmail.com",
+    "phone": "09012734582",
+    "passwordHash": "scrypt$4da091c85edb5dbcd240d57e018a35c2$94dd9fbeed65dbd0893ed7b870ba5c29aab6e62e1659fe43087892e85fca8925f26e888d0d4aca1a5d5738242f7f9d6f759feaac0adacb2f3f963b3fd9a13656",
+    "amount": 5200,
+    "amountKobo": 520000,
+    "method": "paga",
+    "provider": "movantra",
+    "reference": "rc_1795892834908_2098f245da",
+    "status": "pending",
+    "statusTokenHash": "d3f37f72d211cace174788ce7cd5c0a3a6a8fc4f17e319bf8b9a919169b5caa9",
+    "activation": true,
+    "createdAt": "2026-11-28T19:07:16.063Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-11-28T19:57:16.063Z"
   }
 ]
