@@ -3012,5 +3012,16 @@
     "paymentId": "PAY-RIDELESSCHAT-4417FBE0DEE8F3CD",
     "createdAt": "2026-11-28T17:23:55.918Z",
     "activatedAt": "2026-11-28T17:23:55.918Z"
+  },
+  {
+    "id": "RC-USER-2A6C2E406280058A",
+    "fullName": "Chilota obinna",
+    "email": "chilotajohn194@gmail.com",
+    "phone": "09020554210",
+    "passwordHash": "scrypt$62b95f81a13316a69e8497cc9754f487$d1e196dce3fdc226d9fabd6e822d444a2f107988aa055e9f01345d34688fad3cedb763a4a72c3e7f8cb082edb1fe2de966ea90ea9e71c3cc17f9dc121ea29de4",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-964BDB9CF2131CD3",
+    "createdAt": "2026-11-28T17:25:48.356Z",
+    "activatedAt": "2026-11-28T17:25:48.356Z"
   }
 ]
