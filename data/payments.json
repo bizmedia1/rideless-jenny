@@ -24614,5 +24614,23 @@
     "createdAt": "2026-11-28T17:20:23.033Z",
     "processedAt": null,
     "activationExpiresAt": "2026-11-28T18:10:23.033Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-DC29D66DFB9F56A3",
+    "customerName": "chisa favour wike",
+    "email": "chisawike3@gmail.com",
+    "phone": "07085687228",
+    "passwordHash": "scrypt$731085e0ecaafe21cddbcd2f12205f70$83184c4ba996de515e7f1e525dfdaa8059d2681e57435f338944051dee26b355ebad20356d18e872cfb3270b313f20a0d2de8bd4484a2ffc234932aaa83b1ba4",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "paga",
+    "provider": "movantra",
+    "reference": "rc_1795886424328_4ec56a1263",
+    "status": "pending",
+    "statusTokenHash": "a60eaec0e5c0d34defa2af3d35b8427a427085800cd514d3d4fba760be28b5bc",
+    "activation": true,
+    "createdAt": "2026-11-28T17:20:25.170Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-11-28T18:10:25.170Z"
   }
 ]
