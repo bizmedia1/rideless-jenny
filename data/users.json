@@ -3034,5 +3034,16 @@
     "paymentId": "PAY-RIDELESSCHAT-BC0537E7EDF768F2",
     "createdAt": "2026-11-28T17:29:51.704Z",
     "activatedAt": "2026-11-28T17:29:51.704Z"
+  },
+  {
+    "id": "RC-USER-B3CF94D648A83CCA",
+    "fullName": "Queen akpobari barilule",
+    "email": "gracegenesis02@gmail.com",
+    "phone": "08020768312",
+    "passwordHash": "scrypt$71490165493135581b3e3ce42fdee2ab$f4b6941c73098357ace569ad10ab62baf9f82d12f74dbd4a969a853ec2679348a2054c12830828d88d624beaa1ff157a1ef95a881f2b94e68db8a4e4ce45a5e5",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-10C81C7B911D5BAB",
+    "createdAt": "2026-11-28T17:32:51.944Z",
+    "activatedAt": "2026-11-28T17:32:51.944Z"
   }
 ]
