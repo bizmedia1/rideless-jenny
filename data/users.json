@@ -3221,5 +3221,16 @@
     "paymentId": "PAY-RIDELESSCHAT-5A38AC9FE2406705",
     "createdAt": "2026-11-28T19:29:08.684Z",
     "activatedAt": "2026-11-28T19:29:08.684Z"
+  },
+  {
+    "id": "RC-USER-4160593701CEE99E",
+    "fullName": "Queen Dogo",
+    "email": "dogoqueen900@gmail.com",
+    "phone": "07073197816",
+    "passwordHash": "scrypt$5ccd278b2fe2cbc43a7eab2d69d67181$2b0c3730b4241983dec85d65b1f4fff52bc044f1262b8c2613ecdb1aadd9eb8f63beca4f7debbb972681ccbc26daa1d4c1b4cdb49ca08bcbf08dba65c1b4c091",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-D98CF8EF7A872D23",
+    "createdAt": "2026-11-28T19:31:17.293Z",
+    "activatedAt": "2026-11-28T19:31:17.293Z"
   }
 ]
