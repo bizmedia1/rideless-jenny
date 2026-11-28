@@ -25937,18 +25937,19 @@
     "customerName": "Blessing Ekanem",
     "email": "bekanem49@gmail.com",
     "phone": "08066305725",
-    "passwordHash": "scrypt$cde8e5251c931643613c57673e71298e$c10b9eabbf064d90b952f7dc9b572da1a59383dad9ee9a368cd93d9c319d2238f54afd4ec0a3b89d75c7cf079ca8df8b3e6e3984e1fe9d6119310d22450c13c5",
+    "passwordHash": null,
     "amount": 3700,
     "amountKobo": 370000,
     "method": "paga",
     "provider": "movantra",
     "reference": "rc_1795890798617_5376e1a938",
-    "status": "pending",
+    "status": "approved",
     "statusTokenHash": "73841e41c3d8bd29db9bd185522e5f6fe8b535c807fcccc75eb8e2cb30c7a622",
     "activation": true,
     "createdAt": "2026-11-28T18:33:19.688Z",
-    "processedAt": null,
-    "activationExpiresAt": "2026-11-28T19:23:19.688Z"
+    "processedAt": "2026-11-28T18:34:26.285Z",
+    "activationExpiresAt": "2026-11-28T19:23:19.688Z",
+    "approvalSource": "movantra_webhook"
   },
   {
     "id": "PAY-RIDELESSCHAT-1012F00BEDF56328",
