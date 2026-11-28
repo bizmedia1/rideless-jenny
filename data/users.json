@@ -3089,5 +3089,16 @@
     "paymentId": "PAY-RIDELESSCHAT-5211D29D18D44544",
     "createdAt": "2026-11-28T18:29:26.756Z",
     "activatedAt": "2026-11-28T18:29:26.756Z"
+  },
+  {
+    "id": "RC-USER-EE96E755D8858E15",
+    "fullName": "Victoria Samuel",
+    "email": "sv08144293268@gmail.com",
+    "phone": "08144354775",
+    "passwordHash": "scrypt$cd25abd55e60798fcc0998f831b0e1ea$f0b51848123618f009679697ccf422318b23005c4af8c93c18539537956e5214ce3057b8b3e185c55521e1f0df8d67c1caab084c90fc816d74cfb290f8c8d6c8",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-2B08AABBA32698C3",
+    "createdAt": "2026-11-28T18:30:48.179Z",
+    "activatedAt": "2026-11-28T18:30:48.179Z"
   }
 ]
