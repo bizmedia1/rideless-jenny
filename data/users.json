@@ -3177,5 +3177,16 @@
     "paymentId": "PAY-RIDELESSCHAT-A77754284BC22690",
     "createdAt": "2026-11-28T18:49:46.144Z",
     "activatedAt": "2026-11-28T18:49:46.144Z"
+  },
+  {
+    "id": "RC-USER-94AEDB17563E3D6F",
+    "fullName": "Esther victory goodluck",
+    "email": "estherwillianwillianssj@gmail.com",
+    "phone": "07083829218",
+    "passwordHash": "scrypt$e3f2bad83c22079bde523d3c86c4dd0a$c95a383ff3503595be06878b6a561809b65936a378c1263182189101c70c475ba46ce23acc7f905683acf5e9f9f592e3884836ea9bf9ea20b64f452dec312b77",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-EB2965EA0F043AEC",
+    "createdAt": "2026-11-28T19:02:03.486Z",
+    "activatedAt": "2026-11-28T19:02:03.486Z"
   }
 ]
