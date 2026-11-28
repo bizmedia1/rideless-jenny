@@ -3023,5 +3023,16 @@
     "paymentId": "PAY-RIDELESSCHAT-964BDB9CF2131CD3",
     "createdAt": "2026-11-28T17:25:48.356Z",
     "activatedAt": "2026-11-28T17:25:48.356Z"
+  },
+  {
+    "id": "RC-USER-2636BB7AA1060926",
+    "fullName": "Maryjane Chinaeye Madufor",
+    "email": "sundayjenny200@gmail.com",
+    "phone": "07038712843",
+    "passwordHash": "scrypt$91254bddf63f1420adf5e4f997de9659$b0c622767b60a346a34f1212484d578402ecaf9f0a971d36d28ddfd43de41d9e1bc0ff3237ad94991a131a3cc18b915e8a2391942cce27b9f3e8d7663becb335",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-BC0537E7EDF768F2",
+    "createdAt": "2026-11-28T17:29:51.704Z",
+    "activatedAt": "2026-11-28T17:29:51.704Z"
   }
 ]
