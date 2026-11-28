@@ -3056,5 +3056,16 @@
     "paymentId": "PAY-RIDELESSCHAT-6EB03EF74DFC99E3",
     "createdAt": "2026-11-28T17:36:01.199Z",
     "activatedAt": "2026-11-28T17:36:01.199Z"
+  },
+  {
+    "id": "RC-USER-2ECFF983091467F8",
+    "fullName": "Chidera marycynthia eden",
+    "email": "donziggy741@gmail.com",
+    "phone": "09023155842",
+    "passwordHash": "scrypt$ac8b24a8b2db3e07e4d93e10234fc622$99a6a1362d87e28c405f4be39db7f4c79f8d33dbf4a95b03ec4f9330869aad1a0cfd21b3e0adea9e46c4b5dea6fb2b99b6c7c07a6048db0b9489b6e296169815",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-988BA9D6244AC232",
+    "createdAt": "2026-11-28T18:28:51.662Z",
+    "activatedAt": "2026-11-28T18:28:51.662Z"
   }
 ]
