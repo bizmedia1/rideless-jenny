@@ -3199,5 +3199,16 @@
     "paymentId": "PAY-RIDELESSCHAT-9B92E7A4FD70E1A7",
     "createdAt": "2026-11-28T19:08:00.726Z",
     "activatedAt": "2026-11-28T19:08:00.726Z"
+  },
+  {
+    "id": "RC-USER-20A6A2BA61F225E8",
+    "fullName": "Obi chinyere",
+    "email": "seoesther6@gmail.com",
+    "phone": "09025821352",
+    "passwordHash": "scrypt$2b9bf6c1a622d710890b63d0426b3e5c$4a1f33bdeff4650199bddb52ac5db7d0944e864576cd43583f7bb7a88b1890b3f95bcd5bbebb58b33d6a2ab0e521758f72201ee848bcb43e79f7cd218d15b8e1",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-26EDDA627E9DD9F1",
+    "createdAt": "2026-11-28T19:25:57.629Z",
+    "activatedAt": "2026-11-28T19:25:57.629Z"
   }
 ]
