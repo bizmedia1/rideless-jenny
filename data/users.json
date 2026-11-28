@@ -3133,5 +3133,16 @@
     "paymentId": "PAY-RIDELESSCHAT-239CEF0469348E8B",
     "createdAt": "2026-11-28T18:35:29.059Z",
     "activatedAt": "2026-11-28T18:35:29.059Z"
+  },
+  {
+    "id": "RC-USER-6CB060533EEF76FB",
+    "fullName": "Blessing emele",
+    "email": "blessingemele39@gmail.com",
+    "phone": "09040245422",
+    "passwordHash": "scrypt$39eba46f3ba845f4bb6c282d37a0061f$9aa21543149c280af1f14012f4704c284109e946382b699e060e5506a34b1fd6a485bcd9f8377658b7fa7a3c94b8dec7988d6e5f3231ef6fcc69adbff481d5c9",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-159A495D0B83AA4E",
+    "createdAt": "2026-11-28T18:37:31.984Z",
+    "activatedAt": "2026-11-28T18:37:31.984Z"
   }
 ]
