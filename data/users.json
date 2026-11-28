@@ -2957,5 +2957,16 @@
     "paymentId": "PAY-RIDELESSCHAT-5672E7CD4D2A8679",
     "createdAt": "2026-11-28T17:12:46.303Z",
     "activatedAt": "2026-11-28T17:12:46.303Z"
+  },
+  {
+    "id": "RC-USER-B072B673A47243AA",
+    "fullName": "NTUI LOVE SUNDAY",
+    "email": "beautyntui4@gmail.com",
+    "phone": "08070653287",
+    "passwordHash": "scrypt$9b72ccae683b3d64a2798b1cbd823b29$46baba2b37392e0361f3c10fd3a7f98a0d00953b8ba6a29a51295993f6197990dc32afd94ef30bb9dc403398c8a84da3e7c2591d771d9ac9848a1f1e07650ce1",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-F21D127B8747088C",
+    "createdAt": "2026-11-28T17:12:58.800Z",
+    "activatedAt": "2026-11-28T17:12:58.800Z"
   }
 ]
