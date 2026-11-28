@@ -26487,5 +26487,23 @@
     "activationExpiresAt": "2026-11-28T19:38:19.435Z",
     "supersededAt": "2026-11-28T18:48:21.824Z",
     "supersededReason": "New payment amount selected"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-A77754284BC22690",
+    "customerName": "Ogwuche Theresa",
+    "email": "ogwuchetheresa2023'@gmil.com",
+    "phone": "08134612416",
+    "passwordHash": "scrypt$38e2ecbbf86cea6f1d3a31ff9d7f646f$bda6e04ecf4e0e2902d5538a44263ad3baa9f1398702899cae00b162d02b1bc47eafbe1a998dc6e746c93f01624d43de679fe3e175c22327c9920b85b7d2c832",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "paga",
+    "provider": "movantra",
+    "reference": "rc_1795891703298_fd388dc85c",
+    "status": "pending",
+    "statusTokenHash": "35f3e8a60477c95a4c658bcec6dac41c452bfedd9273ee8a5ea5507bcb14d31b",
+    "activation": true,
+    "createdAt": "2026-11-28T18:48:24.196Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-11-28T19:38:24.196Z"
   }
 ]
