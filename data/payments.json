@@ -29063,5 +29063,23 @@
     "activationExpiresAt": "2026-11-28T23:11:22.586Z",
     "supersededAt": "2026-11-28T22:22:15.734Z",
     "supersededReason": "New payment amount selected"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-2F53A754B48FFBB0",
+    "customerName": "Amaka ogwa",
+    "email": "amakaezinne61@gmail.com",
+    "phone": "08143676084",
+    "passwordHash": "scrypt$48b4ef0011493b428506f0d50009e616$4bbbb0a5d60986c9ec0fc7ed93bc8fc9ec86ab2f0df88e06eb6e312dfadc3ffd3ef59fd171eea9a8db45b586be6c7afc16c7e28b4ca929525c93c74553717e7b",
+    "amount": 5200,
+    "amountKobo": 520000,
+    "method": "paga",
+    "provider": "movantra",
+    "reference": "rc_1795904537327_4dc6f4c4c8",
+    "status": "pending",
+    "statusTokenHash": "d18b5a5f0f3125144a434e86d6d939d6a57c738f45eca4d0d0e5f9c550a86e9a",
+    "activation": true,
+    "createdAt": "2026-11-28T22:22:18.520Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-11-28T23:12:18.520Z"
   }
 ]
