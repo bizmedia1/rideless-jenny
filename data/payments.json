@@ -28909,5 +28909,23 @@
     "activationExpiresAt": "2026-11-28T22:54:04.811Z",
     "supersededAt": "2026-11-28T22:04:13.347Z",
     "supersededReason": "New payment amount selected"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-E26E433733F308B2",
+    "customerName": "Debbiecounting",
+    "email": "debbiecounting809@gmail.com",
+    "phone": "09157431512",
+    "passwordHash": "scrypt$ba508d0e69d8cd50942e35e5411e4af8$428516709cef58b979cc9bc85030d76782b07365408c5436925717d32047ef4f69c1f4874744fe064ad8320bb5270f1035affeadc08389980b44cc09d0efd35e",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "paga",
+    "provider": "movantra",
+    "reference": "rc_1795903454713_eeac7e27be",
+    "status": "pending",
+    "statusTokenHash": "64c0eabcb58e8d27c1cb18871893463bc9d48150953befa7e8e9fc2b2969d5ef",
+    "activation": true,
+    "createdAt": "2026-11-28T22:04:15.922Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-11-28T22:54:15.922Z"
   }
 ]
