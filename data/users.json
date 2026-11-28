@@ -2979,5 +2979,16 @@
     "paymentId": "PAY-RIDELESSCHAT-986B85BF9DF8AAE8",
     "createdAt": "2026-11-28T17:15:56.750Z",
     "activatedAt": "2026-11-28T17:15:56.750Z"
+  },
+  {
+    "id": "RC-USER-624C809B4ED90C07",
+    "fullName": "Ihuma Ruth",
+    "email": "ihumachidiebere05@gmail.com",
+    "phone": "07046152974",
+    "passwordHash": "scrypt$4faa802eb5d0e37d589b569c7ef0453d$a97473510ee8606d1145939c3d1e41bd9cda8f15ff081babb9f1635439c9ad16c1f0c4f11f15c343173f8cc88b791f4dcddd1138b03d041c18107e76f82d68ca",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-76CF6BB42BC4118A",
+    "createdAt": "2026-11-28T17:18:38.275Z",
+    "activatedAt": "2026-11-28T17:18:38.275Z"
   }
 ]
