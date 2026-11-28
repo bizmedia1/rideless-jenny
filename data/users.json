@@ -3265,5 +3265,16 @@
     "paymentId": "PAY-RIDELESSCHAT-BA7A4D990C225DC5",
     "createdAt": "2026-11-28T19:41:26.853Z",
     "activatedAt": "2026-11-28T19:41:26.853Z"
+  },
+  {
+    "id": "RC-USER-A5EE4049A434DBAE",
+    "fullName": "Seth mark",
+    "email": "updatesure698@gmail.com",
+    "phone": "08146404673",
+    "passwordHash": "scrypt$fd9ab57eb9c32946bd3b6b664cd4019e$0373991c13e337a7d31778f4ada1b61b212074eafbb241d7b066a36d3bf5426f22cd3c4d26ece3ecc33f2fcc289c247cc1b757c231fc2801e276c98c3681c958",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-17DD70BB9C8326EC",
+    "createdAt": "2026-11-28T19:57:44.012Z",
+    "activatedAt": "2026-11-28T19:57:44.012Z"
   }
 ]
