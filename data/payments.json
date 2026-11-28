@@ -25043,5 +25043,23 @@
     "activationExpiresAt": "2026-11-28T18:21:30.124Z",
     "supersededAt": "2026-11-28T17:31:59.549Z",
     "supersededReason": "New payment amount selected"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-7088B7D4B11D7FAA",
+    "customerName": "Mary Oku",
+    "email": "moku2947@gmail.com",
+    "phone": "08065676071",
+    "passwordHash": "scrypt$f1044a5929a1f637ada18a1bba4859e3$cd6b31e0d27e41999aea96ea13c7ea7f96dd6dc7aeefc8200c93f0b7d2ada446752e5ff5cd9205009a88f54a9a6c4bc95f5449df6b043b5cd2b32c288fa9e031",
+    "amount": 5200,
+    "amountKobo": 520000,
+    "method": "paga",
+    "provider": "movantra",
+    "reference": "rc_1795887121010_1cbd227729",
+    "status": "pending",
+    "statusTokenHash": "b265405f65782187f6a6d1a60181721159b6ea3fed380589f757fe217899c142",
+    "activation": true,
+    "createdAt": "2026-11-28T17:32:02.293Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-11-28T18:22:02.293Z"
   }
 ]
