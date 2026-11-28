@@ -3067,5 +3067,16 @@
     "paymentId": "PAY-RIDELESSCHAT-988BA9D6244AC232",
     "createdAt": "2026-11-28T18:28:51.662Z",
     "activatedAt": "2026-11-28T18:28:51.662Z"
+  },
+  {
+    "id": "RC-USER-86B905A9C2F8F2D6",
+    "fullName": "Prosper omanoye",
+    "email": "omawoyeprosper@gmail.com",
+    "phone": "08060817220",
+    "passwordHash": "scrypt$64f4c2cca44ca9cf4c224a2f8cbdf456$1cdfe1a1584882168360e62c6e6571eb15463ce27c7a8da18b03fee782c4388e46c30488b73d51f4865db87d5a6185f89838ca95fbba086c5b8a12d0e6f80a04",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-E30A07E9033AC91A",
+    "createdAt": "2026-11-28T18:29:02.714Z",
+    "activatedAt": "2026-11-28T18:29:02.714Z"
   }
 ]
