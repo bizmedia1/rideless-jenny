@@ -27588,5 +27588,23 @@
     "activationExpiresAt": "2026-11-28T20:28:12.516Z",
     "supersededAt": "2026-11-28T19:38:20.956Z",
     "supersededReason": "New payment amount selected"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-B1F73FF1F5720F83",
+    "customerName": "Precious",
+    "email": "giftchi0929@gmail.com",
+    "phone": "08087674958",
+    "passwordHash": "scrypt$5980dda226d9a5c1ea2c9bd3141384ee$fee32d88f15459e30d729798ec03906b462a54c52b31bad0c669764537771e281ff626cd846f9ddf22057ddedbedaaf71a40186c74c5903bead2915ddc629f71",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "paga",
+    "provider": "movantra",
+    "reference": "rc_1795894702334_a0dd0d5ab6",
+    "status": "pending",
+    "statusTokenHash": "bc099fb356ad16719f519abdcdd6de2ed8cc80515362179edc595daab5b8be4d",
+    "activation": true,
+    "createdAt": "2026-11-28T19:38:23.444Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-11-28T20:28:23.444Z"
   }
 ]
