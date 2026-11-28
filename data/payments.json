@@ -26389,5 +26389,23 @@
     "createdAt": "2026-11-28T18:46:18.817Z",
     "processedAt": null,
     "activationExpiresAt": "2026-11-28T19:36:18.817Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-69D747C41D8AB708",
+    "customerName": "Oluebube miracle",
+    "email": "ukamakaruth67@gmail.com",
+    "phone": "+2349045152382",
+    "passwordHash": "scrypt$1165d9b246c7348262f84c1fb31cb64d$25268f18af9de51ab62da845f71090f5ca3dd4b9d69dab462d0f285e6d13fcd9e73a8c31c4051ae823b58494c712319244d19f6c2e6b70ac936e24629d903c0e",
+    "amount": 5200,
+    "amountKobo": 520000,
+    "method": "paga",
+    "provider": "movantra",
+    "reference": "rc_1795891590464_ae39284bc6",
+    "status": "pending",
+    "statusTokenHash": "6a0e85f9a47a8c910ce0834b764c3d94e9ed398ac37499569994e0731a33fde7",
+    "activation": true,
+    "createdAt": "2026-11-28T18:46:31.750Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-11-28T19:36:31.749Z"
   }
 ]
