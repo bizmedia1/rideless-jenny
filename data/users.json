@@ -2946,5 +2946,16 @@
     "paymentId": "PAY-RIDELESSCHAT-12B725EC2B788BC8",
     "createdAt": "2026-11-28T14:23:18.398Z",
     "activatedAt": "2026-11-28T14:23:18.398Z"
+  },
+  {
+    "id": "RC-USER-CD4C8F50AC3F207A",
+    "fullName": "Eze Amarachi Praise",
+    "email": "eamarachi734@gmail.com",
+    "phone": "08160422099",
+    "passwordHash": "scrypt$2da57292dc2b945929a942c6e12a71ea$e5f76935f40abdbe863cd332d44e236ca3bc278a63a83683b15244d514d94f4fb082cf322c248ac2c52994e699c7116a6a5b32efbc962b28e2fd6f8024a39a74",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-5672E7CD4D2A8679",
+    "createdAt": "2026-11-28T17:12:46.303Z",
+    "activatedAt": "2026-11-28T17:12:46.303Z"
   }
 ]
