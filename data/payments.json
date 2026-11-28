@@ -27027,5 +27027,23 @@
     "activationExpiresAt": "2026-11-28T20:01:46.854Z",
     "supersededAt": "2026-11-28T19:11:52.688Z",
     "supersededReason": "New payment amount selected"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-56A9379F05B7C308",
+    "customerName": "Chinecherem Jecinta",
+    "email": "jecintachinecherem10@gmail.com",
+    "phone": "08167802843",
+    "passwordHash": "scrypt$aacd42fba2ecebd4f0b7a339087f1244$6869ffd3509e6d2116baaa1b6689bb5cb4d045be0ae75718ca85038344d32c6ccf5540e17ed3ad4331dc6fcb0cc52c17c5c538490b9fee0f2cd16f3c35b43943",
+    "amount": 5200,
+    "amountKobo": 520000,
+    "method": "paga",
+    "provider": "movantra",
+    "reference": "rc_1795893114239_223341de7d",
+    "status": "pending",
+    "statusTokenHash": "1573eea8ef360505d074e9cc377e45344409499860ade640991a22468ed2d43d",
+    "activation": true,
+    "createdAt": "2026-11-28T19:11:55.239Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-11-28T20:01:55.239Z"
   }
 ]
