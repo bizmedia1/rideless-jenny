@@ -26289,5 +26289,23 @@
     "createdAt": "2026-11-28T18:43:26.133Z",
     "processedAt": null,
     "activationExpiresAt": "2026-11-28T19:33:26.132Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-DD825BAADAF5A0E1",
+    "customerName": "Favour Ujagbedion",
+    "email": "favourujagbedion@gmail.com",
+    "phone": "07055204565",
+    "passwordHash": "scrypt$0e5cb7e6cbb907b6b64e4c7bcfd1d4b1$428a2f3c3b1590bc1f7f977e403bbbbdede66456315a94522af74d7f312e231d763f262926d6b4de244ccbbe79487aff5d460dee1bfc89ae653a7fa1eec0ae76",
+    "amount": 5200,
+    "amountKobo": 520000,
+    "method": "paga",
+    "provider": "movantra",
+    "reference": "rc_1795891462130_8edc3b3ded",
+    "status": "pending",
+    "statusTokenHash": "f2d215c876ee75a77f56765aaf679002aac0411017fd9c5f3ec5a81d4a119e76",
+    "activation": true,
+    "createdAt": "2026-11-28T18:44:23.459Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-11-28T19:34:23.458Z"
   }
 ]
