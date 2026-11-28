@@ -27333,5 +27333,23 @@
     "createdAt": "2026-11-28T19:25:35.562Z",
     "processedAt": null,
     "activationExpiresAt": "2026-11-28T20:15:35.562Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-54A7CCDD9749D425",
+    "customerName": "Glory Oko katv",
+    "email": "gloryokokatv@gmail.com",
+    "phone": "09025053869",
+    "passwordHash": "scrypt$ad7d56bda707b989ec7ab61c3708c0f4$03081fe5bc1ce8d8ca1cacd632cee6e536c84bfe26ef374acf93bf6c125947aeceb08f234b581cbe560bb739660904ade6622a46882f0d71972e3f631985775c",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "paga",
+    "provider": "movantra",
+    "reference": "rc_1795893954741_e9788213b1",
+    "status": "pending",
+    "statusTokenHash": "3ffb7a91b24c35e3876cbc13ea78df0d36cc91456ed39dab5addcadc71356836",
+    "activation": true,
+    "createdAt": "2026-11-28T19:25:55.819Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-11-28T20:15:55.819Z"
   }
 ]
