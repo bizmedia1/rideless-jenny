@@ -3155,5 +3155,16 @@
     "paymentId": "PAY-RIDELESSCHAT-CA00990A66C5F79F",
     "createdAt": "2026-11-28T18:38:30.334Z",
     "activatedAt": "2026-11-28T18:38:30.334Z"
+  },
+  {
+    "id": "RC-USER-3EE5DA52D1A2B3D1",
+    "fullName": "Ejikeme Faith Chinecherem",
+    "email": "ikedichukwufaith94@gmail.com",
+    "phone": "09020923737",
+    "passwordHash": "scrypt$3ee7985736230ca4b8e5ef0ab9fc1286$4303371b0f804b9a232d71905b257e3bddec80f9cc80846cc829bcd1b4e3acfeb069e43c17a4778432929c8be13609835037fa8812c35b421efc8f8c7f7c161f",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-AFADA80D44B3B42C",
+    "createdAt": "2026-11-28T18:49:20.151Z",
+    "activatedAt": "2026-11-28T18:49:20.151Z"
   }
 ]
