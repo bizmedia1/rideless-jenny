@@ -27856,5 +27856,23 @@
     "createdAt": "2026-11-28T19:46:24.515Z",
     "processedAt": null,
     "activationExpiresAt": "2026-11-28T20:36:24.515Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-726B8D3B709144EB",
+    "customerName": "STARKZY BOY",
+    "email": "starkzyamos@gmail.com",
+    "phone": "09072297657",
+    "passwordHash": "scrypt$b1a6ecbbd7397c9b70721bbc0686e5a4$ca0aa6994f6a7a3f5952459b0975c35f7994588c4017e441ef34b68c1365986fae5dcabe1f16d6c1e0d154ee1e18487f5b59382cdef27c653c8684cf29e898a5",
+    "amount": 5200,
+    "amountKobo": 520000,
+    "method": "paga",
+    "provider": "movantra",
+    "reference": "rc_1795895215669_99aec966d2",
+    "status": "pending",
+    "statusTokenHash": "2e812bf1be83b266d8057256192cc10fc5907ed8712c1380e50569b144675c78",
+    "activation": true,
+    "createdAt": "2026-11-28T19:46:56.997Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-11-28T20:36:56.996Z"
   }
 ]
