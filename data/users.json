@@ -3232,5 +3232,16 @@
     "paymentId": "PAY-RIDELESSCHAT-D98CF8EF7A872D23",
     "createdAt": "2026-11-28T19:31:17.293Z",
     "activatedAt": "2026-11-28T19:31:17.293Z"
+  },
+  {
+    "id": "RC-USER-82A1E38795A189F3",
+    "fullName": "Prosper Ernest",
+    "email": "prosperernest009@gmail.com",
+    "phone": "07012335096",
+    "passwordHash": "scrypt$ff8d77f5713a1fb665339d2b94558cbb$c1d490ce91802193cd7a21a883460c5d2af65c1638bacf7834feb665580e132853cdef1d73fe2c8b8f6ced22813298dbd02bb20b9591099bfe17778a2ba2a527",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-F545DAF3DC3A8B21",
+    "createdAt": "2026-11-28T19:34:03.330Z",
+    "activatedAt": "2026-11-28T19:34:03.330Z"
   }
 ]
