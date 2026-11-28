@@ -25851,5 +25851,23 @@
     "createdAt": "2026-11-28T18:32:12.865Z",
     "processedAt": null,
     "activationExpiresAt": "2026-11-28T19:22:12.864Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-CE92DF40C33040CE",
+    "customerName": "Ruth Ukamaka",
+    "email": "ukamakaruth67@gmail.com",
+    "phone": "+2349045152382",
+    "passwordHash": "scrypt$db17fe25c6bb4b28ccb39f747000636c$33f4fbf02b590301217830052a5ecca3e4eea912f8a20d01bc1ba69a4670eff8f031a4c41209a2bf079d1bdf5b1fdc799fabc7157eaebb7a60fe14eb8ff15476",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "paga",
+    "provider": "movantra",
+    "reference": "rc_1795890738020_128508505a",
+    "status": "pending",
+    "statusTokenHash": "96522cfc5f9373ee6250a4556e92a7195f526bdf660c3ddb09ec21528b4cbf04",
+    "activation": true,
+    "createdAt": "2026-11-28T18:32:19.016Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-11-28T19:22:19.016Z"
   }
 ]
