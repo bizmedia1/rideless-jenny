@@ -3100,5 +3100,16 @@
     "paymentId": "PAY-RIDELESSCHAT-2B08AABBA32698C3",
     "createdAt": "2026-11-28T18:30:48.179Z",
     "activatedAt": "2026-11-28T18:30:48.179Z"
+  },
+  {
+    "id": "RC-USER-41BA975FE9BB220A",
+    "fullName": "Magareth Nwoire Abba",
+    "email": "jenniferlily520@gmail.com",
+    "phone": "0802 415 5273",
+    "passwordHash": "scrypt$6d608ea891d8c4918bc8b44644e56cd5$8632b4391a4f558a486d9d34a9541079fc924127c6a7ab332b662523e7647365a65a90783ec691990fb0d0cd64096ccc821fda1ccebd76da3a449d6a0365d784",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-ED73EBB55465873F",
+    "createdAt": "2026-11-28T18:33:53.536Z",
+    "activatedAt": "2026-11-28T18:33:53.536Z"
   }
 ]
