@@ -3166,5 +3166,16 @@
     "paymentId": "PAY-RIDELESSCHAT-AFADA80D44B3B42C",
     "createdAt": "2026-11-28T18:49:20.151Z",
     "activatedAt": "2026-11-28T18:49:20.151Z"
+  },
+  {
+    "id": "RC-USER-8907FCC3018A75E0",
+    "fullName": "Ogwuche Theresa",
+    "email": "ogwuchetheresa2023'@gmil.com",
+    "phone": "08134612416",
+    "passwordHash": "scrypt$38e2ecbbf86cea6f1d3a31ff9d7f646f$bda6e04ecf4e0e2902d5538a44263ad3baa9f1398702899cae00b162d02b1bc47eafbe1a998dc6e746c93f01624d43de679fe3e175c22327c9920b85b7d2c832",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-A77754284BC22690",
+    "createdAt": "2026-11-28T18:49:46.144Z",
+    "activatedAt": "2026-11-28T18:49:46.144Z"
   }
 ]
