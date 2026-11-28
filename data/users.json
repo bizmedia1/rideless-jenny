@@ -3111,5 +3111,16 @@
     "paymentId": "PAY-RIDELESSCHAT-ED73EBB55465873F",
     "createdAt": "2026-11-28T18:33:53.536Z",
     "activatedAt": "2026-11-28T18:33:53.536Z"
+  },
+  {
+    "id": "RC-USER-0348F1061D9593F7",
+    "fullName": "Blessing Ekanem",
+    "email": "bekanem49@gmail.com",
+    "phone": "08066305725",
+    "passwordHash": "scrypt$cde8e5251c931643613c57673e71298e$c10b9eabbf064d90b952f7dc9b572da1a59383dad9ee9a368cd93d9c319d2238f54afd4ec0a3b89d75c7cf079ca8df8b3e6e3984e1fe9d6119310d22450c13c5",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-02B8B5791A05EC7D",
+    "createdAt": "2026-11-28T18:34:24.460Z",
+    "activatedAt": "2026-11-28T18:34:24.460Z"
   }
 ]
