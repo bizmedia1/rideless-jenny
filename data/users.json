@@ -3144,5 +3144,16 @@
     "paymentId": "PAY-RIDELESSCHAT-159A495D0B83AA4E",
     "createdAt": "2026-11-28T18:37:31.984Z",
     "activatedAt": "2026-11-28T18:37:31.984Z"
+  },
+  {
+    "id": "RC-USER-6262BE62DAB5A733",
+    "fullName": "Naomi chinonye Echenum",
+    "email": "johnsonnaomy54@gamil.com",
+    "phone": "08076358985",
+    "passwordHash": "scrypt$9ecda94a94bf51ab618f53f241680fc7$ae4fe69076d9d815e66b93521cc5f1424ffdd081db791bed8cdeaadb88b304e44bd37d05d2149fc079cf749305aaac58c237bef6c3d52fd10e791bf288bfcfb2",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-CA00990A66C5F79F",
+    "createdAt": "2026-11-28T18:38:30.334Z",
+    "activatedAt": "2026-11-28T18:38:30.334Z"
   }
 ]
