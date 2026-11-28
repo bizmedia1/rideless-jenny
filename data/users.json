@@ -3298,5 +3298,16 @@
     "paymentId": "PAY-RIDELESSCHAT-F028CA71491B3679",
     "createdAt": "2026-11-28T20:14:16.512Z",
     "activatedAt": "2026-11-28T20:14:16.512Z"
+  },
+  {
+    "id": "RC-USER-D55477261215BFF7",
+    "fullName": "Blessing",
+    "email": "blessing@gmail.com",
+    "phone": "08069237145",
+    "passwordHash": "scrypt$9bdd1ed522dc08009ce353c105b598c8$cf67cebabe7c5b56ed15c4f323c5475cdf08fca157cbc384d07c4b20cb391a6ed5fd348f12cb0401a84b7643538a36c8c15c2ea0fb8ad827a9f14af5fb277534",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-084D1A8617AF3173",
+    "createdAt": "2026-11-28T22:23:54.846Z",
+    "activatedAt": "2026-11-28T22:23:54.846Z"
   }
 ]
