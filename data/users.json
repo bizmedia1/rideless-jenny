@@ -3210,5 +3210,16 @@
     "paymentId": "PAY-RIDELESSCHAT-26EDDA627E9DD9F1",
     "createdAt": "2026-11-28T19:25:57.629Z",
     "activatedAt": "2026-11-28T19:25:57.629Z"
+  },
+  {
+    "id": "RC-USER-6BCEE204D1405825",
+    "fullName": "Grace Clinton",
+    "email": "clintongrace1188@gmail.com",
+    "phone": "9127551504",
+    "passwordHash": "scrypt$a6c93d01460760692b54a32ccb5da4a9$aaf8c421965eec0fbe6f55b27db8c2bbce789f8c9425ea3c6490bc448e26a2015b76ac792f0b1b55d4cd31e27f783326a3e62dfd06bd134bbb930f2cf5eb9e05",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-5A38AC9FE2406705",
+    "createdAt": "2026-11-28T19:29:08.684Z",
+    "activatedAt": "2026-11-28T19:29:08.684Z"
   }
 ]
