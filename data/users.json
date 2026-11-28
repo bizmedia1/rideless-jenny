@@ -2968,5 +2968,16 @@
     "paymentId": "PAY-RIDELESSCHAT-F21D127B8747088C",
     "createdAt": "2026-11-28T17:12:58.800Z",
     "activatedAt": "2026-11-28T17:12:58.800Z"
+  },
+  {
+    "id": "RC-USER-7C695A4980A3F503",
+    "fullName": "Chijioke precious chiamaka",
+    "email": "cchijoke162@gmail.com",
+    "phone": "09120494529",
+    "passwordHash": "scrypt$41177c7f2cf051189e52b31dfb0fbd00$8c2f94b54fb249b8d62d46f8312bd0b8a0bf484334440732ca725288509cc46c3dad2b434cb97ae39d32105ffc7fd45c235cc051ff06b983bbbd5c500a9a676d",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-986B85BF9DF8AAE8",
+    "createdAt": "2026-11-28T17:15:56.750Z",
+    "activatedAt": "2026-11-28T17:15:56.750Z"
   }
 ]
