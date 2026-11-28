@@ -3078,5 +3078,16 @@
     "paymentId": "PAY-RIDELESSCHAT-E30A07E9033AC91A",
     "createdAt": "2026-11-28T18:29:02.714Z",
     "activatedAt": "2026-11-28T18:29:02.714Z"
+  },
+  {
+    "id": "RC-USER-88C8E8A45E1392B6",
+    "fullName": "Ojeaga Kemi",
+    "email": "kemiojeaga89@gmail.com",
+    "phone": "09129400823",
+    "passwordHash": "scrypt$11f4b4ab5aa693d6794d239e417fd5f4$9ffb45497f8c760999080db91d5ccdd1225de3ab4e8e0da27c4caac29b051e548b47e766b0568ecdf72d10b0724452f3df3a8cfb29d3798dc6a7d64a6aa69779",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-5211D29D18D44544",
+    "createdAt": "2026-11-28T18:29:26.756Z",
+    "activatedAt": "2026-11-28T18:29:26.756Z"
   }
 ]
