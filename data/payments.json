@@ -26213,12 +26213,14 @@
     "method": "paga",
     "provider": "movantra",
     "reference": "rc_1795891152212_486b43c470",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "2d5dfb87d232d3bc81e8cd8e1787d57663da99ea21aa98867f00533a1fc34a36",
     "activation": true,
     "createdAt": "2026-11-28T18:39:13.465Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-11-28T19:29:13.465Z"
+    "activationExpiresAt": "2026-11-28T19:29:13.465Z",
+    "supersededAt": "2026-11-29T11:53:23.657Z",
+    "supersededReason": "New payment amount selected"
   },
   {
     "id": "PAY-RIDELESSCHAT-5514D1E5A38FFBB1",
