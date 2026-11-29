@@ -29668,5 +29668,23 @@
     "activationExpiresAt": "2026-11-29T07:42:47.052Z",
     "supersededAt": "2026-11-29T06:54:28.647Z",
     "supersededReason": "New payment amount selected"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-E2DA35D648023CD6",
+    "customerName": "imrana alhassan",
+    "email": "imranaa7356@gmail.com",
+    "phone": "07025966161",
+    "passwordHash": "scrypt$ee1418e7293b686338c28992f1afded6$ff1335e7091bb3fa6d1890c59146bc6a892d50910c7297fb958b99af0901019f45a5a002e4de839afdb9c920ef260384deb95c5d8ab135b6f73f32030d6b65b5",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "paga",
+    "provider": "movantra",
+    "reference": "rc_1795935270028_a3d93104ef",
+    "status": "pending",
+    "statusTokenHash": "b78ad53cc67dd78dcfbd98568a4d4f079ce620f716a9da9e81da866b63d4cd91",
+    "activation": true,
+    "createdAt": "2026-11-29T06:54:31.392Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-11-29T07:44:31.392Z"
   }
 ]
