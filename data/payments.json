@@ -29514,5 +29514,23 @@
     "activationExpiresAt": "2026-11-29T07:10:05.784Z",
     "supersededAt": "2026-11-29T06:22:23.536Z",
     "supersededReason": "New payment amount selected"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-545EC1E56B89B632",
+    "customerName": "Esther Henshaw Bassey",
+    "email": "happyradop@gmail.com",
+    "phone": "08107477216",
+    "passwordHash": "scrypt$e9487b949df066df70b63bed1db79059$acda3bff0dc6f1e20bd4e6c36104bffee5210e17124315f1a2e47c7d0b2d25efb88861c9512ee0eb1a96faa123fd6f30333ecda14567bd5b987e4394922e5276",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "paga",
+    "provider": "movantra",
+    "reference": "rc_1795933344849_8fba528951",
+    "status": "pending",
+    "statusTokenHash": "1cd62adec6dee2252e9bfabec1fa2917537f60804230af369ab824327b55a0f2",
+    "activation": true,
+    "createdAt": "2026-11-29T06:22:26.030Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-11-29T07:12:26.029Z"
   }
 ]
