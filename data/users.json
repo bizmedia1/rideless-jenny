@@ -3386,5 +3386,16 @@
     "paymentId": "PAY-RIDELESSCHAT-1407FB00E1EFA8F9",
     "createdAt": "2026-11-29T08:30:04.157Z",
     "activatedAt": "2026-11-29T08:30:04.157Z"
+  },
+  {
+    "id": "RC-USER-6803B3220EA4BCF4",
+    "fullName": "Joy Oluma",
+    "email": "joyoluma696@gmail.com",
+    "phone": "09078221520",
+    "passwordHash": "scrypt$6a59173b7c17cc8d153ab3136f51998a$cb3f12b590e3facfdec861855574eb318ab54bfd409f8f2fda6a904ccbdcf1f0561e228afce68fddeb727220158c54eefc8fb7cf19d74954c90d5467b0c2cb57",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-1F0ED5ADE16FDC79",
+    "createdAt": "2026-11-29T08:47:58.927Z",
+    "activatedAt": "2026-11-29T08:47:58.927Z"
   }
 ]
