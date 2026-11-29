@@ -30682,5 +30682,23 @@
     "createdAt": "2026-11-29T10:26:20.289Z",
     "processedAt": null,
     "activationExpiresAt": "2026-11-29T11:16:20.289Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-6DBEBA5B787F655C",
+    "customerName": "Abraham versuwe Hule",
+    "email": "abrahamhule250@gmail.com",
+    "phone": "07033809497",
+    "passwordHash": "scrypt$8184837fa5f8c7a69d31279d2eb99a6c$319c84a70a9c4bd515bc6513f20e624014ae1d36f43f776749848e2a677a35fe2c83f0fdb2d4edc0c5e2c4f6339fd2ed3f0d2f586d4c09bddae0561e48f94649",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "paga",
+    "provider": "movantra",
+    "reference": "rc_1795948114895_0947336c5d",
+    "status": "pending",
+    "statusTokenHash": "d66cef17a41dd612ed38e072ea20be761be1d586c210c349780fb0cdd5dea61a",
+    "activation": true,
+    "createdAt": "2026-11-29T10:28:35.805Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-11-29T11:18:35.805Z"
   }
 ]
