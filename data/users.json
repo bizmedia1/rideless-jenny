@@ -3364,5 +3364,16 @@
     "paymentId": "PAY-RIDELESSCHAT-2DF7C4CA9ED00307",
     "createdAt": "2026-11-29T08:03:37.712Z",
     "activatedAt": "2026-11-29T08:03:37.712Z"
+  },
+  {
+    "id": "RC-USER-18CE2583A9E0E397",
+    "fullName": "glory 09060",
+    "email": "onyeadumizglory@gmail.com",
+    "phone": "09160383772",
+    "passwordHash": "scrypt$b3d9e924a9e030998ceba39708f50dce$502830f391f754b86efdd9decca5281b125ca7ac861e7d51c3c29b46fba55dbf1919eba3c130c1fad1135b5e984a887df356d537ab46e9ade3ea338c5910c729",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-BA364E4CB8CFD9EE",
+    "createdAt": "2026-11-29T08:08:31.469Z",
+    "activatedAt": "2026-11-29T08:08:31.469Z"
   }
 ]
