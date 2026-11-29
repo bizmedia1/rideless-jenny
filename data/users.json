@@ -3375,5 +3375,16 @@
     "paymentId": "PAY-RIDELESSCHAT-BA364E4CB8CFD9EE",
     "createdAt": "2026-11-29T08:08:31.469Z",
     "activatedAt": "2026-11-29T08:08:31.469Z"
+  },
+  {
+    "id": "RC-USER-2BD3FB89C468EDD1",
+    "fullName": "Bianca Divine",
+    "email": "divineobiajuru3@gmail.com",
+    "phone": "08149303548",
+    "passwordHash": "scrypt$d4178333cf1cb48d53235983ed834794$3e0e96adfa3aae83e1c19c5c709eaf898cf8e749991cadba58c64f5e644c604110aa365bba07006fa9d2c57963377c16dbac343e2b9408cf93feb6b89f23adbf",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-1407FB00E1EFA8F9",
+    "createdAt": "2026-11-29T08:30:04.157Z",
+    "activatedAt": "2026-11-29T08:30:04.157Z"
   }
 ]
