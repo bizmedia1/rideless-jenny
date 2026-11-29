@@ -30072,5 +30072,23 @@
     "activationExpiresAt": "2026-11-29T09:05:53.437Z",
     "supersededAt": "2026-11-29T08:15:57.728Z",
     "supersededReason": "New payment amount selected"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-50C8397B00E3C00B",
+    "customerName": "Godwin Amodu",
+    "email": "gamodu85@gmail.com",
+    "phone": "09127689620",
+    "passwordHash": "scrypt$03c829953f81538577b3a2dcb700e2d4$0f3c0f091b156b11729cf8ea8de518483c1325b7ef41b62427ca0acf2aa7993f0ae38bb6985791501d10f0f3ed85ed7543e79244779633afc9247875eb6672da",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "paga",
+    "provider": "movantra",
+    "reference": "rc_1795940159144_e5ed86b5a0",
+    "status": "pending",
+    "statusTokenHash": "6e13b13da99c678bf3d7da2543ce266a0caf3160537289e8c17935f82af302df",
+    "activation": true,
+    "createdAt": "2026-11-29T08:15:59.961Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-11-29T09:05:59.961Z"
   }
 ]
