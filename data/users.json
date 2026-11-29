@@ -3320,5 +3320,16 @@
     "paymentId": "PAY-RIDELESSCHAT-10486F20E808F76D",
     "createdAt": "2026-11-29T05:01:33.913Z",
     "activatedAt": "2026-11-29T05:01:33.913Z"
+  },
+  {
+    "id": "RC-USER-D83AEAD09AFF1B3B",
+    "fullName": "Alabi Comfort",
+    "email": "alabicomfort19@gmail.com",
+    "phone": "08135757458",
+    "passwordHash": "scrypt$1f71e8669b799ab636a819f43e8f691a$1c688d98d122e04007e992e071008a32c6d8d0864bf2fa31b89181f21978d8330cd48183a6408eaf996128a8d1ebf288b1a9f33565dc53e0bc942e287dbff674",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-F05F44C0CFBCC391",
+    "createdAt": "2026-11-29T06:19:27.756Z",
+    "activatedAt": "2026-11-29T06:19:27.756Z"
   }
 ]
