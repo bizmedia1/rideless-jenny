@@ -3331,5 +3331,16 @@
     "paymentId": "PAY-RIDELESSCHAT-F05F44C0CFBCC391",
     "createdAt": "2026-11-29T06:19:27.756Z",
     "activatedAt": "2026-11-29T06:19:27.756Z"
+  },
+  {
+    "id": "RC-USER-B89CEBF5B683C7B6",
+    "fullName": "Small funds",
+    "email": "smallfunds555@gmail.com",
+    "phone": "07078445584",
+    "passwordHash": "scrypt$ea5a55b8d149a92ec589361462bf147e$05c5395477d39872b3c6f1ec3bc7edcf15fc05cbdc56e838782351bcc85725ae8ba1632b0647dc250c539c24e1140dd4649055dd20b6c398415936927f86288a",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-FFD7206C6A2A1967",
+    "createdAt": "2026-11-29T07:19:27.154Z",
+    "activatedAt": "2026-11-29T07:19:27.154Z"
   }
 ]
