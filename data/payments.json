@@ -30013,5 +30013,23 @@
     "activationExpiresAt": "2026-11-29T08:57:52.703Z",
     "supersededAt": "2026-11-29T08:08:08.393Z",
     "supersededReason": "New payment amount selected"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-590EB066B982E38D",
+    "customerName": "Igwe Rose",
+    "email": "cy34567427@gmail.com",
+    "phone": "07079777399",
+    "passwordHash": "scrypt$9bfc195631465aed67d17ddfced660c5$27c37d9c742f006755d85ee25731b3a8a8b62e6c6a4ec49a8d21c434dee7494d7a25f7acbc6527e005c2d4d6bda037182b38209d6cbf7c004b3fd8f61200f6cb",
+    "amount": 5200,
+    "amountKobo": 520000,
+    "method": "paga",
+    "provider": "movantra",
+    "reference": "rc_1795939689904_69aa049e9a",
+    "status": "pending",
+    "statusTokenHash": "1f13d45e4f538dd3682095e17390518a2b2dbd2833f52398070b8becfc6f9994",
+    "activation": true,
+    "createdAt": "2026-11-29T08:08:11.053Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-11-29T08:58:11.053Z"
   }
 ]
