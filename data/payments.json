@@ -31040,5 +31040,23 @@
     "activationExpiresAt": "2026-11-29T15:21:26.442Z",
     "supersededAt": "2026-11-29T14:31:36.403Z",
     "supersededReason": "New payment amount selected"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-F8804069C3F8DF42",
+    "customerName": "Chinecherem emmanuella",
+    "email": "www.chinecherem@070.com.ng",
+    "phone": "07051448606",
+    "passwordHash": "scrypt$450a3b56c96e1971aa28b4f73df6e5be$a1c2d66fa5d9740e086766173cfbcb5d0f70aa005f7cd4c63367f891b14df5ba5a51b991380b1d4fbaaf7f7247cf60d040e8df19fb378027ba0c14ef14e4331a",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "paga",
+    "provider": "movantra",
+    "reference": "rc_1795962698316_02e790fcb4",
+    "status": "pending",
+    "statusTokenHash": "1dc015d5df5a1a4f48b0b9485af4c98e74e71351dedf658bfe5a13a7b6d07edb",
+    "activation": true,
+    "createdAt": "2026-11-29T14:31:39.208Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-11-29T15:21:39.208Z"
   }
 ]
