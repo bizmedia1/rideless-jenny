@@ -31292,5 +31292,23 @@
     "activationExpiresAt": "2026-11-29T17:06:04.767Z",
     "supersededAt": "2026-11-29T16:17:13.113Z",
     "supersededReason": "New payment amount selected"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-7A97DA31CE31BA3A",
+    "customerName": "Chigozie Nweke",
+    "email": "nchigozie463@gmail.com",
+    "phone": "08149436350",
+    "passwordHash": "scrypt$9df79edcdc1596245cee4fdcf66f2e11$9d28f236a8daad9d681e70ffc1e0e24062ac9c08f6195c3ff41e375e87b14e4478ef600d2e4f73fde6642030194fae1fde02c41a5f0b47edd28f9d28f9ad1d4b",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "paga",
+    "provider": "movantra",
+    "reference": "rc_1795969034682_1dbd2921fc",
+    "status": "pending",
+    "statusTokenHash": "d2a13607059e9ea208d71ba70d335cdfa971dc097216cde07b735254c71bab5d",
+    "activation": true,
+    "createdAt": "2026-11-29T16:17:15.667Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-11-29T17:07:15.667Z"
   }
 ]
