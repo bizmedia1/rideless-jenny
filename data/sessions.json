@@ -1883,11 +1883,10 @@
     "expiresAt": 1798564328282
   },
   {
-    "id": "8920aa74-fb33-4ec1-bb12-efe4b9e02a46",
-    "tokenHash": "2d72258ff4378b52518bb1b8f25e11e19e095add1a31c9915299f8248ca601de",
-    "userId": "RC-USER-D741E5375A1013DF",
-    "paymentId": "PAY-RIDELESSCHAT-F94C51E0199F0ACC",
-    "createdAt": "2026-11-29T18:15:24.615Z",
-    "expiresAt": "2026-12-29T18:15:24.615Z"
+    "id": "c981cda2-ada3-47e3-a3c3-4de3dfde0e8b",
+    "userId": "RC-USER-D647E397021E6A0B",
+    "tokenHash": "856ff7c79f7b8360cc8ef6692933e8bf79fa68725442298b97a055e914bd77da",
+    "createdAt": "2026-11-29T20:13:37.704Z",
+    "expiresAt": 1798575217704
   }
 ]
