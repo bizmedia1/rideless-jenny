@@ -3419,5 +3419,16 @@
     "paymentId": "PAY-RIDELESSCHAT-5C4EFB19586D857D",
     "createdAt": "2026-11-29T09:24:35.528Z",
     "activatedAt": "2026-11-29T09:24:35.528Z"
+  },
+  {
+    "id": "RC-USER-C44071386931EB64",
+    "fullName": "Musa aishat",
+    "email": "bolaamed08@gmail.com",
+    "phone": "09160928957",
+    "passwordHash": "scrypt$ed92ef184a638f3d4c46cc01c5f671c1$fb56a9306b70fe1d569cd61c9114c047d08e9e8fbb843a32447ecc166e4dad372f9bcbf09495309da6ed5bdc285c739b17fd778244874f2aea9a135cc0819eef",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-25476B15E5D9F537",
+    "createdAt": "2026-11-29T09:24:58.138Z",
+    "activatedAt": "2026-11-29T09:24:58.138Z"
   }
 ]
