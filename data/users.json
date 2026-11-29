@@ -3496,5 +3496,16 @@
     "paymentId": "PAY-RIDELESSCHAT-F94C51E0199F0ACC",
     "createdAt": "2026-11-29T18:14:51.283Z",
     "activatedAt": "2026-11-29T18:14:51.283Z"
+  },
+  {
+    "id": "RC-USER-7A2EE2891B81A1BE",
+    "fullName": "Oluwagbemiga Damilola Deborah",
+    "email": "damiloladeborah647@gmail.com",
+    "phone": "07012855994",
+    "passwordHash": "scrypt$6d2b83a9927a65c5db3f006dd8998b65$1f9aeb4cdbebe1bba2733557edbe75c06345d1d3ec96dad806a9b2c2064969c969ce79c34652119b933b47ac2823d1ad566193d228605c32b27f445f0bebe29b",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-18E07E5378EBB97C",
+    "createdAt": "2026-11-29T21:18:48.760Z",
+    "activatedAt": "2026-11-29T21:18:48.760Z"
   }
 ]
