@@ -3474,5 +3474,16 @@
     "paymentId": "PAY-RIDELESSCHAT-430D1B6551FC5DDA",
     "createdAt": "2026-11-29T10:38:08.819Z",
     "activatedAt": "2026-11-29T10:38:08.819Z"
+  },
+  {
+    "id": "RC-USER-E0D8D2792D863882",
+    "fullName": "Angela Joseph",
+    "email": "angelajos616@gmail.com",
+    "phone": "07063762886",
+    "passwordHash": "scrypt$56a010c5d45aa21d99a1742147268d6e$91eadf617367b2a264d5da1c4210d7e9a233b46a474f9cb4df8d20bd78245ef90324d805a2313197e0990fffc8718da16a02b3a6784abe580ba686adc3827889",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-9BC53E63E6A4FC40",
+    "createdAt": "2026-11-29T10:50:10.036Z",
+    "activatedAt": "2026-11-29T10:50:10.036Z"
   }
 ]
