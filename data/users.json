@@ -3342,5 +3342,16 @@
     "paymentId": "PAY-RIDELESSCHAT-FFD7206C6A2A1967",
     "createdAt": "2026-11-29T07:19:27.154Z",
     "activatedAt": "2026-11-29T07:19:27.154Z"
+  },
+  {
+    "id": "RC-USER-A1AC7BBEFA6A5A1F",
+    "fullName": "Stephanie Kings",
+    "email": "glowin4real@gmail.com",
+    "phone": "+2348085749500",
+    "passwordHash": "scrypt$b532067773f917db798aa369815838f3$cf75ffab544d14146abf3176eb261858cadc900124f45287a368c14753e24cfd4ccb754ab5a0df725cfbd2e0ac09f74c5cd1b36a5f0e3f0ba84eac4ae0ef77f4",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-3CBC9669224CF165",
+    "createdAt": "2026-11-29T07:59:45.221Z",
+    "activatedAt": "2026-11-29T07:59:45.221Z"
   }
 ]
