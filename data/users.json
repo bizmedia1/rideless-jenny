@@ -3309,5 +3309,16 @@
     "paymentId": "PAY-RIDELESSCHAT-084D1A8617AF3173",
     "createdAt": "2026-11-28T22:23:54.846Z",
     "activatedAt": "2026-11-28T22:23:54.846Z"
+  },
+  {
+    "id": "RC-USER-6627872F6964DF21",
+    "fullName": "Chukwuemeka Richard ikwegbu",
+    "email": "emmyrichy500@gmail.com",
+    "phone": "08141798527",
+    "passwordHash": "scrypt$56f4f5b8b2e9431a4625e2e092c07df9$0171dbdf56f44ba9bd1bdf20e0ac4930b3c052128e9aacc37aa34509ba3cda6ea6626eb2c10adbf19d4ce832127645540cd7cbd0438389c310484558f93990e3",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-10486F20E808F76D",
+    "createdAt": "2026-11-29T05:01:33.913Z",
+    "activatedAt": "2026-11-29T05:01:33.913Z"
   }
 ]
