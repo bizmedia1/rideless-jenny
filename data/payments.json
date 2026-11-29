@@ -31206,11 +31206,13 @@
     "method": "paga",
     "provider": "movantra",
     "reference": "rc_1795968006453_c0ab8144a3",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "673dbe7842e262ebc335d3c6fbee6cd37d61b58c6ae06de8e83c03e3f7cc9484",
     "activation": true,
     "createdAt": "2026-11-29T16:00:07.710Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-11-29T16:50:07.709Z"
+    "activationExpiresAt": "2026-11-29T16:50:07.709Z",
+    "supersededAt": "2026-11-29T16:03:38.321Z",
+    "supersededReason": "New payment amount selected"
   }
 ]
