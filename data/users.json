@@ -3485,5 +3485,16 @@
     "paymentId": "PAY-RIDELESSCHAT-9BC53E63E6A4FC40",
     "createdAt": "2026-11-29T10:50:10.036Z",
     "activatedAt": "2026-11-29T10:50:10.036Z"
+  },
+  {
+    "id": "RC-USER-D741E5375A1013DF",
+    "fullName": "Uthman mabolaje",
+    "email": "uthmanmabolaje812@gemil.com",
+    "phone": "09156580210",
+    "passwordHash": "scrypt$2b3870f271d3bd14a7905a090edbf7e9$81ec5971020f8259daf4a6309397dffec963ffcd5eeddc2992d641322af73d87e41952809f7b237ca1bd984f86bad0cea2cf5c9fe349a135e21863bb39e57d26",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-F94C51E0199F0ACC",
+    "createdAt": "2026-11-29T18:14:51.283Z",
+    "activatedAt": "2026-11-29T18:14:51.283Z"
   }
 ]
