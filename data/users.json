@@ -3408,5 +3408,16 @@
     "paymentId": "PAY-RIDELESSCHAT-EE4F5C92E03A0240",
     "createdAt": "2026-11-29T09:15:53.150Z",
     "activatedAt": "2026-11-29T09:15:53.150Z"
+  },
+  {
+    "id": "RC-USER-BE7DB8FDAD26F331",
+    "fullName": "Agbowoshe omamuzo Jessica",
+    "email": "agbowoshejessica5@gmail.com",
+    "phone": "09161194282",
+    "passwordHash": "scrypt$4b56653f11fdcc0275edae081c539d1b$b12c5a9af72645d59810be3daa5c2c031626fe1099f61ee3f2e35440707c24e1b73b6184c8eaaa6306d25b6837d29885537178d17d15b4cdd258ccf61ed2f3ee",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-5C4EFB19586D857D",
+    "createdAt": "2026-11-29T09:24:35.528Z",
+    "activatedAt": "2026-11-29T09:24:35.528Z"
   }
 ]
