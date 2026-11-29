@@ -30034,5 +30034,23 @@
     "createdAt": "2026-11-29T08:08:11.053Z",
     "processedAt": null,
     "activationExpiresAt": "2026-11-29T08:58:11.053Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-1C676906B9143862",
+    "customerName": "joy Bassey",
+    "email": "234a156d4@gmail.com",
+    "phone": "09026875859",
+    "passwordHash": "scrypt$ee72c59f51be720ceff14cd52e3d04ad$cfb0070e8a71e50cd662e5eceae7ce51c7d1579b4c5976f97aae3d6e8e00284c893fae9f4fc55d9f7a77616eec42e95ffdfe93211457f0f418de1c574cd5c009",
+    "amount": 5200,
+    "amountKobo": 520000,
+    "method": "paga",
+    "provider": "movantra",
+    "reference": "rc_1795939840198_d7c14daebf",
+    "status": "pending",
+    "statusTokenHash": "4c3810c1d69d0d174a6a56ef091bf3591105a438381e879f6665c57ece4f2084",
+    "activation": true,
+    "createdAt": "2026-11-29T08:10:41.283Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-11-29T09:00:41.283Z"
   }
 ]
