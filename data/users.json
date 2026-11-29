@@ -3441,5 +3441,16 @@
     "paymentId": "PAY-RIDELESSCHAT-4910490B64A45AA8",
     "createdAt": "2026-11-29T09:38:30.797Z",
     "activatedAt": "2026-11-29T09:38:30.797Z"
+  },
+  {
+    "id": "RC-USER-3A5AD2B2E77CD57E",
+    "fullName": "Ovie Steve",
+    "email": "oviesteve321@gmail.com",
+    "phone": "08169850665",
+    "passwordHash": "scrypt$99753e59454343cccddda795d4002507$be50d6c87d837c11f028dae9972cac29f1019500de64fc30a542305fa9367ae85eafb5b769200c3765e0f0829625b088f44ecf6bce88ea980f3269881b6b90ef",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-DA755939C21F365C",
+    "createdAt": "2026-11-29T09:48:54.279Z",
+    "activatedAt": "2026-11-29T09:48:54.279Z"
   }
 ]
