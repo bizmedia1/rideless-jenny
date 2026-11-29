@@ -31070,12 +31070,14 @@
     "method": "paga",
     "provider": "movantra",
     "reference": "rc_1795963191481_2e12342419",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "d81076de81a50c26a11fb984a5e2dc16ba23852ef53c1d4fe4aefe4a57f6b03e",
     "activation": true,
     "createdAt": "2026-11-29T14:39:52.552Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-11-29T15:29:52.552Z"
+    "activationExpiresAt": "2026-11-29T15:29:52.552Z",
+    "supersededAt": "2026-11-29T16:00:04.971Z",
+    "supersededReason": "New payment amount selected"
   },
   {
     "id": "PAY-RIDELESSCHAT-39C81692AA332267",
