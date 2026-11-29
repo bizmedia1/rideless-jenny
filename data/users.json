@@ -3452,5 +3452,16 @@
     "paymentId": "PAY-RIDELESSCHAT-DA755939C21F365C",
     "createdAt": "2026-11-29T09:48:54.279Z",
     "activatedAt": "2026-11-29T09:48:54.279Z"
+  },
+  {
+    "id": "RC-USER-C9F5115D8C5D70E4",
+    "fullName": "Alexander Olenloa King",
+    "email": "flexhis.king@gmail.com",
+    "phone": "+2347012666916",
+    "passwordHash": "scrypt$e24f31d0f8a02361f747ce6d2a2dc3fc$2b4c7a8f017b10013faaedea7c4c9d3cd8a746805c986658b16c7eb2192eab9d036c5a51220a106d1b83955d176e240f570b3bf30e89cd18ce08a1b19a002b77",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-26C34B8AB20673AF",
+    "createdAt": "2026-11-29T09:54:49.068Z",
+    "activatedAt": "2026-11-29T09:54:49.068Z"
   }
 ]
