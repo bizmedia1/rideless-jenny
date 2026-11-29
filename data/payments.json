@@ -31272,5 +31272,23 @@
     "activationExpiresAt": "2026-11-29T17:05:46.856Z",
     "supersededAt": "2026-11-29T16:16:01.960Z",
     "supersededReason": "New payment amount selected"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-7A43D158E52E2132",
+    "customerName": "Ifeyinwa",
+    "email": "nchigozie463@gmail.com",
+    "phone": "08149436350",
+    "passwordHash": "scrypt$2166d8495486c15bb7a146b342ce165d$59cacb7f6b8f9e915a37ce1143fff8283f431994abe52871d71d31ac136b2d2bfa24d7cc6ec5a3c4a8eaa3c65fe537c76f2994de81a022410bcb008bc595e5ad",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "paga",
+    "provider": "movantra",
+    "reference": "rc_1795968963727_1e437994c2",
+    "status": "pending",
+    "statusTokenHash": "abf64046c988ca76ff0b54a189e86f7db8932d278509fdd8be16dc1173b4a857",
+    "activation": true,
+    "createdAt": "2026-11-29T16:16:04.767Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-11-29T17:06:04.767Z"
   }
 ]
