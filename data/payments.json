@@ -30555,17 +30555,18 @@
     "customerName": "Alexander Olenloa King",
     "email": "flexhis.king@gmail.com",
     "phone": "+2347012666916",
-    "passwordHash": "scrypt$e24f31d0f8a02361f747ce6d2a2dc3fc$2b4c7a8f017b10013faaedea7c4c9d3cd8a746805c986658b16c7eb2192eab9d036c5a51220a106d1b83955d176e240f570b3bf30e89cd18ce08a1b19a002b77",
+    "passwordHash": null,
     "amount": 3700,
     "amountKobo": 370000,
     "method": "paga",
     "provider": "movantra",
     "reference": "rc_1795945922072_984f0f9c24",
-    "status": "pending",
+    "status": "approved",
     "statusTokenHash": "97f2f86975d179247756f263ca142ff4796b13a9f760b15a0fdcb175a5913c96",
     "activation": true,
     "createdAt": "2026-11-29T09:52:03.447Z",
-    "processedAt": null,
-    "activationExpiresAt": "2026-11-29T10:42:03.446Z"
+    "processedAt": "2026-11-29T09:54:50.578Z",
+    "activationExpiresAt": "2026-11-29T10:42:03.446Z",
+    "approvalSource": "movantra_webhook"
   }
 ]
