@@ -3353,5 +3353,16 @@
     "paymentId": "PAY-RIDELESSCHAT-3CBC9669224CF165",
     "createdAt": "2026-11-29T07:59:45.221Z",
     "activatedAt": "2026-11-29T07:59:45.221Z"
+  },
+  {
+    "id": "RC-USER-CD2EE6D0956450D6",
+    "fullName": "Esther Akpan",
+    "email": "estherakpan759@gmail.com",
+    "phone": "+2348167743657",
+    "passwordHash": "scrypt$1d3ab08b4a1adc9c3ed4b8ac9c73daa2$d5678330d590d0c9bfaa692f1a8c13bd9de973ea2b6e522b0f18c6c4b689dd8839df6caf8fb2d84f26271bc64de70df2b0299250656c0596f6ba9f0942d01189",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-2DF7C4CA9ED00307",
+    "createdAt": "2026-11-29T08:03:37.712Z",
+    "activatedAt": "2026-11-29T08:03:37.712Z"
   }
 ]
