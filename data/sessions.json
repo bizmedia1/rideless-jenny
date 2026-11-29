@@ -1806,11 +1806,10 @@
     "expiresAt": 1798528898372
   },
   {
-    "id": "25cc2fd3-4d3d-4557-a4e1-a96a2a06e7a5",
-    "tokenHash": "85b2ef9a136f757eb404f844f1f863eada06d21b00dd26d5720fa82ca4cd59d6",
-    "userId": "RC-USER-A1AC7BBEFA6A5A1F",
-    "paymentId": "PAY-RIDELESSCHAT-3CBC9669224CF165",
-    "createdAt": "2026-11-29T07:59:55.243Z",
-    "expiresAt": "2026-12-29T07:59:55.243Z"
+    "id": "f5e4384a-1556-429a-9bd0-fbc9a00ac06a",
+    "userId": "RC-USER-CD2EE6D0956450D6",
+    "tokenHash": "4c3418a4aa20aeb38470a65034d3000c9ac886a1c77f3194f31a4773a890e529",
+    "createdAt": "2026-11-29T08:04:19.511Z",
+    "expiresAt": 1798531459511
   }
 ]
