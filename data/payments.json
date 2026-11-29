@@ -31134,5 +31134,23 @@
     "createdAt": "2026-11-29T14:59:22.041Z",
     "processedAt": null,
     "activationExpiresAt": "2026-11-29T15:49:22.041Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-F3C5F8F6E50C6491",
+    "customerName": "Ajibola Shakirat",
+    "email": "ajibolashakirat07@gmail.com",
+    "phone": "07087605988",
+    "passwordHash": "scrypt$be2fbbea8666cb38cfbad40256b7fcc5$e7c16181aef8b48f5a6a52b431e3016118620aa2e951f58a2a21134a262098b3f8a5dc3ea563c25431dc1fda77adf0c52d7dd6278af124817d92dccff7065d46",
+    "amount": 5200,
+    "amountKobo": 520000,
+    "method": "paga",
+    "provider": "movantra",
+    "reference": "rc_1795964466622_8d06a2f653",
+    "status": "pending",
+    "statusTokenHash": "edcd7fcb0e2b14b5494ba6d1b51aa21b452640358ed0597c06877f6198a220f4",
+    "activation": true,
+    "createdAt": "2026-11-29T15:01:07.889Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-11-29T15:51:07.889Z"
   }
 ]
