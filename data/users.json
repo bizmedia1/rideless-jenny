@@ -3430,5 +3430,16 @@
     "paymentId": "PAY-RIDELESSCHAT-25476B15E5D9F537",
     "createdAt": "2026-11-29T09:24:58.138Z",
     "activatedAt": "2026-11-29T09:24:58.138Z"
+  },
+  {
+    "id": "RC-USER-3F79C6ED168380F6",
+    "fullName": "Ihezuo Sophia Nancy",
+    "email": "mhizsophylove@gmail.com",
+    "phone": "07067523096",
+    "passwordHash": "scrypt$b6d92f47e0bd57df9a9d96a66f54b767$7bf8c32081119a0db97580a796e3ff5c3ba64991eca2ed5b5813584e476d471b817518208dc28426507940ccdda10cfb24f4f0170482c131563b975b55a8436b",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-4910490B64A45AA8",
+    "createdAt": "2026-11-29T09:38:30.797Z",
+    "activatedAt": "2026-11-29T09:38:30.797Z"
   }
 ]
