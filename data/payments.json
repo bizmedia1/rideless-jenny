@@ -31820,5 +31820,23 @@
     "activationExpiresAt": "2026-11-30T21:15:08.628Z",
     "supersededAt": "2026-11-30T20:25:19.644Z",
     "supersededReason": "New payment amount selected"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-EDDA1E78162542F5",
+    "customerName": "Shobola Timothy",
+    "email": "shobolatimothy001@gmail.com",
+    "phone": "09073273148",
+    "passwordHash": "scrypt$b6a13d1ee669435e7824c116b8afa40d$18ead8d9c7de1858da5eb940ab8b1b66885c5f82e008d766ecf1c11d40c4848e23f7750cc07b7fc099838a92d9a88b83f71aba56b185b44be3347d1c541da5d0",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "paga",
+    "provider": "movantra",
+    "reference": "rc_1796070321178_90ea0e48b5",
+    "status": "pending",
+    "statusTokenHash": "83e884f24acb7f6cdeddfaa06e7a681fb82bba3b8a19cb5cbb56c354c7a27122",
+    "activation": true,
+    "createdAt": "2026-11-30T20:25:22.233Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-11-30T21:15:22.233Z"
   }
 ]
