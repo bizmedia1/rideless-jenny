@@ -31764,5 +31764,23 @@
     "createdAt": "2026-11-30T18:10:36.248Z",
     "processedAt": null,
     "activationExpiresAt": "2026-11-30T19:00:36.247Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-A1899FA7A88DD666",
+    "customerName": "Abiodun alabi",
+    "email": "wireabey546@gmail.com",
+    "phone": "07083412991",
+    "passwordHash": "scrypt$cf6178b026549bd4a9ffbe712532d55f$fb288e4d0fc8b5fcd0e4a127eaed5214a16c61c7811b40aa1053ae93674a7eca220bbbd72167bdedaf4c795f761ad2812555584a3cbefd6d68c8e04a84e3461b",
+    "amount": 5200,
+    "amountKobo": 520000,
+    "method": "paga",
+    "provider": "movantra",
+    "reference": "rc_1796067829972_34fcedb6ca",
+    "status": "pending",
+    "statusTokenHash": "e691c2b1736edce600ccc4a707b5a844068a9e8be820271269d0329f0dfd715c",
+    "activation": true,
+    "createdAt": "2026-11-30T19:43:50.993Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-11-30T20:33:50.993Z"
   }
 ]
