@@ -31598,5 +31598,23 @@
     "activationExpiresAt": "2026-11-30T09:05:20.926Z",
     "supersededAt": "2026-11-30T08:15:40.311Z",
     "supersededReason": "New payment amount selected"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-D90EC142E2C7A2C5",
+    "customerName": "Favour",
+    "email": "hillg7009@gmail.com",
+    "phone": "+2349127442343",
+    "passwordHash": "scrypt$092ff800be0343f3c22dae932d1eb7bb$42bc5566b4713e3e4c368e94682225b0972e01191a4e14b6f5f6d7d001cfe012d81c92f2a5d97eb06b389705d62ad513b79ab3bac95dc7f6d1aa5d4c10e57a4a",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "paga",
+    "provider": "movantra",
+    "reference": "rc_1796026541868_4aa3e5d040",
+    "status": "pending",
+    "statusTokenHash": "158e7b33aaa9107c3b4db021177e07dee4f16c114cafab76d6c007d1ffe0cec6",
+    "activation": true,
+    "createdAt": "2026-11-30T08:15:42.999Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-11-30T09:05:42.999Z"
   }
 ]
