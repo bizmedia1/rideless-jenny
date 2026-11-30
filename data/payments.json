@@ -31500,5 +31500,23 @@
     "createdAt": "2026-11-29T21:42:36.323Z",
     "processedAt": null,
     "activationExpiresAt": "2026-11-29T22:32:36.323Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-229D02254023E4DC",
+    "customerName": "Redeemer Agbenyo Kusi",
+    "email": "redeemeragbenyokusi@gmail.com",
+    "phone": "+233537763532",
+    "passwordHash": "scrypt$8eb1db7cbe867838ca1fd32fcb986c58$89edcfdf899285104b7c2466bbf13fbb8c23a34a6457f7979db34ebb82f29faec8fff5341258d9e68c440f2aaf42e9c0b262c498caea5d82be4d51b727668c70",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "paga",
+    "provider": "movantra",
+    "reference": "rc_1796007718670_bfed2f0ef1",
+    "status": "pending",
+    "statusTokenHash": "3ac67ce2134154e78cc154dfac28bb0874009342e54c67533a129fbaf73ba07d",
+    "activation": true,
+    "createdAt": "2026-11-30T03:01:59.817Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-11-30T03:51:59.816Z"
   }
 ]
