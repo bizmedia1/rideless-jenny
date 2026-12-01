@@ -32506,18 +32506,19 @@
     "customerName": "Juicy",
     "email": "divinefavour19mee@gmail.com",
     "phone": "09125289386",
-    "passwordHash": "scrypt$bd3450e6b1c1ae3ef61c72f042d29136$4e04cd627cc8b584b29d33c45055a297f82c46df719224085eb705c4bc7358cadc2355fb08f5e353714e5605142335920ece4879e35cc809af67254cb7cf6ccb",
+    "passwordHash": null,
     "amount": 3700,
     "amountKobo": 370000,
     "method": "paga",
     "provider": "movantra",
     "reference": "rc_1796156059656_448c7df4db",
-    "status": "pending",
+    "status": "approved",
     "statusTokenHash": "c74b9c6aa6d42d9dc36b71dad3d4798ed81a7eeb6821f7a51276af1ecbeac569",
     "activation": true,
     "createdAt": "2026-12-01T20:14:20.786Z",
-    "processedAt": null,
-    "activationExpiresAt": "2026-12-01T21:04:20.786Z"
+    "processedAt": "2026-12-01T20:15:53.462Z",
+    "activationExpiresAt": "2026-12-01T21:04:20.786Z",
+    "approvalSource": "movantra_webhook"
   },
   {
     "id": "PAY-RIDELESSCHAT-0E1E9BD9F7A13E3F",
