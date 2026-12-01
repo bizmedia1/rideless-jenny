@@ -3573,5 +3573,16 @@
     "paymentId": "PAY-RIDELESSCHAT-F25EA2EBD78FA838",
     "createdAt": "2026-12-01T21:59:02.509Z",
     "activatedAt": "2026-12-01T21:59:02.509Z"
+  },
+  {
+    "id": "RC-USER-2132222D951DFEE8",
+    "fullName": "Blessing Okah",
+    "email": "blessingokah815@gmail.com",
+    "phone": "08164984547",
+    "passwordHash": "scrypt$a2558f2c916b3e8d6974e28cf731a4a2$8f847ec85c70fa2cdbbb1530ed09549bb50c3b892d88fb151e1259196b9367316f8073fd183ed5d9f0a4b30cc066dc871dba94b8e2810860d0b4a7cc5dc27051",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-56333C5848BC958E",
+    "createdAt": "2026-12-01T22:19:44.746Z",
+    "activatedAt": "2026-12-01T22:19:44.746Z"
   }
 ]
