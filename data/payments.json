@@ -33167,17 +33167,18 @@
     "customerName": "Adikpe Hannah",
     "email": "hannahadikpe51@gmail.com",
     "phone": "09057102075",
-    "passwordHash": "scrypt$eb18c50931a11238fdec26b80faf7700$6d8ebfb3623a87f0e02e05ec250df0939640fe21092f9eb8d11328eac583e4de3d7171e81a774315b0c38b0f181eb6410b63d85aa034c7449e8e076ecfb62505",
+    "passwordHash": null,
     "amount": 3700,
     "amountKobo": 370000,
     "method": "paga",
     "provider": "movantra",
     "reference": "rc_1796162207624_52698e5fab",
-    "status": "pending",
+    "status": "approved",
     "statusTokenHash": "aa37b714bdb1f0c6081311946b592ad5befe3770bf4dcf9fbcf088e576729ae9",
     "activation": true,
     "createdAt": "2026-12-01T21:56:49.651Z",
-    "processedAt": null,
-    "activationExpiresAt": "2026-12-01T22:46:49.651Z"
+    "processedAt": "2026-12-01T21:59:03.718Z",
+    "activationExpiresAt": "2026-12-01T22:46:49.651Z",
+    "approvalSource": "movantra_webhook"
   }
 ]
