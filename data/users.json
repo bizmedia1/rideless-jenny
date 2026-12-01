@@ -3584,5 +3584,16 @@
     "paymentId": "PAY-RIDELESSCHAT-56333C5848BC958E",
     "createdAt": "2026-12-01T22:19:44.746Z",
     "activatedAt": "2026-12-01T22:19:44.746Z"
+  },
+  {
+    "id": "RC-USER-A723C3FF0D07D454",
+    "fullName": "Joy Saad abok",
+    "email": "abokjoy@gmail.com",
+    "phone": "08146356355",
+    "passwordHash": "scrypt$430698116579b6db055122a7addda39f$202ad8f23a7809416c0611fd5707c6c798e55fe950e8c4ae19ee832febcbf2a02ab12187e6c4893a310741303c8d391dad65f96d7bfcbb7d5fcebb5c85a3fdb9",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-A66A419B5B191E62",
+    "createdAt": "2026-12-01T22:30:55.356Z",
+    "activatedAt": "2026-12-01T22:30:55.356Z"
   }
 ]
