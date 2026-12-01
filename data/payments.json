@@ -32974,5 +32974,23 @@
     "activationExpiresAt": "2026-12-01T21:53:08.033Z",
     "supersededAt": "2026-12-01T21:03:40.890Z",
     "supersededReason": "New payment amount selected"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-D9296F8F6741BCBD",
+    "customerName": "Nsikak Sunday Udom",
+    "email": "nu2911253@gmail.com",
+    "phone": "08103375582",
+    "passwordHash": "scrypt$19d95d768137a236f07d21a11f073fde$b5947059c622139d5d9e2e08e957d0b04f279c505d659ac98d1ab9419da06f128bac22c710af5482ff585b73f5a93daf46bbd77b952ffcdc5d49f3053425ed2b",
+    "amount": 5200,
+    "amountKobo": 520000,
+    "method": "paga",
+    "provider": "movantra",
+    "reference": "rc_1796159023641_5424b2f919",
+    "status": "pending",
+    "statusTokenHash": "d2de42702fc775c9ecc7773399cdfebd17b94fb04ba5bb1c9149829f21d017e3",
+    "activation": true,
+    "createdAt": "2026-12-01T21:03:44.714Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-01T21:53:44.713Z"
   }
 ]
