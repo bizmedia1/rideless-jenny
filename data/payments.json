@@ -32672,5 +32672,23 @@
     "activationExpiresAt": "2026-12-01T21:22:02.942Z",
     "supersededAt": "2026-12-01T20:32:11.372Z",
     "supersededReason": "New payment amount selected"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-DAC7E5E42F61E770",
+    "customerName": "Gideon Chioma goodseed",
+    "email": "goodseedgideon59@gmail.com",
+    "phone": "07072878968",
+    "passwordHash": "scrypt$265ef075dd4bf0583b2abf669016eafe$8e6f2912337d7a8bea24c6c2d4a2daa3bab272e15b029c8a90a5d72a1fcae43a4fe5d02420219d55b8ce2139a0aad6d9fbdc8c1cd53dcf69410f5c7c002ca531",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "paga",
+    "provider": "movantra",
+    "reference": "rc_1796157133026_f289702e6b",
+    "status": "pending",
+    "statusTokenHash": "7ab2deb4f6623aa4a79b1cc9bc79d619a42477698875675e1e21ee7a36556256",
+    "activation": true,
+    "createdAt": "2026-12-01T20:32:14.127Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-01T21:22:14.127Z"
   }
 ]
