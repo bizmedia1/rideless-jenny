@@ -1972,5 +1972,13 @@
     "tokenHash": "c18282ee0e27544719b066e96e6e5711015c53a9463179e10716d37b6164f5aa",
     "createdAt": "2026-12-01T20:40:36.897Z",
     "expiresAt": 1798749636897
+  },
+  {
+    "id": "b1727795-c922-438b-ba5d-021d62dc472f",
+    "tokenHash": "5d331a7962ac560727cd84c058f4c2d8e754d6070a53ed5ede7cdc6aa0da9d86",
+    "userId": "RC-USER-B25DF6FF80B1DE23",
+    "paymentId": "PAY-RIDELESSCHAT-07F039A1035E7F10",
+    "createdAt": "2026-12-01T21:08:37.787Z",
+    "expiresAt": "2026-12-31T21:08:37.787Z"
   }
 ]
