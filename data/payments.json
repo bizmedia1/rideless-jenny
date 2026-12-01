@@ -32998,17 +32998,18 @@
     "customerName": "Adekunle timileyin",
     "email": "adekunleajoke701@gmail.com",
     "phone": "07072351352",
-    "passwordHash": "scrypt$df3e1a75cdb0b3184b024a453ae37daa$e8d012fcd837f08f5e31db4e2c4d483b641a305fb99de9db12591d17eb18bab4b8ce2d76ad1e2055d24e203eba7b645a0fae832659ee435b75e342e491c1eb20",
+    "passwordHash": null,
     "amount": 3700,
     "amountKobo": 370000,
     "method": "paga",
     "provider": "movantra",
     "reference": "rc_1796159140563_4254c3517d",
-    "status": "pending",
+    "status": "approved",
     "statusTokenHash": "ed5b0871006808269d61a1a0790afeaff921dab992698b264285232dc3a37e40",
     "activation": true,
     "createdAt": "2026-12-01T21:05:42.818Z",
-    "processedAt": null,
-    "activationExpiresAt": "2026-12-01T21:55:42.817Z"
+    "processedAt": "2026-12-01T21:08:28.245Z",
+    "activationExpiresAt": "2026-12-01T21:55:42.817Z",
+    "approvalSource": "movantra_webhook"
   }
 ]
