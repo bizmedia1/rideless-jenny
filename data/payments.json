@@ -32614,5 +32614,23 @@
     "activationExpiresAt": "2026-12-01T21:17:08.328Z",
     "supersededAt": "2026-12-01T20:27:48.356Z",
     "supersededReason": "New payment amount selected"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-C401655C3A24E391",
+    "customerName": "IBE EKPEREAMAKA Faustina",
+    "email": "ekpereamakaibe79@gmail.com",
+    "phone": "07039993317",
+    "passwordHash": "scrypt$18af83a3610ee1fc9031379c48c3238e$ea7ac59e77e91142839ad2fac525f9e9ec16022b0844ee268824a8fd0ee5149dc08eb7d998dc3a8b388504aff4eb03a689fd018dcc345420eb4272f7305c328c",
+    "amount": 5200,
+    "amountKobo": 520000,
+    "method": "paga",
+    "provider": "movantra",
+    "reference": "rc_1796156870264_8153e78de9",
+    "status": "pending",
+    "statusTokenHash": "89b2ddf89ec4a2ce238048735b04246e1f615387026603645d830b593390f593",
+    "activation": true,
+    "createdAt": "2026-12-01T20:27:51.504Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-01T21:17:51.503Z"
   }
 ]
