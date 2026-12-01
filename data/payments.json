@@ -33125,5 +33125,23 @@
     "activationExpiresAt": "2026-12-01T22:41:51.166Z",
     "supersededAt": "2026-12-01T21:55:50.308Z",
     "supersededReason": "New payment amount selected"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-852F76D544F9C67D",
+    "customerName": "Chinaza Gold",
+    "email": "goldchinaza631@gmail.com",
+    "phone": "07045473407",
+    "passwordHash": "scrypt$f36e4d93444d4d6910eb5de09e6464de$afe1bed991d5895ca5e03b4cf61ffdc1f029c930200fc44923bceca45b31b1bd0d6ff7e80dc64c072bec5f476d8e7b80647d2b7f3651a913bfcfd5b7694de815",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "paga",
+    "provider": "movantra",
+    "reference": "rc_1796162152066_cb848987c5",
+    "status": "pending",
+    "statusTokenHash": "e5476aa7ae906ba9633da5853d8d91c3b1729985e164b94471ba01c77481abd6",
+    "activation": true,
+    "createdAt": "2026-12-01T21:55:53.224Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-01T22:45:53.223Z"
   }
 ]
