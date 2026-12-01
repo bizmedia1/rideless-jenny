@@ -3518,5 +3518,16 @@
     "paymentId": "PAY-RIDELESSCHAT-10283F5C5FA57B7B",
     "createdAt": "2026-12-01T12:57:04.162Z",
     "activatedAt": "2026-12-01T12:57:04.163Z"
+  },
+  {
+    "id": "RC-USER-15E47C0B97F95F24",
+    "fullName": "Oluwadamilare Kuye",
+    "email": "kuyeoluwadamilare77@gmail.com",
+    "phone": "08031477858",
+    "passwordHash": "scrypt$2ce6b4491ae50440a9d92e2644cf0799$e12fc94649629c2591feb1ccd1fc0adacc49d97a0046a21388d5fb97ab3aa248d4d88cf67a7e6d068c3c53dfa02889c388dee2b2bae7f80ae10b76eb5e97c81f",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-E4C8DA786D868C7A",
+    "createdAt": "2026-12-01T13:52:32.291Z",
+    "activatedAt": "2026-12-01T13:52:32.291Z"
   }
 ]
