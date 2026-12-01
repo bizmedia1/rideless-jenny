@@ -33049,5 +33049,23 @@
     "activationExpiresAt": "2026-12-01T22:00:59.365Z",
     "supersededAt": "2026-12-01T21:11:24.776Z",
     "supersededReason": "New payment amount selected"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-406076ED440CF85D",
+    "customerName": "Uche Nkasiobi",
+    "email": "uchenkasiobi9@gmail.com",
+    "phone": "09050483458",
+    "passwordHash": "scrypt$0c7d4c1404ee548104a3e02e51176b85$e2c2886851fb11ae4435657c6c2c6acedf02bfa3ee56ae8979189a85352b1aa97f78bdfe9d7bcb2645b2544ef33fbcb695ada81b9840f9fbe0afd46eed6a08e8",
+    "amount": 5200,
+    "amountKobo": 520000,
+    "method": "paga",
+    "provider": "movantra",
+    "reference": "rc_1796159486833_e8b76cb8bb",
+    "status": "pending",
+    "statusTokenHash": "6093f094cc36136861d68541c431a7a7d52f452b26cc74296c068e08b8aa5d80",
+    "activation": true,
+    "createdAt": "2026-12-01T21:11:28.084Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-01T22:01:28.083Z"
   }
 ]
