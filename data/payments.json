@@ -32444,5 +32444,23 @@
     "activationExpiresAt": "2026-12-01T20:49:03.552Z",
     "supersededAt": "2026-12-01T20:02:57.040Z",
     "supersededReason": "New payment amount selected"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-56B737028F8A0DCB",
+    "customerName": "Pricillia koroma",
+    "email": "koromapricillia06@gmail.com",
+    "phone": "+23272591355",
+    "passwordHash": "scrypt$1732b1dd1dbe8f0f7a01ef295592b01f$32e1423e45b52565b8ad40f5cab2197e3c49db354b04032a9e935ca2c05e254227481b949660d85ce97ffb2ee51be9ff312223ecc8183d1409016e95872739eb",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "paga",
+    "provider": "movantra",
+    "reference": "rc_1796155379094_ed720fc388",
+    "status": "pending",
+    "statusTokenHash": "db97509b9d88fcbd6045bfb9daf729aadd427ab14db175b525fb2443f6a09a2b",
+    "activation": true,
+    "createdAt": "2026-12-01T20:03:00.166Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-01T20:53:00.165Z"
   }
 ]
