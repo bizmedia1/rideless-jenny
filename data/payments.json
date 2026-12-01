@@ -32730,5 +32730,23 @@
     "activationExpiresAt": "2026-12-01T21:27:01.035Z",
     "supersededAt": "2026-12-01T20:38:00.026Z",
     "supersededReason": "New payment amount selected"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-ADBE099E7C196282",
+    "customerName": "Omereji miracle",
+    "email": "joleneelzbee@gmail.com",
+    "phone": "07050211046",
+    "passwordHash": "scrypt$9ccb361a47b31c2e358ec186ee63d08b$2eb1e884b0b8284ff6f83e5a981e52716922b2d3837e891c47a90f26fdf724843c92e205119e8cfc4a4dbbc13268d2732abfe57bb2861fa2cabd9be4ef4fe700",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "paga",
+    "provider": "movantra",
+    "reference": "rc_1796157481706_498b7a7d01",
+    "status": "pending",
+    "statusTokenHash": "3e1f02b7d2d89e43d141602e2b5bd5f4c433178d059d1c84da77aa7853667ada",
+    "activation": true,
+    "createdAt": "2026-12-01T20:38:03.003Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-01T21:28:03.002Z"
   }
 ]
