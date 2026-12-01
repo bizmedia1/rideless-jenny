@@ -3540,5 +3540,16 @@
     "paymentId": "PAY-RIDELESSCHAT-1D47EFEACF21B698",
     "createdAt": "2026-12-01T20:15:52.263Z",
     "activatedAt": "2026-12-01T20:15:52.263Z"
+  },
+  {
+    "id": "RC-USER-E7AD757722C9F764",
+    "fullName": "Utibeabasi Ekpe",
+    "email": "ekpeutibeabasi1@gmail.com",
+    "phone": "07043432039",
+    "passwordHash": "scrypt$1205c9c9b6a737638b9db56a70e30968$581a200dd6f2b23375d348cffc7fe24fb5f55896c89275f30eb0d93b102dd7f417665415d7f96e78e2fa7e4e6b3478030b13857eb3c6796b095ee88a193469ff",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-DFAD0D4C3AEAF1B1",
+    "createdAt": "2026-12-01T20:23:35.733Z",
+    "activatedAt": "2026-12-01T20:23:35.733Z"
   }
 ]
