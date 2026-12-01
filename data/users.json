@@ -3507,5 +3507,16 @@
     "paymentId": "PAY-RIDELESSCHAT-18E07E5378EBB97C",
     "createdAt": "2026-11-29T21:18:48.760Z",
     "activatedAt": "2026-11-29T21:18:48.760Z"
+  },
+  {
+    "id": "RC-USER-F7EEB1CD6B2930E9",
+    "fullName": "Kamsi",
+    "email": "kamsi@gmail.com",
+    "phone": "08037129922",
+    "passwordHash": "scrypt$4a9d7b38cc1c6a5fb6b9ba11431f21d8$227ef2bb92a90772a231dc30ec93d79f5f84eeeee5314e9c7f6bd9083d38b2cef9e98b66b20bdb77b0779a4d816a42703451cfe4ff484e05315de01df51e480f",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-10283F5C5FA57B7B",
+    "createdAt": "2026-12-01T12:57:04.162Z",
+    "activatedAt": "2026-12-01T12:57:04.163Z"
   }
 ]
