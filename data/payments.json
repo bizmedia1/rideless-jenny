@@ -32563,17 +32563,18 @@
     "customerName": "Utibeabasi Ekpe",
     "email": "ekpeutibeabasi1@gmail.com",
     "phone": "07043432039",
-    "passwordHash": "scrypt$1205c9c9b6a737638b9db56a70e30968$581a200dd6f2b23375d348cffc7fe24fb5f55896c89275f30eb0d93b102dd7f417665415d7f96e78e2fa7e4e6b3478030b13857eb3c6796b095ee88a193469ff",
+    "passwordHash": null,
     "amount": 3700,
     "amountKobo": 370000,
     "method": "paga",
     "provider": "movantra",
     "reference": "rc_1796156540238_be0c5e3568",
-    "status": "pending",
+    "status": "approved",
     "statusTokenHash": "8d6a98704883ab124fd91d22f77639eb900af2939bc32110513d072b8fdb5351",
     "activation": true,
     "createdAt": "2026-12-01T20:22:21.569Z",
-    "processedAt": null,
-    "activationExpiresAt": "2026-12-01T21:12:21.568Z"
+    "processedAt": "2026-12-01T20:23:37.115Z",
+    "activationExpiresAt": "2026-12-01T21:12:21.568Z",
+    "approvalSource": "movantra_webhook"
   }
 ]
