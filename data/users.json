@@ -3529,5 +3529,16 @@
     "paymentId": "PAY-RIDELESSCHAT-E4C8DA786D868C7A",
     "createdAt": "2026-12-01T13:52:32.291Z",
     "activatedAt": "2026-12-01T13:52:32.291Z"
+  },
+  {
+    "id": "RC-USER-24C94A7D38F9610F",
+    "fullName": "Juicy",
+    "email": "divinefavour19mee@gmail.com",
+    "phone": "09125289386",
+    "passwordHash": "scrypt$bd3450e6b1c1ae3ef61c72f042d29136$4e04cd627cc8b584b29d33c45055a297f82c46df719224085eb705c4bc7358cadc2355fb08f5e353714e5605142335920ece4879e35cc809af67254cb7cf6ccb",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-1D47EFEACF21B698",
+    "createdAt": "2026-12-01T20:15:52.263Z",
+    "activatedAt": "2026-12-01T20:15:52.263Z"
   }
 ]
