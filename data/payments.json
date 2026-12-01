@@ -32004,5 +32004,23 @@
     "activationExpiresAt": "2026-12-01T15:21:52.538Z",
     "supersededAt": "2026-12-01T14:32:22.713Z",
     "supersededReason": "New payment amount selected"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-53199BBCB966B5B5",
+    "customerName": "Eugene Maryann",
+    "email": "maryanneugene7@gmail.com",
+    "phone": "+2347083996770",
+    "passwordHash": "scrypt$a57bdaab1e3c00be6181d17a2702efa2$481eb1ebad1572d53821f1c3f5340c83733aa590841af28a56d98911f2a808123ae898c457e009e0f335463f8eedfe2e0578bf2d10a3e9407dc9b4b3f1609698",
+    "amount": 5200,
+    "amountKobo": 520000,
+    "method": "paga",
+    "provider": "movantra",
+    "reference": "rc_1796135544448_d863bd46f3",
+    "status": "pending",
+    "statusTokenHash": "509c92e5eb7f1fa0ee9eac315a06c5c81c8ad0b8ce3150ec62ca382307e5d75c",
+    "activation": true,
+    "createdAt": "2026-12-01T14:32:26.460Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-01T15:22:26.460Z"
   }
 ]
