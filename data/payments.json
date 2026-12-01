@@ -33660,5 +33660,23 @@
     "createdAt": "2026-12-01T23:09:20.839Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-01T23:59:20.839Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-2B772A53FB2C2A6D",
+    "customerName": "Eddie Tedjere",
+    "email": "eddietedjere47@gmail.com",
+    "phone": "09053043183",
+    "passwordHash": "scrypt$20fd4ee73a61f3ba098ae26b5eea222f$8c2de4bde1a8a48f93f7906901f8e6915893ce0d38a7d8e635fdaf118c54b9becaa7622286efe82db5bae75f1d0b43828b198271e92e26106b7561a162fc61cb",
+    "amount": 5200,
+    "amountKobo": 520000,
+    "method": "paga",
+    "provider": "movantra",
+    "reference": "rc_1796166832216_33d2e4cdd2",
+    "status": "pending",
+    "statusTokenHash": "9da50aab0a7751e83c11115f38ca82a9a20a44ce48fe58721236b3f26cc30c83",
+    "activation": true,
+    "createdAt": "2026-12-01T23:13:53.481Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-02T00:03:53.480Z"
   }
 ]
