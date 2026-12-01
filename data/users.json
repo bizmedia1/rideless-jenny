@@ -3551,5 +3551,16 @@
     "paymentId": "PAY-RIDELESSCHAT-DFAD0D4C3AEAF1B1",
     "createdAt": "2026-12-01T20:23:35.733Z",
     "activatedAt": "2026-12-01T20:23:35.733Z"
+  },
+  {
+    "id": "RC-USER-B25DF6FF80B1DE23",
+    "fullName": "Adekunle timileyin",
+    "email": "adekunleajoke701@gmail.com",
+    "phone": "07072351352",
+    "passwordHash": "scrypt$df3e1a75cdb0b3184b024a453ae37daa$e8d012fcd837f08f5e31db4e2c4d483b641a305fb99de9db12591d17eb18bab4b8ce2d76ad1e2055d24e203eba7b645a0fae832659ee435b75e342e491c1eb20",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-07F039A1035E7F10",
+    "createdAt": "2026-12-01T21:08:26.950Z",
+    "activatedAt": "2026-12-01T21:08:26.950Z"
   }
 ]
