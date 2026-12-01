@@ -31916,17 +31916,18 @@
     "customerName": "Kamsi",
     "email": "kamsi@gmail.com",
     "phone": "08037129922",
-    "passwordHash": "scrypt$4a9d7b38cc1c6a5fb6b9ba11431f21d8$227ef2bb92a90772a231dc30ec93d79f5f84eeeee5314e9c7f6bd9083d38b2cef9e98b66b20bdb77b0779a4d816a42703451cfe4ff484e05315de01df51e480f",
+    "passwordHash": null,
     "amount": 3700,
     "amountKobo": 370000,
     "method": "paga",
     "provider": "movantra",
     "reference": "rc_1796129664649_c9a1f52980",
-    "status": "pending",
+    "status": "approved",
     "statusTokenHash": "3b3ed498df97161408cb5431350bf11a392f6fdcbb197b2e55dc8c53392d1924",
     "activation": true,
     "createdAt": "2026-12-01T12:54:26.742Z",
-    "processedAt": null,
-    "activationExpiresAt": "2026-12-01T13:44:26.742Z"
+    "processedAt": "2026-12-01T12:57:05.602Z",
+    "activationExpiresAt": "2026-12-01T13:44:26.742Z",
+    "approvalSource": "movantra_webhook"
   }
 ]
