@@ -37621,18 +37621,19 @@
     "customerName": "Abeeb",
     "email": "moshoodishola113@gmail.com",
     "phone": "09166482518",
-    "passwordHash": "scrypt$ce92b3bf4ef185bd80648e895d738b24$914049a202baea6ca8131f180c8402d13d392103bc42e72fa52cff805cf1230bf952dcfc27bd05ae471146b1cc84cee03018d3c14ad942b2b412ed70af45e2d3",
+    "passwordHash": null,
     "amount": 3700,
     "amountKobo": 370000,
     "method": "paga",
     "provider": "movantra",
     "reference": "rc_1796235383140_f79fa2a7c6",
-    "status": "pending",
+    "status": "approved",
     "statusTokenHash": "ab8041b879dcf63cf7859a6a8e9d0fb48ebfa90e3498c6ef29d1d10f6bcc4f36",
     "activation": true,
     "createdAt": "2026-12-02T18:16:24.223Z",
-    "processedAt": null,
-    "activationExpiresAt": "2026-12-02T19:06:24.223Z"
+    "processedAt": "2026-12-02T18:17:52.499Z",
+    "activationExpiresAt": "2026-12-02T19:06:24.223Z",
+    "approvalSource": "movantra_webhook"
   },
   {
     "id": "PAY-RIDELESSCHAT-A7F11A7D388278FD",
