@@ -34878,5 +34878,23 @@
     "activationExpiresAt": "2026-12-02T10:37:01.839Z",
     "supersededAt": "2026-12-02T09:47:05.265Z",
     "supersededReason": "New payment amount selected"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-D43002525F91034C",
+    "customerName": "Chinaza Joseph Mary",
+    "email": "chinazajosephmary@gmail.com",
+    "phone": "08087382365",
+    "passwordHash": "scrypt$2c1cd4ba2ed0018ec95571391adecc7e$3eb3f0d4758b60773ce52a66d9ea6db9ab924a5bfab6b020708c4484f244042bdbcf5edb0d135a3d8c8e16f7755c97e66f5729b64819d45588ebe33949a40d7e",
+    "amount": 5200,
+    "amountKobo": 520000,
+    "method": "paga",
+    "provider": "movantra",
+    "reference": "rc_1796204826801_58fd4145f5",
+    "status": "pending",
+    "statusTokenHash": "3d0c12a3aac249922628560cc6ca8db975dae1cff57a63a33d6ff9451cd946f8",
+    "activation": true,
+    "createdAt": "2026-12-02T09:47:07.680Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-02T10:37:07.680Z"
   }
 ]
