@@ -3738,5 +3738,16 @@
     "paymentId": "PAY-RIDELESSCHAT-ECE06D7B5C21DA66",
     "createdAt": "2026-12-02T20:51:41.980Z",
     "activatedAt": "2026-12-02T20:51:41.980Z"
+  },
+  {
+    "id": "RC-USER-23EF3977E9143F56",
+    "fullName": "Precious John",
+    "email": "precious247v@gmail.com",
+    "phone": "2347036216427",
+    "passwordHash": "scrypt$97dc8833029273179b1426529ea15f8c$fa74d4910f16c6e4ab1d55e32ccb0e9f06feda3fa45f0bdb683599de7a97a684cc9ea4ae4bd217ce88ea7286b7be6f9e16da403989f0e5becf9227df0b26e791",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-31FA7DF499168E40",
+    "createdAt": "2026-12-02T20:59:05.491Z",
+    "activatedAt": "2026-12-02T20:59:05.491Z"
   }
 ]
