@@ -34260,5 +34260,23 @@
     "createdAt": "2026-12-02T02:09:33.454Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-02T02:59:33.454Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-710F002138DE2016",
+    "customerName": "Kamsi clare",
+    "email": "kamsiclare23@gmail.com",
+    "phone": "08035500688",
+    "passwordHash": "scrypt$680747e863bdf3e9d5676e2dbd8e7729$e6d4946891279f52dbdd248ebfc85ad8a6474f8cf1bc15e2c478b834971e3842fe732ef1fa64e0903b30ce348dda05761bf9dce03803a51c8396150f590f72f6",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "paga",
+    "provider": "movantra",
+    "reference": "rc_1796177379414_14d73be986",
+    "status": "pending",
+    "statusTokenHash": "95d3e03067e2743dd7669251d05d7a71f50082fde8f7a73ad6abdfafc52880fd",
+    "activation": true,
+    "createdAt": "2026-12-02T02:09:40.549Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-02T02:59:40.549Z"
   }
 ]
