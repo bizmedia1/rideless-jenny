@@ -38122,5 +38122,23 @@
     "activationExpiresAt": "2026-12-02T19:45:43.295Z",
     "supersededAt": "2026-12-02T18:55:49.031Z",
     "supersededReason": "New payment amount selected"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-CBD5327B02ADC1FB",
+    "customerName": "Precious Rachael",
+    "email": "olatunjiorecious@gmail.com",
+    "phone": "08122115334",
+    "passwordHash": "scrypt$ff9e4e09f61a1ea190615d560a65aae8$4d6708ae8c7dfdf3391133f87ca184ce37def2f7f7d8c912e04835b34595e6f19281859493a4a78ced6fda9e652fcd2ad2495c825c5d3bf7d8e2e32534744a4a",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "paga",
+    "provider": "movantra",
+    "reference": "rc_1796237751039_1af0333994",
+    "status": "pending",
+    "statusTokenHash": "cfa90602a9f43f2a0bbdece72811d2cabda1f80326b6df37805c8c8feb7a6033",
+    "activation": true,
+    "createdAt": "2026-12-02T18:55:57.174Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-02T19:45:57.174Z"
   }
 ]
