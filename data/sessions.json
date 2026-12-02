@@ -2021,5 +2021,12 @@
     "tokenHash": "6e3bfb3ae65f9c2592e34edf10b974c239e2532710d7875f7172f8f78e01de69",
     "createdAt": "2026-12-02T21:00:21.130Z",
     "expiresAt": 1798837221130
+  },
+  {
+    "id": "c08e2cf9-cc88-4dd2-8be8-3fa4d46c8a2d",
+    "userId": "RC-USER-95BFECA0F3CEF75C",
+    "tokenHash": "64afda7c6263d6b2ceaec2cb92565f15b58b1f4a072cdf92dc196a3d42aa4507",
+    "createdAt": "2026-12-02T21:12:46.404Z",
+    "expiresAt": 1798837966404
   }
 ]
