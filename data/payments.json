@@ -34242,5 +34242,23 @@
     "createdAt": "2026-12-02T02:06:44.221Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-02T02:56:44.221Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-A2B03293AE429C8B",
+    "customerName": "Samuel Jeremiah",
+    "email": "samueljeremiah3803@gmail.com",
+    "phone": "08052545511",
+    "passwordHash": "scrypt$5bdaf3e5f1c188aef9ab54e7be8bb500$f7753eb25aa0f6bee7aed6a5b1d7fcfe72714766f678a3982b156b6efab57258a00a572262745294f74b765fa94617140f7ec3f1bd0f62238f9de9e12beb0ddf",
+    "amount": 5200,
+    "amountKobo": 520000,
+    "method": "paga",
+    "provider": "movantra",
+    "reference": "rc_1796177372097_d9e2f715f7",
+    "status": "pending",
+    "statusTokenHash": "fb793727efeece647163a26989821af90b59cdd15b969f2ce2646b84be830238",
+    "activation": true,
+    "createdAt": "2026-12-02T02:09:33.454Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-02T02:59:33.454Z"
   }
 ]
