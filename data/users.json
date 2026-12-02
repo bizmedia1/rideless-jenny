@@ -3617,5 +3617,16 @@
     "paymentId": "PAY-RIDELESSCHAT-96923661165DFAB7",
     "createdAt": "2026-12-02T17:57:26.306Z",
     "activatedAt": "2026-12-02T17:57:26.306Z"
+  },
+  {
+    "id": "RC-USER-B6B7AD2A5005A549",
+    "fullName": "Mayowa",
+    "email": "mayowalaleye466@gmail.com",
+    "phone": "09136856248",
+    "passwordHash": "scrypt$dd1ccbd20432a4121309a9e7a474c33f$a7951db42e38e67b50846126d10671713be97351bc7f738dbd32fc353e9724e656a929fe769452352e9404e94c9310944a45d19ed429572721da88aa3b60ac21",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-C6E7489DACD62955",
+    "createdAt": "2026-12-02T17:58:17.814Z",
+    "activatedAt": "2026-12-02T17:58:17.814Z"
   }
 ]
