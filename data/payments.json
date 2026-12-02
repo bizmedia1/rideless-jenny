@@ -39443,5 +39443,23 @@
     "activationExpiresAt": "2026-12-02T22:26:05.710Z",
     "supersededAt": "2026-12-02T21:36:15.114Z",
     "supersededReason": "New payment amount selected"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-FBC128D67BB6BBB8",
+    "customerName": "Benson promise",
+    "email": "bensonprms@gmail.com",
+    "phone": "09011710925",
+    "passwordHash": "scrypt$ecaf5fa6b48df72c34654066e0e7df3f$cdcd513fb384b848b5978b04ec3a54576f0deffee757cf32a46acdfc6ba8704a4c021382ccce095a59c90dbc1bd2e22c4a3906b0439a0c929e7f635eb9e4d968",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "paga",
+    "provider": "movantra",
+    "reference": "rc_1796247376965_869338dccf",
+    "status": "pending",
+    "statusTokenHash": "8d2482bad9fc7b2f9986fb0653957cd495ea6a9408181d85f07e15f9b05226dc",
+    "activation": true,
+    "createdAt": "2026-12-02T21:36:18.021Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-02T22:26:18.021Z"
   }
 ]
