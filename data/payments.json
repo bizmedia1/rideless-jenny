@@ -36337,5 +36337,23 @@
     "activationExpiresAt": "2026-12-02T16:31:58.517Z",
     "supersededAt": "2026-12-02T15:42:48.793Z",
     "supersededReason": "New payment amount selected"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-D77845BDF9D84380",
+    "customerName": "Tsenongu Felicia",
+    "email": "tsenongufelicia26@gmail.com",
+    "phone": "07043239059",
+    "passwordHash": "scrypt$3a25dd83fde8702d97d3da04d6b4c3c5$73caa1ccfe573ffaab3c64aa563a31f22d246dd084e40fbc8c7231fc6082693c5f82c2c7866f2c773449438b0eeecc859d8fcdf4cd4147a8e4281f1bf9b2eee0",
+    "amount": 5200,
+    "amountKobo": 520000,
+    "method": "paga",
+    "provider": "movantra",
+    "reference": "rc_1796226170851_da3e0512e9",
+    "status": "pending",
+    "statusTokenHash": "25cfceb104b342b612b044cbc8bf0bc3f52b562f531c16286a5f588b9fb9cc4c",
+    "activation": true,
+    "createdAt": "2026-12-02T15:42:51.955Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-02T16:32:51.955Z"
   }
 ]
