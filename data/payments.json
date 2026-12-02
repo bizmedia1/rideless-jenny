@@ -34374,5 +34374,23 @@
     "activationExpiresAt": "2026-12-02T06:22:51.534Z",
     "supersededAt": "2026-12-02T05:32:56.476Z",
     "supersededReason": "New payment amount selected"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-4CD31ECEE0E65FC6",
+    "customerName": "Chidiebere Matthew ozor",
+    "email": "ozor9200@gmail.com",
+    "phone": "09129401153",
+    "passwordHash": "scrypt$ba8918cf8432675170edc6fa31b4374b$ea75b3ea40f8d5bdb4acdced4b5821ca145795d59333e9fbdb806d26118307ca01278d84ffda3044548a92137e518760390e408c3c60e5c905e99955f0de9a85",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "paga",
+    "provider": "movantra",
+    "reference": "rc_1796189578378_478cf9215d",
+    "status": "pending",
+    "statusTokenHash": "5774557bfa09b8e565a42c273d86ac5ebe0a0f7f8884f130d8c9ab3fc80c8cbc",
+    "activation": true,
+    "createdAt": "2026-12-02T05:32:59.423Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-02T06:22:59.423Z"
   }
 ]
