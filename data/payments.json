@@ -38715,17 +38715,18 @@
     "customerName": "UMENNAJIOFOR MUNACHIMSO ALBERT",
     "email": "albertomuna18@gmail.com",
     "phone": "07038423083",
-    "passwordHash": "scrypt$93e5237821bab6c6c93623c976a04e70$afbe4c693ca62a358f1545f531a1a3733f08d250efdd34b14a1b0e9fd4f7b2a42de343d6297ef761a00bfdbab00a5fed30987a7fed57ed668406930c3ecd239f",
+    "passwordHash": null,
     "amount": 3700,
     "amountKobo": 370000,
     "method": "paga",
     "provider": "movantra",
     "reference": "rc_1796240037162_6eea09ca3e",
-    "status": "pending",
+    "status": "approved",
     "statusTokenHash": "eff102c749867b8776e69137f1f58e47b139f71286f34f40febef9c5782aef11",
     "activation": true,
     "createdAt": "2026-12-02T19:33:58.397Z",
-    "processedAt": null,
-    "activationExpiresAt": "2026-12-02T20:23:58.397Z"
+    "processedAt": "2026-12-02T19:35:18.981Z",
+    "activationExpiresAt": "2026-12-02T20:23:58.397Z",
+    "approvalSource": "movantra_webhook"
   }
 ]
