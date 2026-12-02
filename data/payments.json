@@ -33790,5 +33790,23 @@
     "activationExpiresAt": "2026-12-02T00:53:08.475Z",
     "supersededAt": "2026-12-02T00:03:25.106Z",
     "supersededReason": "New payment amount selected"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-639796EC094658AB",
+    "customerName": "Patience Ekerette Udo",
+    "email": "patienceekeretteudo@gmail.com",
+    "phone": "07065115946",
+    "passwordHash": "scrypt$3d94e4c984a06ec97cbe5a23c83e3336$d7d1438fbffe037036fcc223997222ddfb7d18495fdc1b2d4e86a95bc090c324810d7877986013fa7ec16fdb0c776316fe3eca265826fdfe18fe3b65e6f851bf",
+    "amount": 5200,
+    "amountKobo": 520000,
+    "method": "paga",
+    "provider": "movantra",
+    "reference": "rc_1796169806645_67d18a9a79",
+    "status": "pending",
+    "statusTokenHash": "15a803d1d2d2baaf21b2165f1c1ef02a37e168f689b86b0af2c145822e2dbf7e",
+    "activation": true,
+    "createdAt": "2026-12-02T00:03:27.695Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-02T00:53:27.695Z"
   }
 ]
