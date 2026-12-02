@@ -37183,5 +37183,23 @@
     "createdAt": "2026-12-02T17:56:23.175Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-02T18:46:23.175Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-EDF865AC414327C2",
+    "customerName": "Akande Waris",
+    "email": "akandew82@gmail.com",
+    "phone": "09063060509",
+    "passwordHash": "scrypt$d492f5e8f6730b4e64d5b1192219fde2$8c6988a5a3287ecf10a091a0c43b216f4bd7dbf9ef65e02bb0c881c091b272ab395700936277fb473c45e7753accbca84004c9242c0dd59823f8093206e5fac2",
+    "amount": 5200,
+    "amountKobo": 520000,
+    "method": "paga",
+    "provider": "movantra",
+    "reference": "rc_1796234190027_1d3c6f6359",
+    "status": "pending",
+    "statusTokenHash": "22db418e3d1ce857814b5b9341f1fae23684c6bdba4c6762b35cfc6335b77f77",
+    "activation": true,
+    "createdAt": "2026-12-02T17:56:31.232Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-02T18:46:31.232Z"
   }
 ]
