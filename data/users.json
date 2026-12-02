@@ -3661,5 +3661,16 @@
     "paymentId": "PAY-RIDELESSCHAT-39531C4F63203649",
     "createdAt": "2026-12-02T18:17:51.055Z",
     "activatedAt": "2026-12-02T18:17:51.055Z"
+  },
+  {
+    "id": "RC-USER-73A813D0F955F660",
+    "fullName": "Gbadegesin Daniel",
+    "email": "danielgbadegesin474@gmail.com",
+    "phone": "+2347042926446",
+    "passwordHash": "scrypt$f8b661c71fb85700e1dd67ac3ba09d8c$c8996774a96acd4b7a9d54793717aa667d832ae8b93c06ab9058eb5742fc6e671a7e53018f427a6f42287679fabb8c48928b2306115dfa0b6695ec48cad876a3",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-B16541D23B628759",
+    "createdAt": "2026-12-02T19:01:42.828Z",
+    "activatedAt": "2026-12-02T19:01:42.828Z"
   }
 ]
