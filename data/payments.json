@@ -37912,5 +37912,23 @@
     "createdAt": "2026-12-02T18:31:11.164Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-02T19:21:11.163Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-6D2EAD63494AAF38",
+    "customerName": "Goodnews Fx",
+    "email": "goodnewsfx1@gmail.com",
+    "phone": "+234  707 109 4373",
+    "passwordHash": "scrypt$5c0cb9885038c970e395634b25cfe3b8$aa02e9d0a5353c5bf8d2480293afdf928c55c917c1e7a7aea675ce8f6f5c22efb394f0c5aed47c05922be22d669900ee6649047e50702bbfb5f54bab7f152154",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "paga",
+    "provider": "movantra",
+    "reference": "rc_1796236701404_0c1e98efa3",
+    "status": "pending",
+    "statusTokenHash": "894617a67d44ca0a3d44fe882ac6f86b3ea08f235139ad630dd0fbd9b4f0dd19",
+    "activation": true,
+    "createdAt": "2026-12-02T18:38:22.718Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-02T19:28:22.717Z"
   }
 ]
