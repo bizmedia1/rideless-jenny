@@ -3727,5 +3727,16 @@
     "paymentId": "PAY-RIDELESSCHAT-4A1E6D26E1710F97",
     "createdAt": "2026-12-02T19:35:17.752Z",
     "activatedAt": "2026-12-02T19:35:17.752Z"
+  },
+  {
+    "id": "RC-USER-23DE5231D286A5F9",
+    "fullName": "Miracle",
+    "email": "abymira69@gmail.com",
+    "phone": "09117059760",
+    "passwordHash": "scrypt$91c3671c801e46041c8b562ef752ce60$4258f5cd67ff1047e5e822043893ef39508bdb8a92bf2cfecfcbc6c3ee4cea6544dd8df506cc2c2eca27cee02b0abfb643e9d4d948517ae9b666be0cc05cb28e",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-ECE06D7B5C21DA66",
+    "createdAt": "2026-12-02T20:51:41.980Z",
+    "activatedAt": "2026-12-02T20:51:41.980Z"
   }
 ]
