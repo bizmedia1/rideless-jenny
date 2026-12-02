@@ -3672,5 +3672,16 @@
     "paymentId": "PAY-RIDELESSCHAT-B16541D23B628759",
     "createdAt": "2026-12-02T19:01:42.828Z",
     "activatedAt": "2026-12-02T19:01:42.828Z"
+  },
+  {
+    "id": "RC-USER-40C56A576E2A6B66",
+    "fullName": "Adie Grace iyaji",
+    "email": "graceadie395@gmail.com",
+    "phone": "09060450783",
+    "passwordHash": "scrypt$994486228d8d7e6a188291a87011b18d$75dbd3574df787a675845b2462d2940d2ce06e0935a25c083fb3ee911bf9401089c8eb8c363c5cd81061ddd5f1b3bdb23564032d493434daf683d768e9a0305a",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-97B6575592DD5BCB",
+    "createdAt": "2026-12-02T19:02:56.529Z",
+    "activatedAt": "2026-12-02T19:02:56.529Z"
   }
 ]
