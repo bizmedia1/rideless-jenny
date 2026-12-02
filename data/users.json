@@ -3595,5 +3595,16 @@
     "paymentId": "PAY-RIDELESSCHAT-A66A419B5B191E62",
     "createdAt": "2026-12-01T22:30:55.356Z",
     "activatedAt": "2026-12-01T22:30:55.356Z"
+  },
+  {
+    "id": "RC-USER-1AFAB3E4927FB3F8",
+    "fullName": "Pamela Iniobong Edem",
+    "email": "pamelaedem47@gmail.com",
+    "phone": "09168595513",
+    "passwordHash": "scrypt$c9b6e6a24ca1f1e05def01d37cc197cf$a2ce10c2dc26b56d3ec579fc76075a09c9c1973ef86181c2760c26b8e1599148ba340e99e34c1117fcef30b6a603eef81bb604aad3c6fa9b2db09f705e292fa5",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-74A185F1F8596A42",
+    "createdAt": "2026-12-02T15:05:41.168Z",
+    "activatedAt": "2026-12-02T15:05:41.168Z"
   }
 ]
