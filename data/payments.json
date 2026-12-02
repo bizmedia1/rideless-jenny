@@ -38308,5 +38308,23 @@
     "createdAt": "2026-12-02T19:00:24.598Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-02T19:50:24.598Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-A66EBE148F2DE98A",
+    "customerName": "Innocent Angelzia",
+    "email": "eniolaebh6@gmail.com",
+    "phone": "08119319984",
+    "passwordHash": "scrypt$6ab4ba5afda245fe8316667eac952d94$d6080dc6e45e6ae054ce2212939691ff76c7da9f394a84f4d61428963939533efa0f8a30c40f4f4cdd44e77b97f31c686d7af3afd4ad78bc041a1de84db78043",
+    "amount": 5200,
+    "amountKobo": 520000,
+    "method": "paga",
+    "provider": "movantra",
+    "reference": "rc_1796238031670_d318559b6c",
+    "status": "pending",
+    "statusTokenHash": "46fd307cceace7cbf3b40ed87537195569d9c852965d4195fd2d76fcf7415cbe",
+    "activation": true,
+    "createdAt": "2026-12-02T19:00:32.979Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-02T19:50:32.979Z"
   }
 ]
