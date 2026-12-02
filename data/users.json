@@ -3716,5 +3716,16 @@
     "paymentId": "PAY-RIDELESSCHAT-86751ACD8CD8A24E",
     "createdAt": "2026-12-02T19:29:04.521Z",
     "activatedAt": "2026-12-02T19:29:04.521Z"
+  },
+  {
+    "id": "RC-USER-F2788AC6F8B5C147",
+    "fullName": "UMENNAJIOFOR MUNACHIMSO ALBERT",
+    "email": "albertomuna18@gmail.com",
+    "phone": "07038423083",
+    "passwordHash": "scrypt$93e5237821bab6c6c93623c976a04e70$afbe4c693ca62a358f1545f531a1a3733f08d250efdd34b14a1b0e9fd4f7b2a42de343d6297ef761a00bfdbab00a5fed30987a7fed57ed668406930c3ecd239f",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-4A1E6D26E1710F97",
+    "createdAt": "2026-12-02T19:35:17.752Z",
+    "activatedAt": "2026-12-02T19:35:17.752Z"
   }
 ]
