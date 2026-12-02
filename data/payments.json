@@ -37986,5 +37986,23 @@
     "activationExpiresAt": "2026-12-02T19:33:29.947Z",
     "supersededAt": "2026-12-02T18:43:37.279Z",
     "supersededReason": "New payment amount selected"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-5DF4A0714A546031",
+    "customerName": "Blessing chinemerem",
+    "email": "oluezeblessingchinemerem@gmail.com",
+    "phone": "09079336672",
+    "passwordHash": "scrypt$6cd76ddd2c5a04b6d19447ca28c43f42$02af3ab515c4b83b84b43f03bed768e4e2bfb66d0219859a9a24b407b592a3e0c5f010de08011be8750eee81064a8ddabea3e5a895a4110042b8a81bac2fe225",
+    "amount": 5200,
+    "amountKobo": 520000,
+    "method": "paga",
+    "provider": "movantra",
+    "reference": "rc_1796237019301_5b8765d761",
+    "status": "pending",
+    "statusTokenHash": "574dce01eed1aa7ecf6275489eca746b37c4560d175c518193f04e7e8168ce1f",
+    "activation": true,
+    "createdAt": "2026-12-02T18:43:40.359Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-02T19:33:40.359Z"
   }
 ]
