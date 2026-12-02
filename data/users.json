@@ -3606,5 +3606,16 @@
     "paymentId": "PAY-RIDELESSCHAT-74A185F1F8596A42",
     "createdAt": "2026-12-02T15:05:41.168Z",
     "activatedAt": "2026-12-02T15:05:41.168Z"
+  },
+  {
+    "id": "RC-USER-70E8D857631226F1",
+    "fullName": "Godswill Osim",
+    "email": "gosim9815@gmail.com",
+    "phone": "08025517040",
+    "passwordHash": "scrypt$e04648454a66d817bc476aa4cae67d7b$9eb12f45a5b6b2cbe227255779ab8e7dc57b30682d904e840c2375cd29fde91448565f56f795167f66fd37739a23e3f7603036fda1c38135f3d3d019b280cd13",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-96923661165DFAB7",
+    "createdAt": "2026-12-02T17:57:26.306Z",
+    "activatedAt": "2026-12-02T17:57:26.306Z"
   }
 ]
