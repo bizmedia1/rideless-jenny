@@ -37293,5 +37293,23 @@
     "createdAt": "2026-12-02T18:01:22.367Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-02T18:51:22.366Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-724A31E6A088ECB3",
+    "customerName": "Goodluck Okonkwo",
+    "email": "goodluckokonkwo@gmail.com",
+    "phone": "08131204551",
+    "passwordHash": "scrypt$0b63434e927849d1624af04dffaa08e2$4c54b50ad48850da0197585ddf0dfe8504492ef8115cb71faa316d3a089661581601008643f1c14ebeeee158edeafc9fb241c0cf0ab11aacc4155d9a282d287c",
+    "amount": 5200,
+    "amountKobo": 520000,
+    "method": "paga",
+    "provider": "movantra",
+    "reference": "rc_1796234608988_90804f0ac9",
+    "status": "pending",
+    "statusTokenHash": "635f4e3a3f21b255c57f9d7ca4f14c88923941dff6c077f42fc14d71c6291a9d",
+    "activation": true,
+    "createdAt": "2026-12-02T18:03:29.971Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-02T18:53:29.971Z"
   }
 ]
