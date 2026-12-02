@@ -1986,5 +1986,12 @@
     "tokenHash": "04409055ab5a4f561b4a786b035a21289842894d49b828d082a065d61718b218",
     "createdAt": "2026-12-02T18:06:51.512Z",
     "expiresAt": 1798826811512
+  },
+  {
+    "id": "df8922dc-b966-4b7f-9129-a9b8de848418",
+    "userId": "RC-USER-E8F9C9D25DEB60F3",
+    "tokenHash": "78a818a0fa01a7ca282912aa0dda31204e30df18bf0abad50d460245df272e92",
+    "createdAt": "2026-12-02T18:09:42.441Z",
+    "expiresAt": 1798826982441
   }
 ]
