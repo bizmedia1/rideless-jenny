@@ -3628,5 +3628,16 @@
     "paymentId": "PAY-RIDELESSCHAT-C6E7489DACD62955",
     "createdAt": "2026-12-02T17:58:17.814Z",
     "activatedAt": "2026-12-02T17:58:17.814Z"
+  },
+  {
+    "id": "RC-USER-E8F9C9D25DEB60F3",
+    "fullName": "Iwuji chidera Maryjane",
+    "email": "iwujichidera91@gmail.com",
+    "phone": "07079955287",
+    "passwordHash": "scrypt$7f19e208d5c6b2d6ec1a2ea563031706$fc4888ab0c9aab4788b8e5cffbb21680683998c3e6c9371e931fbeb1bc080bed24cff5d3e02e82898dc8294f63a745a32dc0312ffb36915706cd6892e23771dd",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-CA23FC52B6FE9B65",
+    "createdAt": "2026-12-02T18:09:18.873Z",
+    "activatedAt": "2026-12-02T18:09:18.873Z"
   }
 ]
