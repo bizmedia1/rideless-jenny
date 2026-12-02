@@ -36629,5 +36629,23 @@
     "activationExpiresAt": "2026-12-02T17:51:18.375Z",
     "supersededAt": "2026-12-02T17:01:37.019Z",
     "supersededReason": "New payment amount selected"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-F25A873BD1601C70",
+    "customerName": "Ebosa  progress",
+    "email": "ebosaprogress563@gmail.com",
+    "phone": "09042604908",
+    "passwordHash": "scrypt$1853e600b5b2bb971c3ee542d083345e$a546c81d5bdb14cc00b18378cd9f5ac861254dd3e22bd08d9e925a2ef562736e3bc23fad4c87b8647b8f348ed74a0452315700aff21c742b9a179442059aa730",
+    "amount": 5200,
+    "amountKobo": 520000,
+    "method": "paga",
+    "provider": "movantra",
+    "reference": "rc_1796230898680_3751835c6a",
+    "status": "pending",
+    "statusTokenHash": "d6e2e30dca9bb32f0c8989868f7f7ea94b553e0b5628b7f5838700c3014e1e48",
+    "activation": true,
+    "createdAt": "2026-12-02T17:01:39.661Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-02T17:51:39.661Z"
   }
 ]
