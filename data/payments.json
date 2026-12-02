@@ -35688,5 +35688,23 @@
     "activationExpiresAt": "2026-12-02T13:42:27.173Z",
     "supersededAt": "2026-12-02T12:52:50.841Z",
     "supersededReason": "New payment amount selected"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-B96D6C144F939923",
+    "customerName": "Chidera Sunday",
+    "email": "chiderasunday218@gmail.com",
+    "phone": "09161521878",
+    "passwordHash": "scrypt$b1f05b6647c04232f0a7da6ef438ffe0$9f7b841afb37cbd03b86fe74f00575eaa18f384696d2d5926aca77d4a496dc45e03227099ca16e4c6ca178711f225f39f0f5df7ff50bda13db1ca6a150464a56",
+    "amount": 5200,
+    "amountKobo": 520000,
+    "method": "paga",
+    "provider": "movantra",
+    "reference": "rc_1796215972416_d9e85fa83a",
+    "status": "pending",
+    "statusTokenHash": "3c3e05feab64115afb79e829c050ed1780c7f204acb26a836b7bef9a70ee6dec",
+    "activation": true,
+    "createdAt": "2026-12-02T12:52:53.664Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-02T13:42:53.664Z"
   }
 ]
