@@ -38670,5 +38670,23 @@
     "createdAt": "2026-12-02T19:28:29.231Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-02T20:18:29.230Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-B0C0E12C631EA223",
+    "customerName": "Daniel Bala",
+    "email": "balad6256@gmail.com",
+    "phone": "08165281736",
+    "passwordHash": "scrypt$76e1b7ba0250f6b975d51cb550166fde$e351d72d2c368eb9e19caef6d2fb34aa154414cdf5c3717c9097c18e90c5344aab8fe269ee4941157179b40eea7cad4abb0c7cb3cd0a2dc0804904b457899813",
+    "amount": 5200,
+    "amountKobo": 520000,
+    "method": "paga",
+    "provider": "movantra",
+    "reference": "rc_1796239737476_44997e558b",
+    "status": "pending",
+    "statusTokenHash": "803a002a89a6a45618734d9d9b707b17adee0a52b349dbf49cba1e502436b3eb",
+    "activation": true,
+    "createdAt": "2026-12-02T19:28:58.638Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-02T20:18:58.638Z"
   }
 ]
