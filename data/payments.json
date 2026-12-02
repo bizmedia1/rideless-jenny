@@ -36591,5 +36591,23 @@
     "createdAt": "2026-12-02T17:00:21.846Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-02T17:50:21.845Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-03867E4817592B67",
+    "customerName": "Solomon binta happiness",
+    "email": "bintasolomon@gmail.com",
+    "phone": "07068215568",
+    "passwordHash": "scrypt$ffff1d0ba844eab9dd0bb55f676e7d95$c12f32012e9d3594ad77a64f2e75e28381cd0732d653377a8970d48754dd1502737d49cc4c658e95f35b6047d04173ebe2598fef83f4aca7431493a6b9424fdc",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "paga",
+    "provider": "movantra",
+    "reference": "rc_1796230861077_e69299d918",
+    "status": "pending",
+    "statusTokenHash": "0139c1242e3e19e3a4e2e68d82ca98b7b62856a166d8bbb8a3addb27125cd614",
+    "activation": true,
+    "createdAt": "2026-12-02T17:01:02.456Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-02T17:51:02.455Z"
   }
 ]
