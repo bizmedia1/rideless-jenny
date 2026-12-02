@@ -35446,5 +35446,23 @@
     "createdAt": "2026-12-02T11:51:43.740Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-02T12:41:43.740Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-642E45A21E2C8B05",
+    "customerName": "Rukayya yahaya musa",
+    "email": "rukayyayahayamusa65@gmail.com",
+    "phone": "+2349125670459",
+    "passwordHash": "scrypt$f956327537119fca317b2bd051df2f68$87538e605cb0fda8dbe7ad080af43a66d4725e12e9e13ce1ee8991890f13044cb0c566530828a93f626d2ffee19593b07e942450c3bf642f7dfc4b064998af90",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "paga",
+    "provider": "movantra",
+    "reference": "rc_1796212645731_f4d0b8dacd",
+    "status": "pending",
+    "statusTokenHash": "d339a658cbe3931681912c852b04cf744ffd9474303f09eddff133c681dd353d",
+    "activation": true,
+    "createdAt": "2026-12-02T11:57:27.058Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-02T12:47:27.058Z"
   }
 ]
