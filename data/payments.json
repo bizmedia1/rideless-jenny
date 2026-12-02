@@ -36375,5 +36375,23 @@
     "activationExpiresAt": "2026-12-02T16:44:10.304Z",
     "supersededAt": "2026-12-02T15:54:34.482Z",
     "supersededReason": "New payment amount selected"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-B78B4DE555702371",
+    "customerName": "Holiness Desmond",
+    "email": "holinessdesmond241@gmail.com",
+    "phone": "09122505898",
+    "passwordHash": "scrypt$49217f9d2f42b969753b443a30b0a284$3d3b6b5539443807e5c7c74e946b92f2cd397907ffe629a68593865cdec18a1eda5358fb0d6638a316d12a4e59718f73e69a9852b2a63613a192d8f3e8166733",
+    "amount": 5200,
+    "amountKobo": 520000,
+    "method": "paga",
+    "provider": "movantra",
+    "reference": "rc_1796226876838_d1a9dea99b",
+    "status": "pending",
+    "statusTokenHash": "68656503e8603e01d897c4a90bc1c582f2ef67fa7276fc402bf8066ca0dad116",
+    "activation": true,
+    "createdAt": "2026-12-02T15:54:37.847Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-02T16:44:37.847Z"
   }
 ]
