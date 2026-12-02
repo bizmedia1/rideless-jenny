@@ -3650,5 +3650,16 @@
     "paymentId": "PAY-RIDELESSCHAT-3FA59458EC57B724",
     "createdAt": "2026-12-02T18:16:46.515Z",
     "activatedAt": "2026-12-02T18:16:46.515Z"
+  },
+  {
+    "id": "RC-USER-EEAD830746AB3B0F",
+    "fullName": "Abeeb",
+    "email": "moshoodishola113@gmail.com",
+    "phone": "09166482518",
+    "passwordHash": "scrypt$ce92b3bf4ef185bd80648e895d738b24$914049a202baea6ca8131f180c8402d13d392103bc42e72fa52cff805cf1230bf952dcfc27bd05ae471146b1cc84cee03018d3c14ad942b2b412ed70af45e2d3",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-39531C4F63203649",
+    "createdAt": "2026-12-02T18:17:51.055Z",
+    "activatedAt": "2026-12-02T18:17:51.055Z"
   }
 ]
