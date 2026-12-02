@@ -37256,5 +37256,23 @@
     "createdAt": "2026-12-02T17:57:03.499Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-02T18:47:03.499Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-FBE2D5C275F5A9A4",
+    "customerName": "Goodnews manyana edet",
+    "email": "chaunwooaties@gmail.com",
+    "phone": "09132510777",
+    "passwordHash": "scrypt$44cdcfd92256407eb1249c29412fe5e5$6118fe414fb96cb275fac5e3c97227447c9c6e095a2efebaf4f9c4fafbcae3cc3b3dff94b94d12772bf7eed0129c0fde5420ab99e02db87e2cb49b6ed22e5a0e",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "paga",
+    "provider": "movantra",
+    "reference": "rc_1796234263591_be6616abdb",
+    "status": "pending",
+    "statusTokenHash": "98c4ce4a40ac10a8672bf11d83db4fa6ea764fc1902ac91b03182244c1bf3788",
+    "activation": true,
+    "createdAt": "2026-12-02T17:57:44.510Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-02T18:47:44.510Z"
   }
 ]
