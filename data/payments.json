@@ -34074,5 +34074,23 @@
     "createdAt": "2026-12-02T00:17:56.874Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-02T01:07:56.874Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-D8AE4318447DA63F",
+    "customerName": "Izuchukwu wisdom onwuasoanya",
+    "email": "izutestinternational@gmail.com",
+    "phone": "08135562355",
+    "passwordHash": "scrypt$6ea3a7e99f7816595eefa69ceabdb831$3160074f6f4ca198fa0433050ed7329bf7051b927e471dd68f7412ac760849ff567336c82c5ed8777a29c125f061475d8f37e1c66139b7d4577eb9d24f900ff7",
+    "amount": 5200,
+    "amountKobo": 520000,
+    "method": "paga",
+    "provider": "movantra",
+    "reference": "rc_1796170694196_b294b10717",
+    "status": "pending",
+    "statusTokenHash": "bdf2ebb4b5ea49b880f5b153244b6376a798b729726c022c16d5139612aea0cb",
+    "activation": true,
+    "createdAt": "2026-12-02T00:18:15.060Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-02T01:08:15.059Z"
   }
 ]
