@@ -33942,5 +33942,23 @@
     "activationExpiresAt": "2026-12-02T01:03:21.067Z",
     "supersededAt": "2026-12-02T00:13:35.794Z",
     "supersededReason": "New payment amount selected"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-26E6F97EBF0ED13D",
+    "customerName": "Emmanuel Jennifer chimeucheya",
+    "email": "ogsolomon48@gmail.com",
+    "phone": "+2348133469127",
+    "passwordHash": "scrypt$ef83e003c0c9e73725c219b82bf58119$bed8d28ce86799b5ff469816fd44f1c0f1097130b0163cd6416d5978f2ede041fcb3a120a0acbb87ef5eed99a4d67286904a1d0875a12e1d6bd4453841b9b0b5",
+    "amount": 5200,
+    "amountKobo": 520000,
+    "method": "paga",
+    "provider": "movantra",
+    "reference": "rc_1796170417473_bbc5f800e6",
+    "status": "pending",
+    "statusTokenHash": "c50ad143c6655c3f164072df2a39bb68667b3febf81d4961f8a971534bfd2d9d",
+    "activation": true,
+    "createdAt": "2026-12-02T00:13:38.525Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-02T01:03:38.525Z"
   }
 ]
