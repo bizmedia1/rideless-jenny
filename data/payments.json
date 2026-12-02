@@ -38296,18 +38296,19 @@
     "customerName": "Gbadegesin Daniel",
     "email": "danielgbadegesin474@gmail.com",
     "phone": "+2347042926446",
-    "passwordHash": "scrypt$f8b661c71fb85700e1dd67ac3ba09d8c$c8996774a96acd4b7a9d54793717aa667d832ae8b93c06ab9058eb5742fc6e671a7e53018f427a6f42287679fabb8c48928b2306115dfa0b6695ec48cad876a3",
+    "passwordHash": null,
     "amount": 5200,
     "amountKobo": 520000,
     "method": "paga",
     "provider": "movantra",
     "reference": "rc_1796238023433_29910ab08c",
-    "status": "pending",
+    "status": "approved",
     "statusTokenHash": "ff12c8e2b197140498e4723cbe2d590c8a485c40c56402afa9bac02e96ca1b7e",
     "activation": true,
     "createdAt": "2026-12-02T19:00:24.598Z",
-    "processedAt": null,
-    "activationExpiresAt": "2026-12-02T19:50:24.598Z"
+    "processedAt": "2026-12-02T19:01:44.296Z",
+    "activationExpiresAt": "2026-12-02T19:50:24.598Z",
+    "approvalSource": "movantra_webhook"
   },
   {
     "id": "PAY-RIDELESSCHAT-A66EBE148F2DE98A",
