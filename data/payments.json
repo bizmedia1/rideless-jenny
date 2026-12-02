@@ -35822,5 +35822,23 @@
     "activationExpiresAt": "2026-12-02T13:52:52.693Z",
     "supersededAt": "2026-12-02T13:03:37.229Z",
     "supersededReason": "New payment amount selected"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-B0C0DB9BEC073799",
+    "customerName": "Ediomo ikwo peter",
+    "email": "ediomoabasipeter08@gmail.com",
+    "phone": "08129739658",
+    "passwordHash": "scrypt$810ea391153d025e5cc76f91ef4fba66$1c544485c5816f2b9e067bb62dcc1a8c317060c614dba0b43b28692b8c4719620267c8066132c22264538269a95868fb7c8a3269a5988ef209aa1e55777a85f7",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "paga",
+    "provider": "movantra",
+    "reference": "rc_1796216618701_2a8bc584f3",
+    "status": "pending",
+    "statusTokenHash": "e0ec623c2523adf149e2e62ab4cf438721a78d1ae31b8067a1432022c0f78131",
+    "activation": true,
+    "createdAt": "2026-12-02T13:03:39.803Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-02T13:53:39.803Z"
   }
 ]
