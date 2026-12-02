@@ -38611,5 +38611,23 @@
     "activationExpiresAt": "2026-12-02T20:04:35.700Z",
     "supersededAt": "2026-12-02T19:15:04.401Z",
     "supersededReason": "New payment amount selected"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-BC2BBB52D4CCC19E",
+    "customerName": "WAHEED OLA",
+    "email": "sheuhareemu@gmail.com",
+    "phone": "08141310314",
+    "passwordHash": "scrypt$5eea72fd8293ada489714d7ef2c712e7$4d3d8fef8cfd947e606c0573f473ce5cb26463b0e687ec9c3c44b2eb73c7f26dc5f96c0f3623b542e1b8ee67d0038608c2b72ed501769a8c8cecd4bd6eb49df4",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "paga",
+    "provider": "movantra",
+    "reference": "rc_1796238906443_21b7ce24dd",
+    "status": "pending",
+    "statusTokenHash": "edd869c5b97c29e9847188ef4672512e64174b4e8bc823ee4302bd29ffea64cf",
+    "activation": true,
+    "createdAt": "2026-12-02T19:15:07.422Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-02T20:05:07.422Z"
   }
 ]
