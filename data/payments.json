@@ -35282,5 +35282,23 @@
     "activationExpiresAt": "2026-12-02T12:18:37.203Z",
     "supersededAt": "2026-12-02T11:29:09.246Z",
     "supersededReason": "New payment amount selected"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-8A610A64B411804B",
+    "customerName": "Jennifer",
+    "email": "jlove915682@gmail.com",
+    "phone": "09136713495",
+    "passwordHash": "scrypt$341ec635fbd4366dcb76b628f84d03a1$7ad9f1945637ffa899a01de7b1f4d8806a56fe13f59f0b9feb87858d91ab49ac52614cc5aa41655c8ab47309379fabebe13dc0920c68893129df792c962eaf69",
+    "amount": 5200,
+    "amountKobo": 520000,
+    "method": "paga",
+    "provider": "movantra",
+    "reference": "rc_1796210950857_46573f9758",
+    "status": "pending",
+    "statusTokenHash": "7154e9bbeb12323583be016bfe0b9156db814e40b8346b5a372b01cff5fbea2b",
+    "activation": true,
+    "createdAt": "2026-12-02T11:29:12.061Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-02T12:19:12.061Z"
   }
 ]
