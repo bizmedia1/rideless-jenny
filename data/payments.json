@@ -35484,5 +35484,23 @@
     "activationExpiresAt": "2026-12-02T12:50:00.074Z",
     "supersededAt": "2026-12-02T12:00:34.545Z",
     "supersededReason": "New payment amount selected"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-0B5A0B9CBA0AAB81",
+    "customerName": "Happiness Thursday Akpan",
+    "email": "happinessakpan064@gmail.com",
+    "phone": "07030680064",
+    "passwordHash": "scrypt$f4db69393568910a74d16c6ef3a3aa08$1ddff714517e36411c625fbbe88a757b9946f96bd705b6c0f43f7e8b8b31d4b6a604b3bd810ab85314cf58ee54d394ccd535a6297f634d21d1845c8c6ab4685d",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "paga",
+    "provider": "movantra",
+    "reference": "rc_1796212836477_60795aad15",
+    "status": "pending",
+    "statusTokenHash": "9dce45f60cf1ee577f50d350d5c9100294d7bf35ad64ca022ea91a76cd2d857c",
+    "activation": true,
+    "createdAt": "2026-12-02T12:00:37.585Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-02T12:50:37.585Z"
   }
 ]
