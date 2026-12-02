@@ -37331,5 +37331,23 @@
     "activationExpiresAt": "2026-12-02T18:54:10.101Z",
     "supersededAt": "2026-12-02T18:04:13.564Z",
     "supersededReason": "New payment amount selected"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-99166445BF366B4A",
+    "customerName": "Onojeta splendid",
+    "email": "splendidkvibes@gmail.com",
+    "phone": "08076250991",
+    "passwordHash": "scrypt$c4d283eac472891571eed60e89d6017e$d8ff31a446602e6e28d930846bd47681a5b8a57281cce50e5b961c22b99ab11d2a7826b955f097057043de030f89b617acc11d97fb5593f505086ddfa16f665f",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "paga",
+    "provider": "movantra",
+    "reference": "rc_1796234655174_97cbd8341d",
+    "status": "pending",
+    "statusTokenHash": "64f17fd14d1d26503f0c0ae7c7c6354f59b02b8a7a47675bb6747a366bad222c",
+    "activation": true,
+    "createdAt": "2026-12-02T18:04:16.142Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-02T18:54:16.142Z"
   }
 ]
