@@ -37393,18 +37393,19 @@
     "customerName": "Iwuji chidera Maryjane",
     "email": "iwujichidera91@gmail.com",
     "phone": "07079955287",
-    "passwordHash": "scrypt$7f19e208d5c6b2d6ec1a2ea563031706$fc4888ab0c9aab4788b8e5cffbb21680683998c3e6c9371e931fbeb1bc080bed24cff5d3e02e82898dc8294f63a745a32dc0312ffb36915706cd6892e23771dd",
+    "passwordHash": null,
     "amount": 3700,
     "amountKobo": 370000,
     "method": "paga",
     "provider": "movantra",
     "reference": "rc_1796234872956_8f3dc0d3e5",
-    "status": "pending",
+    "status": "approved",
     "statusTokenHash": "caf459c54056832705703fe0223d2690f2212788db28f8c216c5441fa641cfe5",
     "activation": true,
     "createdAt": "2026-12-02T18:07:53.881Z",
-    "processedAt": null,
-    "activationExpiresAt": "2026-12-02T18:57:53.881Z"
+    "processedAt": "2026-12-02T18:09:20.208Z",
+    "activationExpiresAt": "2026-12-02T18:57:53.881Z",
+    "approvalSource": "movantra_webhook"
   },
   {
     "id": "PAY-RIDELESSCHAT-CF598B9A59865D96",
