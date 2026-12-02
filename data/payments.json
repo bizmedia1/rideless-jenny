@@ -34676,5 +34676,23 @@
     "activationExpiresAt": "2026-12-02T08:50:08.311Z",
     "supersededAt": "2026-12-02T08:00:34.714Z",
     "supersededReason": "New payment amount selected"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-9200D714C02705E6",
+    "customerName": "David perpetual chimaobi",
+    "email": "perpetualchimaobi0@gmail.com",
+    "phone": "08163292083",
+    "passwordHash": "scrypt$7215893fc8e3459a03386e731d598307$43dd8dc3ca12d8b9154dd576e5b1b4a260e732cbc443499d2d71e3e3beaceaf9e834c2981e711942a21a1e1c126aa151b2fc85790c69f760c65b6b46717a2209",
+    "amount": 5200,
+    "amountKobo": 520000,
+    "method": "paga",
+    "provider": "movantra",
+    "reference": "rc_1796198436315_0ff69ab1c5",
+    "status": "pending",
+    "statusTokenHash": "16af748213bb35ea95e768fc22c941d932fafe6b70947bc8f0b1aa84e53cea58",
+    "activation": true,
+    "createdAt": "2026-12-02T08:00:37.199Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-02T08:50:37.198Z"
   }
 ]
