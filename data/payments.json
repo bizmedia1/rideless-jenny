@@ -39068,5 +39068,23 @@
     "activationExpiresAt": "2026-12-02T21:02:54.543Z",
     "supersededAt": "2026-12-02T20:13:02.530Z",
     "supersededReason": "New payment amount selected"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-9081C92E32FA34E1",
+    "customerName": "Sunday Caroline",
+    "email": "sundaycaroline2008@gmail.com",
+    "phone": "08128004338",
+    "passwordHash": "scrypt$814a9b1bb30bd41ee5e18f6665141054$ea28ff2e6488202cbaea87f33c9052cf03c0e57c96b2f8efa9d395b4f4a935ef3a6df55ea84fe1a6ae913191851ddf0553b83958af92c6483bffedc45d5fa77d",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "paga",
+    "provider": "movantra",
+    "reference": "rc_1796242384342_7b0a57d68b",
+    "status": "pending",
+    "statusTokenHash": "66ce7d65bd60b449a516b0c7720ebe48ee8407bb02b7dadf27c154cd9c71efe4",
+    "activation": true,
+    "createdAt": "2026-12-02T20:13:05.534Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-02T21:03:05.534Z"
   }
 ]
