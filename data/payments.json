@@ -39717,5 +39717,23 @@
     "activationExpiresAt": "2026-12-02T23:34:15.621Z",
     "supersededAt": "2026-12-02T22:44:25.116Z",
     "supersededReason": "New payment amount selected"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-4D1DAAF67CB9E0C3",
+    "customerName": "Chisom Michael",
+    "email": "mitchking169@gmail.com",
+    "phone": "09137619596",
+    "passwordHash": "scrypt$74d01f56bd31cecd24cbabb6e6d88484$d3bdf26abd156d623237729fe9581a01cc688ae0b8b4606811f7485e10dddc8fcd55f44e307dd494782b3fc8f1d1f1e9bb862b04350ba2a77542397ae94fce53",
+    "amount": 5200,
+    "amountKobo": 520000,
+    "method": "paga",
+    "provider": "movantra",
+    "reference": "rc_1796251466988_03569d5288",
+    "status": "pending",
+    "statusTokenHash": "fbd11eee3f796c85864bb5664da32e3f80ba583903c92b68eb52f4acf22deefe",
+    "activation": true,
+    "createdAt": "2026-12-02T22:44:27.910Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-02T23:34:27.910Z"
   }
 ]
