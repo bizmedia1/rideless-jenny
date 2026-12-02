@@ -2009,19 +2009,10 @@
     "expiresAt": 1798830213392
   },
   {
-    "id": "e8c12394-eb2e-4b86-87a4-faae9dc7ec8c",
-    "tokenHash": "711f0bceab9495704ddfc293dac0ec19850927a8df8b999d6dd23049cd53eaab",
-    "userId": "RC-USER-99AAAC4A72CE844F",
-    "paymentId": "PAY-RIDELESSCHAT-C32CA1EC911F8B63",
-    "createdAt": "2026-12-02T19:08:27.122Z",
-    "expiresAt": "2027-01-01T19:08:27.122Z"
-  },
-  {
-    "id": "b6883cb6-7ca2-4117-a66f-c10a8f612cd6",
-    "tokenHash": "79abde0370679272aebeee6d8991660e87e3ddf2e0fb2f48f3846dc36e39c5fa",
-    "userId": "RC-USER-B8522F82B3A1C202",
-    "paymentId": "PAY-RIDELESSCHAT-6D74AAF91C92B1B8",
-    "createdAt": "2026-12-02T19:20:49.978Z",
-    "expiresAt": "2027-01-01T19:20:49.978Z"
+    "id": "df3158ac-a507-4684-9234-b4f9bbb947f9",
+    "userId": "RC-USER-17C53E24A228F506",
+    "tokenHash": "ecfcd21a84a84eade692991b223e0b4851323990a872cfbfebba8c7fdb8ffb33",
+    "createdAt": "2026-12-02T19:29:28.289Z",
+    "expiresAt": 1798831768289
   }
 ]
