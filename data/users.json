@@ -3639,5 +3639,16 @@
     "paymentId": "PAY-RIDELESSCHAT-CA23FC52B6FE9B65",
     "createdAt": "2026-12-02T18:09:18.873Z",
     "activatedAt": "2026-12-02T18:09:18.873Z"
+  },
+  {
+    "id": "RC-USER-815233DA958A53C4",
+    "fullName": "Victory",
+    "email": "victorybjohn@gmail.com",
+    "phone": "09077348804",
+    "passwordHash": "scrypt$1bff0afae8cd093dc4058edeacd7a726$9d25b340f9343687523fbfb7a2e66e819d7c1f3108ed7aeda8bc40cb92c7de9723afbf1368eb1012e9ab7cc618338e2337c6693884821a77ffd78e568174b5f2",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-3FA59458EC57B724",
+    "createdAt": "2026-12-02T18:16:46.515Z",
+    "activatedAt": "2026-12-02T18:16:46.515Z"
   }
 ]
