@@ -39289,5 +39289,23 @@
     "activationExpiresAt": "2026-12-02T22:12:03.539Z",
     "supersededAt": "2026-12-02T21:22:30.120Z",
     "supersededReason": "New payment amount selected"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-357905A2CE5BAA1C",
+    "customerName": "Ahmad Muhammad",
+    "email": "lawalahamd6@gmail.com",
+    "phone": "07058333673",
+    "passwordHash": "scrypt$b41b6e49127a38a9436b903e04a67cf5$107a847e7a06e8d0e867380eebbacdbfa2db348f8acb4f3f0f94d41967b99be15b7be089f12d20b2fe36459fdeaf27603dde5be5575144b96e9e60ab12fe5ed7",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "paga",
+    "provider": "movantra",
+    "reference": "rc_1796246553089_46fc46ddcb",
+    "status": "pending",
+    "statusTokenHash": "bb4d5bb335f40f367394fb567be938992ed57b146a13f48d1c4d25db0008fb9d",
+    "activation": true,
+    "createdAt": "2026-12-02T21:22:34.132Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-02T22:12:34.131Z"
   }
 ]
