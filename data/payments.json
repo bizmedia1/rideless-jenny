@@ -34130,5 +34130,23 @@
     "createdAt": "2026-12-02T00:39:15.017Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-02T01:29:15.016Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-4FD1DE2CEFE29A55",
+    "customerName": "Idris Abubakar",
+    "email": "abubakaridri2026@gmail.com",
+    "phone": "09064192928",
+    "passwordHash": "scrypt$d348445c67f5135fa16dbe27b19d5b20$b9f5e5b082853faf4202d6d04eae5e7104f834c4f3c68ff56289d953bc0630455dfa965a556f0ea56d7a8e9bc834a9c96b2848909fef3a61726a6ef707e37f41",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "paga",
+    "provider": "movantra",
+    "reference": "rc_1796173122048_9fc858b14b",
+    "status": "pending",
+    "statusTokenHash": "52679396e97bd959200b61a8b6f303141639c24f2b1fe31ad8c52fbc946893cb",
+    "activation": true,
+    "createdAt": "2026-12-02T00:58:43.418Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-02T01:48:43.418Z"
   }
 ]
