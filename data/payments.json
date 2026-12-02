@@ -34840,5 +34840,23 @@
     "activationExpiresAt": "2026-12-02T10:30:21.368Z",
     "supersededAt": "2026-12-02T09:40:38.878Z",
     "supersededReason": "New payment amount selected"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-385696BB62863175",
+    "customerName": "Joy",
+    "email": "chikakanife23@gmail.com",
+    "phone": "08161199553",
+    "passwordHash": "scrypt$ae4f0e927f5904571bafc6a506070a64$4b425ba390d8cc1e76febd255b6c584ebad0b72d027b77a9ba148697a2b985809857e4795acd87b28f65aec8504828bd94bd466397af50137daad451a3d8333e",
+    "amount": 5200,
+    "amountKobo": 520000,
+    "method": "paga",
+    "provider": "movantra",
+    "reference": "rc_1796204440323_8272d09bd1",
+    "status": "pending",
+    "statusTokenHash": "22c1578326ca3a435649e5299d112abcd71be05ce080cc99f251e8f3d8a2e57e",
+    "activation": true,
+    "createdAt": "2026-12-02T09:40:41.615Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-02T10:30:41.615Z"
   }
 ]
