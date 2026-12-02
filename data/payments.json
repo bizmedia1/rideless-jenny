@@ -37508,18 +37508,19 @@
     "customerName": "Victory",
     "email": "victorybjohn@gmail.com",
     "phone": "09077348804",
-    "passwordHash": "scrypt$1bff0afae8cd093dc4058edeacd7a726$9d25b340f9343687523fbfb7a2e66e819d7c1f3108ed7aeda8bc40cb92c7de9723afbf1368eb1012e9ab7cc618338e2337c6693884821a77ffd78e568174b5f2",
+    "passwordHash": null,
     "amount": 3700,
     "amountKobo": 370000,
     "method": "paga",
     "provider": "movantra",
     "reference": "rc_1796235145078_2db18dffb1",
-    "status": "pending",
+    "status": "approved",
     "statusTokenHash": "09715c4b39c47f3ad1847113abef7b4a9cc9b1e28113c655891d08a4700213a5",
     "activation": true,
     "createdAt": "2026-12-02T18:12:26.233Z",
-    "processedAt": null,
-    "activationExpiresAt": "2026-12-02T19:02:26.233Z"
+    "processedAt": "2026-12-02T18:16:47.836Z",
+    "activationExpiresAt": "2026-12-02T19:02:26.233Z",
+    "approvalSource": "movantra_webhook"
   },
   {
     "id": "PAY-RIDELESSCHAT-CD3AE99A50CADCE2",
