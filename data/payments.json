@@ -33864,5 +33864,23 @@
     "activationExpiresAt": "2026-12-02T00:58:27.967Z",
     "supersededAt": "2026-12-02T00:08:42.024Z",
     "supersededReason": "New payment amount selected"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-DD9269ACBE902C98",
+    "customerName": "Chizaram Angel ugwu",
+    "email": "chiobyno2002@gmail.com",
+    "phone": "07015799519",
+    "passwordHash": "scrypt$b8046e25f76885e4ebe9d227ee4dd6fb$cb83450deb2360f5bebb4c6668d71b85565048a86380e3a77575b4e8d1875477d3d0b04ecb3749b2311bb0b64802679abff5021ad2cca58b83324c57575bd427",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "paga",
+    "provider": "movantra",
+    "reference": "rc_1796170123606_b868f69879",
+    "status": "pending",
+    "statusTokenHash": "253c3a150bab6ab27dfdd7a01cc3065484743ce9b28282503a981e023ec3a011",
+    "activation": true,
+    "createdAt": "2026-12-02T00:08:44.695Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-02T00:58:44.695Z"
   }
 ]
