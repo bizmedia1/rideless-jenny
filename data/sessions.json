@@ -1979,5 +1979,12 @@
     "tokenHash": "fdf60580a6b3d6b7d35493d4e49dc1cd460e31b8e72fa3421e01723e7bcb2c5f",
     "createdAt": "2026-12-02T18:02:24.228Z",
     "expiresAt": 1798826544228
+  },
+  {
+    "id": "1684dc4d-a341-4513-bd15-a37953a639e3",
+    "userId": "RC-USER-B6B7AD2A5005A549",
+    "tokenHash": "04409055ab5a4f561b4a786b035a21289842894d49b828d082a065d61718b218",
+    "createdAt": "2026-12-02T18:06:51.512Z",
+    "expiresAt": 1798826811512
   }
 ]
