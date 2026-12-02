@@ -34298,5 +34298,23 @@
     "activationExpiresAt": "2026-12-02T05:02:04.541Z",
     "supersededAt": "2026-12-02T04:13:56.403Z",
     "supersededReason": "New payment amount selected"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-FFF8B70131CB0EC2",
+    "customerName": "Abdul Muminu",
+    "email": "muminuabdul140@gmail.com",
+    "phone": "09064701091",
+    "passwordHash": "scrypt$ac88f2863165a79acfdcb10cdd25bbab$620fb331a2621c2021de8e315e20048493ea8cde8d13754ac510bed7d3fb16b3b582a83be4bac4b6f116298167a3ea699eaed01c9a8ad566a5b06b11e4392833",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "paga",
+    "provider": "movantra",
+    "reference": "rc_1796184838078_5756fa3140",
+    "status": "pending",
+    "statusTokenHash": "477e06cf3da4dca2793291a2d74e47321aee8e0f7d1b287c539b3572e7dbc038",
+    "activation": true,
+    "createdAt": "2026-12-02T04:13:59.272Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-02T05:03:59.271Z"
   }
 ]
