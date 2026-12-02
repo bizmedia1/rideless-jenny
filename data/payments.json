@@ -35190,5 +35190,23 @@
     "createdAt": "2026-12-02T11:09:03.766Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-02T11:59:03.766Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-A17C43220F989BDE",
+    "customerName": "Obetta Darlington olisa",
+    "email": "olisaemekaobetta@gmail.com",
+    "phone": "09167176110",
+    "passwordHash": "scrypt$4daf93167b155b97db8ab3b7f971259b$3245c127d69ca643f0b83dcac8613968e7eb6820c0f11e5ea4699527c66ac2413850ba6007c2d1f4ebf172b7a331bf9ff09da301e340c5bd9c4fd17949b738e1",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "paga",
+    "provider": "movantra",
+    "reference": "rc_1796210015493_595fbe20eb",
+    "status": "pending",
+    "statusTokenHash": "473c73b09814876c3d2aefbd101ba2ff2d28b1e333faa2606d8beabda861b9ee",
+    "activation": true,
+    "createdAt": "2026-12-02T11:13:37.010Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-02T12:03:37.010Z"
   }
 ]
