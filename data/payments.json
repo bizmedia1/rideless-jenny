@@ -34638,5 +34638,23 @@
     "createdAt": "2026-12-02T07:49:50.696Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-02T08:39:50.696Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-BE119C498C1C09CC",
+    "customerName": "Favour odinaka",
+    "email": "odinakabeauty12@gmail.com",
+    "phone": "07031386729",
+    "passwordHash": "scrypt$e9468e5d7ac32bac6fce45487510a2c5$28fb78d771f44cccb19116c8480fc0c6b3b13d4d9895579c20af3c76d59e14100c7bb358a2e0f89d031787fefef771a9fc1b2df8a0c2e2646c9308234163e86f",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "paga",
+    "provider": "movantra",
+    "reference": "rc_1796198006004_c7e6c5a413",
+    "status": "pending",
+    "statusTokenHash": "830b3d3476932272cab2640126ce171f1547625f9da9d79b63ca4356cf384ae1",
+    "activation": true,
+    "createdAt": "2026-12-02T07:53:28.331Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-02T08:43:28.331Z"
   }
 ]
