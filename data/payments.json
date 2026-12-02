@@ -36759,5 +36759,23 @@
     "activationExpiresAt": "2026-12-02T18:10:23.035Z",
     "supersededAt": "2026-12-02T17:21:25.266Z",
     "supersededReason": "New payment amount selected"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-4AE3BCDA635EF4EB",
+    "customerName": "Seidoughe Godpower",
+    "email": "godpowerseidoughe@gmail.com",
+    "phone": "07058754887",
+    "passwordHash": "scrypt$c85790521498dabf6bafd6e8b1834677$98736196814b0e566f726f917498110a8c1381099ba11a9e5324505385e737df17825bf964a61db616fea1fd10b1b77045210c86dadae311064074971a475156",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "paga",
+    "provider": "movantra",
+    "reference": "rc_1796232086821_5e3f67474b",
+    "status": "pending",
+    "statusTokenHash": "a9eecfff128f16d05f5128d08105a48cc4e2d9c7246bf8e89eb25ab2f5daa480",
+    "activation": true,
+    "createdAt": "2026-12-02T17:21:27.767Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-02T18:11:27.767Z"
   }
 ]
