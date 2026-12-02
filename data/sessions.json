@@ -2002,11 +2002,10 @@
     "expiresAt": 1798827509633
   },
   {
-    "id": "069dd7a0-d6e0-4555-9796-a5939dd48114",
-    "tokenHash": "56d9f255a12f0867b85ba6f4cb3c6bac6c10d315964ae83a5f1d3106290dab0c",
-    "userId": "RC-USER-73A813D0F955F660",
-    "paymentId": "PAY-RIDELESSCHAT-B16541D23B628759",
-    "createdAt": "2026-12-02T19:02:54.712Z",
-    "expiresAt": "2027-01-01T19:02:54.712Z"
+    "id": "3f90483d-33a5-4b15-90a8-0ab221e533bc",
+    "userId": "RC-USER-40C56A576E2A6B66",
+    "tokenHash": "70515cadb450a62999b09c4a1eadf6c5b1a85a2ada233a15afe7b8004f224f7b",
+    "createdAt": "2026-12-02T19:03:33.392Z",
+    "expiresAt": 1798830213392
   }
 ]
