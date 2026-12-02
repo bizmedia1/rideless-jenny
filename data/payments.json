@@ -35136,5 +35136,23 @@
     "activationExpiresAt": "2026-12-02T11:40:35.917Z",
     "supersededAt": "2026-12-02T10:50:39.006Z",
     "supersededReason": "New payment amount selected"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-D787C8933C2D2674",
+    "customerName": "Okoye Gideon Ebuka",
+    "email": "okoyegideon38@gmail.com",
+    "phone": "+2349133489629",
+    "passwordHash": "scrypt$9aeb71f44cac23888f63e359e6271437$505ecc6cc7106a55fec4b6313a38e6cb9c5dc9e0911365ec16d0933364ddad912a952b0d8fd56618781f5e0cf7ca70ded07e6014e474e5670c56c92c0db029e6",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "paga",
+    "provider": "movantra",
+    "reference": "rc_1796208640617_d857e5609f",
+    "status": "pending",
+    "statusTokenHash": "8bcaf5af370f0a25f8d7b305f742076b3cb6d24f5a4492e3eae377a68dd30c6f",
+    "activation": true,
+    "createdAt": "2026-12-02T10:50:41.636Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-02T11:40:41.636Z"
   }
 ]
