@@ -38260,18 +38260,19 @@
     "customerName": "Adie Grace iyaji",
     "email": "graceadie395@gmail.com",
     "phone": "09060450783",
-    "passwordHash": "scrypt$994486228d8d7e6a188291a87011b18d$75dbd3574df787a675845b2462d2940d2ce06e0935a25c083fb3ee911bf9401089c8eb8c363c5cd81061ddd5f1b3bdb23564032d493434daf683d768e9a0305a",
+    "passwordHash": null,
     "amount": 5200,
     "amountKobo": 520000,
     "method": "paga",
     "provider": "movantra",
     "reference": "rc_1796237992584_f52c59a885",
-    "status": "pending",
+    "status": "approved",
     "statusTokenHash": "a62407f123f53807d56985fcebd3e862e06eefaceaa08b4adcfa9300d83c8af8",
     "activation": true,
     "createdAt": "2026-12-02T18:59:53.822Z",
-    "processedAt": null,
-    "activationExpiresAt": "2026-12-02T19:49:53.822Z"
+    "processedAt": "2026-12-02T19:02:58.005Z",
+    "activationExpiresAt": "2026-12-02T19:49:53.822Z",
+    "approvalSource": "movantra_webhook"
   },
   {
     "id": "PAY-RIDELESSCHAT-6A47BE37C09BDFF7",
