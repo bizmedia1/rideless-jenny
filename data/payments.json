@@ -35952,5 +35952,23 @@
     "activationExpiresAt": "2026-12-02T14:28:14.842Z",
     "supersededAt": "2026-12-02T13:38:17.913Z",
     "supersededReason": "New payment amount selected"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-7398A614E54229B1",
+    "customerName": "Jennifer Emmanuel",
+    "email": "anifestus38@gmail.com",
+    "phone": "08119346539",
+    "passwordHash": "scrypt$34d1b045079ae47b058efdc6b5a49c72$5e2cccb5b8bebfebee6203755a506218939b4847dbc3803c4e586fb3e639258b675365966f1bc50f0a7e50b5bfdd7627cf369163db3b08ef83eac512a0c4d382",
+    "amount": 5200,
+    "amountKobo": 520000,
+    "method": "paga",
+    "provider": "movantra",
+    "reference": "rc_1796218699532_f660e04e89",
+    "status": "pending",
+    "statusTokenHash": "8ce6cfa965dad7b2f90e508b8bcb7a96040669b92dcc76a8d09af9cd7caca68b",
+    "activation": true,
+    "createdAt": "2026-12-02T13:38:20.460Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-02T14:28:20.460Z"
   }
 ]
