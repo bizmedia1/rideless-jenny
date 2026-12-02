@@ -3694,5 +3694,16 @@
     "paymentId": "PAY-RIDELESSCHAT-C32CA1EC911F8B63",
     "createdAt": "2026-12-02T19:08:23.283Z",
     "activatedAt": "2026-12-02T19:08:23.283Z"
+  },
+  {
+    "id": "RC-USER-B8522F82B3A1C202",
+    "fullName": "Ifoulimre",
+    "email": "ifoulimre3@gmail.com",
+    "phone": "09018989817",
+    "passwordHash": "scrypt$8f8edf81554dbd1f18cc29f5f8916180$464ed18daeeb84495ac598b1bb20bb6198ec505280de03e4587ce04f22682cf6457c358d123ad32563703e872bdac38afb82ca500f5cfd9cb395178d7276dc3f",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-6D74AAF91C92B1B8",
+    "createdAt": "2026-12-02T19:20:44.323Z",
+    "activatedAt": "2026-12-02T19:20:44.323Z"
   }
 ]
