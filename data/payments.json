@@ -39195,5 +39195,23 @@
     "processedAt": "2026-12-02T20:51:43.289Z",
     "activationExpiresAt": "2026-12-02T21:38:29.474Z",
     "approvalSource": "movantra_webhook"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-31FA7DF499168E40",
+    "customerName": "Precious John",
+    "email": "precious247v@gmail.com",
+    "phone": "2347036216427",
+    "passwordHash": "scrypt$97dc8833029273179b1426529ea15f8c$fa74d4910f16c6e4ab1d55e32ccb0e9f06feda3fa45f0bdb683599de7a97a684cc9ea4ae4bd217ce88ea7286b7be6f9e16da403989f0e5becf9227df0b26e791",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "paga",
+    "provider": "movantra",
+    "reference": "rc_1796244779603_f1c273c923",
+    "status": "pending",
+    "statusTokenHash": "e4e9fa093f7c38b9b09cdd36ed19ce632c8a72b1fcd4edf736508444356af457",
+    "activation": true,
+    "createdAt": "2026-12-02T20:53:01.308Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-02T21:43:01.307Z"
   }
 ]
