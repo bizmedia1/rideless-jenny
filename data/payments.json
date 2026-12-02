@@ -33980,5 +33980,23 @@
     "createdAt": "2026-12-02T00:13:45.093Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-02T01:03:45.093Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-DF3DE89650D48E54",
+    "customerName": "Simon Rofiat",
+    "email": "simonrofiat@gmail.com",
+    "phone": "09124273633",
+    "passwordHash": "scrypt$c234c449505a3beb3a4f82f73048bbc5$de5da49268b62378d82bd16a8605c4d07e0fcd134677f90010252f30c6e04f1bbdcbeab514ce8d3e5688d4e56cea4b07ca37f8b705c9fbc11eb292c6ec0251b2",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "paga",
+    "provider": "movantra",
+    "reference": "rc_1796170605073_fcaa60a1f7",
+    "status": "pending",
+    "statusTokenHash": "8ebed175d79449b52f3bbd8e66b47c3be5c0d149906688a100645434cf786aa9",
+    "activation": true,
+    "createdAt": "2026-12-02T00:16:46.309Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-02T01:06:46.309Z"
   }
 ]
