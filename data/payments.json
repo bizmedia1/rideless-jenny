@@ -34224,5 +34224,23 @@
     "activationExpiresAt": "2026-12-02T02:56:24.860Z",
     "supersededAt": "2026-12-02T02:06:40.580Z",
     "supersededReason": "New payment amount selected"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-91A0939F75C2982B",
+    "customerName": "Av blinks",
+    "email": "avblinks4@gmail.com",
+    "phone": "+224612840698",
+    "passwordHash": "scrypt$5becfea0a8af80561bb1f42c5b8de1e0$7911aee3b1492807f0257e53f5f57053887460b7d7af22725ea750de2f95cf0286004a46a22b44e14d8363ecad4729f62e7442efddaaa6f8a493580192b931dd",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "paga",
+    "provider": "movantra",
+    "reference": "rc_1796177202798_58d39a29ce",
+    "status": "pending",
+    "statusTokenHash": "c06ec647de75545681e812b19384ed7fa6c00d71c0e709a58259a2380656d29e",
+    "activation": true,
+    "createdAt": "2026-12-02T02:06:44.221Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-02T02:56:44.221Z"
   }
 ]
