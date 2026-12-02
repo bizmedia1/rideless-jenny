@@ -39220,18 +39220,19 @@
     "customerName": "Jibade Adeoba",
     "email": "jibadeadeoba15@gmail.com",
     "phone": "+2348129117618",
-    "passwordHash": "scrypt$00277323fb2212e53f66f5b7b2a5c43d$33f204fba5096716e3babfd123201019f365e5a69c76390055f0eb31b23adc08c3ddbc586fbbf4dd1f31c2a52c955e6a9e8ae6a3ed490e3f973328bb94b840d5",
+    "passwordHash": null,
     "amount": 5200,
     "amountKobo": 520000,
     "method": "paga",
     "provider": "movantra",
     "reference": "rc_1796245609863_58e83308a5",
-    "status": "pending",
+    "status": "approved",
     "statusTokenHash": "9be20ec45ed40d06d4fc7fead299d6050d7117f3d68e5bef3dedea9695b1beda",
     "activation": true,
     "createdAt": "2026-12-02T21:06:51.195Z",
-    "processedAt": null,
-    "activationExpiresAt": "2026-12-02T21:56:51.194Z"
+    "processedAt": "2026-12-02T21:12:28.217Z",
+    "activationExpiresAt": "2026-12-02T21:56:51.194Z",
+    "approvalSource": "movantra_webhook"
   },
   {
     "id": "PAY-RIDELESSCHAT-BB9E13AB6697A765",
