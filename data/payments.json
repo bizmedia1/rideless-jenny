@@ -36268,17 +36268,18 @@
     "customerName": "Pamela Iniobong Edem",
     "email": "pamelaedem47@gmail.com",
     "phone": "09168595513",
-    "passwordHash": "scrypt$c9b6e6a24ca1f1e05def01d37cc197cf$a2ce10c2dc26b56d3ec579fc76075a09c9c1973ef86181c2760c26b8e1599148ba340e99e34c1117fcef30b6a603eef81bb604aad3c6fa9b2db09f705e292fa5",
+    "passwordHash": null,
     "amount": 3700,
     "amountKobo": 370000,
     "method": "paga",
     "provider": "movantra",
     "reference": "rc_1796223842869_afcc75b3d3",
-    "status": "pending",
+    "status": "approved",
     "statusTokenHash": "e8b513a12c686c08f735f265edf85439ef61a9b1a45bb27dc348774f0ac3a9e4",
     "activation": true,
     "createdAt": "2026-12-02T15:04:04.253Z",
-    "processedAt": null,
-    "activationExpiresAt": "2026-12-02T15:54:04.253Z"
+    "processedAt": "2026-12-02T15:05:42.561Z",
+    "activationExpiresAt": "2026-12-02T15:54:04.253Z",
+    "approvalSource": "movantra_webhook"
   }
 ]
