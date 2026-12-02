@@ -34712,5 +34712,23 @@
     "createdAt": "2026-12-02T08:13:01.411Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-02T09:03:01.410Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-7EDF52FC0AFBC712",
+    "customerName": "Augusta itam Eyonsa",
+    "email": "eyonsaaugustaitam@gmail.com",
+    "phone": "08144276464",
+    "passwordHash": "scrypt$86c3b2c4dd56f5095daaede395439e39$e76ac3b6b8491f448fc6f9ff5902fd6cd55733935367dcc6e913f45af7e4e1895e5e93a2e6e5d70a1929759249c5ab0704965f8eb0ded7c732626a2c571583d1",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "paga",
+    "provider": "movantra",
+    "reference": "rc_1796199800485_e691192661",
+    "status": "pending",
+    "statusTokenHash": "38cdf7de5d0efb6f4b8a673db0524e2d7b438e98f373b3750842a6fc1c1e1499",
+    "activation": true,
+    "createdAt": "2026-12-02T08:23:21.612Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-02T09:13:21.611Z"
   }
 ]
