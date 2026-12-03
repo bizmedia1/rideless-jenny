@@ -41303,11 +41303,13 @@
     "accountName": "LAJ BEST CONCEPT-Maksnls",
     "bankName": "PalmPay",
     "providerMode": "live",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "c6c595a1bef7df8cb5292982d384b04d168579dbe1fe5b16a63ea72ba1c696f1",
     "activation": true,
     "createdAt": "2026-12-03T21:44:21.576Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-03T22:34:23.449Z"
+    "activationExpiresAt": "2026-12-03T22:34:23.449Z",
+    "supersededAt": "2026-12-03T21:47:18.978Z",
+    "supersededReason": "New payment amount selected"
   }
 ]
