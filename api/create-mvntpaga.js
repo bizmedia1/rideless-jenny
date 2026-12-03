@@ -5,7 +5,7 @@ const PAYMENTS_FILE = "data/payments.json";
 const USERS_FILE = "data/users.json";
 
 const ACTIVATION_PRICES = {
-  3700: 370000,
+  100: 10000,
   5200: 520000
 };
 
