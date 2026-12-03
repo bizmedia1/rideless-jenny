@@ -40121,5 +40121,23 @@
     "createdAt": "2026-12-03T06:34:36.508Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-03T07:24:36.508Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-D87681FE53F21C66",
+    "customerName": "Christiana terkumbur",
+    "email": "andrewchristiana57@gmail.com",
+    "phone": "07065078185",
+    "passwordHash": "scrypt$74976ba05bb738ea7a946c7b18339ba6$de1ca30fbb0718b06306db84084d202e6f76dafd5a270eca13dce7a5d53bfd1766680d8c793bd8a5d7fb4f95faa0addda8c5800efaf44be37c2176320982aec5",
+    "amount": 5200,
+    "amountKobo": 520000,
+    "method": "paga",
+    "provider": "movantra",
+    "reference": "rc_1796280781682_5e404635fe",
+    "status": "pending",
+    "statusTokenHash": "9eb6d06f8910ad09721150abc6f176a09cc03c6bc1f3b06b775a051292a29395",
+    "activation": true,
+    "createdAt": "2026-12-03T06:53:02.993Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-03T07:43:02.993Z"
   }
 ]
