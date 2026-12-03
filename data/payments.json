@@ -41193,5 +41193,24 @@
     "activationExpiresAt": "2026-12-03T19:46:53.000Z",
     "approvalSource": "palmpay_verification",
     "providerPaymentStatus": true
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-DC800DAA7F8DB6D8",
+    "customerName": "Mikr",
+    "email": "mike@gmail.com",
+    "phone": "08069237125",
+    "passwordHash": "scrypt$89fddc2d54207bb08e0e5fca69bec17d$9ea46a749695d1e73381e81cb7f938ee1103b0738e73a86d97fb61bac1bcbe67b09f580b9da026c831051411681782fd09f225dc6b1b18de6dd3eddcd0437039",
+    "amount": 100,
+    "amountKobo": 10000,
+    "method": "palmpay",
+    "provider": "movantra",
+    "reference": "rc_1796330067571_47cd3af916",
+    "checkoutUrl": "https://checkout.palmpay.com/h5-checkout/?countryCode=NG&tntCode=PALMPAY&payToken=76FB151A5B32FD884B044740E1ECF4AC&orderNo=24261203203428034295&signKey=7pfWm32hFJBcUF9jTe_IVnU8h5cPuUSDjgEnPiM-wj8&signSession=24261203203428034295&appId=L260728141999587357421&productType=checkout&businessMode=three_mode&identityType=NEW&callable=%7B%22android%22%3A%22true%22%2C%22ios%22%3A%22true%22%7D",
+    "status": "pending",
+    "statusTokenHash": "4f6645e5fa5d160e7ab05d049b9638dd114433d89263693a30ab839c07ab356e",
+    "activation": true,
+    "createdAt": "2026-12-03T20:34:28.180Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-03T21:04:28.000Z"
   }
 ]
