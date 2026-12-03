@@ -40766,11 +40766,32 @@
     "provider": "movantra",
     "reference": "rc_1796293899936_a076e831a4",
     "checkoutUrl": "https://checkout.palmpay.com/h5-checkout/?countryCode=NG&tntCode=PALMPAY&payToken=0263F6F19609E01D9C7F11336BB9DB22&orderNo=24261203103140402453&signKey=IxNHF_EL0FveQtHXp34q9MQcVR0Lim-nfpr6Q-DSdlQ&signSession=24261203103140402453&appId=L260728141999587357421&productType=checkout&businessMode=three_mode&identityType=NEW&callable=%7B%22android%22%3A%22true%22%2C%22ios%22%3A%22true%22%7D",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "55254021de7e4f556b75d32bcf8ebe30fabb435f74295ac29798a70028293339",
     "activation": true,
     "createdAt": "2026-12-03T10:31:40.542Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-03T11:01:40.000Z"
+    "activationExpiresAt": "2026-12-03T11:01:40.000Z",
+    "supersededAt": "2026-12-03T10:33:30.844Z",
+    "supersededReason": "New payment amount selected"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-DDDC48A0308F780C",
+    "customerName": "Kudirah yakub",
+    "email": "kudirah6@gmail.com",
+    "phone": "08061702963",
+    "passwordHash": "scrypt$777a54f11ed4f8041f181fd294e849ea$fc2770458d6ca30758d8ac4d52e4461d0d1a8c1a0c4d13da63eb937e4bd67e61875523efe449570c5591e1c777a3b202e830e4378acdc767dd6020905518d727",
+    "amount": 100,
+    "amountKobo": 10000,
+    "method": "palmpay",
+    "provider": "movantra",
+    "reference": "rc_1796294010358_25f4afeed4",
+    "checkoutUrl": "https://checkout.palmpay.com/h5-checkout/?countryCode=NG&tntCode=PALMPAY&payToken=528169BD0C1C59E01B71CDB80A57CDBF&orderNo=24261203103330693402&signKey=vZ88BOCMDHodMByY5tVJkx7h3_2t6EV0v1jd5dLW9EM&signSession=24261203103330693402&appId=L260728141999587357421&productType=checkout&businessMode=three_mode&identityType=NEW&callable=%7B%22android%22%3A%22true%22%2C%22ios%22%3A%22true%22%7D",
+    "status": "pending",
+    "statusTokenHash": "4c500efcfc9d4327fdb4cdae4e04878e043cb0cb43b4804abc98f067bab9fa51",
+    "activation": true,
+    "createdAt": "2026-12-03T10:33:30.844Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-03T11:03:30.000Z"
   }
 ]
