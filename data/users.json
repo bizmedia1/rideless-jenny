@@ -3760,5 +3760,16 @@
     "paymentId": "PAY-RIDELESSCHAT-83E2F8721719688C",
     "createdAt": "2026-12-02T21:12:26.997Z",
     "activatedAt": "2026-12-02T21:12:26.998Z"
+  },
+  {
+    "id": "RC-USER-44E2CBCC08929E35",
+    "fullName": "Innocent igbaduwei",
+    "email": "innocentigbaduwei@gmail.com",
+    "phone": "08103932418",
+    "passwordHash": "scrypt$5820d12b9700d90043a44fc966276715$fadc030a142b0c8308f08bd282245d29b16176f51a31e21607bc78e872700e6f7b8f6ca2892f8662414f841d5c3dd436d9114db7b6a168bcee8b1c34036113ed",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-C7159BC7B9EDE9DF",
+    "createdAt": "2026-12-03T07:35:57.765Z",
+    "activatedAt": "2026-12-03T07:35:57.765Z"
   }
 ]
