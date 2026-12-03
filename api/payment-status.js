@@ -1,5 +1,6 @@
 
 const crypto = require("crypto");
+
 const {
   readJSON,
   writeJSON
@@ -69,6 +70,8 @@ function createSession(user) {
   };
 }
 
+/* PALMPAY VERIFICATION */
+
 async function verifyPalmPay(reference, secret) {
   const response = await fetch(
     "https://api.movantrapay.com/v1/palmpay/checkout/" +
@@ -82,21 +85,55 @@ async function verifyPalmPay(reference, secret) {
     }
   );
 
+  const raw = await response.text();
+
   let result;
 
   try {
-    result = await response.json();
+    result = JSON.parse(raw);
   } catch {
+    console.error(
+      "[RIDELESSCHAT PALMPAY VERIFY DIAGNOSTIC]",
+      JSON.stringify({
+        httpStatus: response.status,
+        responseType: "non-json",
+        responsePreview: raw.slice(0, 500)
+      })
+    );
+
     throw new Error("Invalid PalmPay verification response.");
   }
 
-  if (!response.ok || result.status !== true || !result.data) {
+  console.log(
+    "[RIDELESSCHAT PALMPAY VERIFY DIAGNOSTIC]",
+    JSON.stringify({
+      httpStatus: response.status,
+      topLevelKeys: Object.keys(result || {}),
+      statusValue: result.status,
+      hasData: !!result.data,
+      message: result.message || null
+    })
+  );
+
+  if (!response.ok) {
     throw new Error(
-      result.message || "Unable to verify PalmPay payment."
+      result.message || "PalmPay verification request failed."
     );
   }
 
-  return result.data;
+  if (result.status === false) {
+    throw new Error(
+      result.message || "PalmPay rejected the verification request."
+    );
+  }
+
+  const data = result.data || result;
+
+  if (!data || typeof data !== "object") {
+    throw new Error("PalmPay returned incomplete verification data.");
+  }
+
+  return data;
 }
 
 module.exports = async function handler(req, res) {
@@ -329,10 +366,11 @@ module.exports = async function handler(req, res) {
       });
     }
 
-    if (
-      verification.paid !== true &&
-      String(verification.status || "").toLowerCase() !== "paid"
-    ) {
+    const isPaid =
+      verification.paid === true ||
+      String(verification.status || "").toLowerCase() === "paid";
+
+    if (!isPaid) {
       const expiry = payment.activationExpiresAt
         ? new Date(payment.activationExpiresAt).getTime()
         : 0;
