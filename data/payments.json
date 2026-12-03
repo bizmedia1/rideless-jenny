@@ -40684,11 +40684,32 @@
     "provider": "movantra",
     "reference": "rc_1796292436053_4bb70a6c3d",
     "checkoutUrl": "https://checkout.palmpay.com/h5-checkout/?countryCode=NG&tntCode=PALMPAY&payToken=14DB364015C338E4586D852B1041F8B5&orderNo=24261203100716602220&signKey=34AHm8ovdL6YPidz_HVb2dzD_V-BrDbkHpihel-od1Y&signSession=24261203100716602220&appId=L260728141999587357421&productType=checkout&businessMode=three_mode&identityType=NEW&callable=%7B%22android%22%3A%22true%22%2C%22ios%22%3A%22true%22%7D",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "5b37c82d95dfbbb3f908260906e567445efd960867497db2566793efa0e70ef0",
     "activation": true,
     "createdAt": "2026-12-03T10:07:16.755Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-03T10:37:16.000Z"
+    "activationExpiresAt": "2026-12-03T10:37:16.000Z",
+    "supersededAt": "2026-12-03T10:09:20.689Z",
+    "supersededReason": "New payment amount selected"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-D824C35349CB7B13",
+    "customerName": "Blessing",
+    "email": "blessingfunmilayo024@gmail.com",
+    "phone": "08125593939",
+    "passwordHash": "scrypt$e49b1ac80f90291a21accec92c06311d$a80d13c43ed296f3cedaa208b025ce8b87a3892df4e9017a27421593290fa256a1534d51aa5ff40626f39f2b52938326ab897729d198019588d8de7e92af16e2",
+    "amount": 5200,
+    "amountKobo": 520000,
+    "method": "palmpay",
+    "provider": "movantra",
+    "reference": "rc_1796292560214_644d6a390d",
+    "checkoutUrl": "https://checkout.palmpay.com/h5-checkout/?countryCode=NG&tntCode=PALMPAY&payToken=07CAC4D3F89DA54C751C48812C285F20&orderNo=24261203100920543913&signKey=gbdzxDOhEmCcJwLjWewAllGR4IiUMmEACzeKBx_wdOY&signSession=24261203100920543913&appId=L260728141999587357421&productType=checkout&businessMode=three_mode&identityType=NEW&callable=%7B%22android%22%3A%22true%22%2C%22ios%22%3A%22true%22%7D",
+    "status": "pending",
+    "statusTokenHash": "3ce5b020fbde94a88ac6321f7cfd60e859277bf832a34bb442037e7cc409e990",
+    "activation": true,
+    "createdAt": "2026-12-03T10:09:20.689Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-03T10:39:20.000Z"
   }
 ]
