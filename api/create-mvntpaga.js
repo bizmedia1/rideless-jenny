@@ -343,7 +343,7 @@ module.exports = async function handler(req, res) {
       latestPayments,
       latestPaymentsResult.sha
     );
-
+  
     return send(res, 200, {
       status: true,
       paymentId,
