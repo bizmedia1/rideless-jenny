@@ -41014,5 +41014,24 @@
     "activationExpiresAt": "2026-12-03T13:20:11.000Z",
     "approvalSource": "palmpay_verification",
     "providerPaymentStatus": true
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-BEF89BB9C8511884",
+    "customerName": "Daniel I Nokot",
+    "email": "danielnokot@gmail.com",
+    "phone": "08029676662",
+    "passwordHash": "scrypt$5b00af736e7a27842973079b9de34f6f$e592951c6e684dca0aa94fd7ba855088f61c16c09ddfe30cb6325274ffec2592aa8182a78046c2912e71738f0caf62e89b347731f333d85a32813598f0778458",
+    "amount": 100,
+    "amountKobo": 10000,
+    "method": "palmpay",
+    "provider": "movantra",
+    "reference": "rc_1796305525615_2473fab8f3",
+    "checkoutUrl": "https://checkout.palmpay.com/h5-checkout/?countryCode=NG&tntCode=PALMPAY&payToken=6FBC0A5BBAE88FA3557BF9C6A64929AC&orderNo=24261203134526151620&signKey=_RBPo9rmda9wECD2VdrEXt2unoJG-FJDGdD5v48MWO0&signSession=24261203134526151620&appId=L260728141999587357421&productType=checkout&businessMode=three_mode&identityType=NEW&callable=%7B%22android%22%3A%22true%22%2C%22ios%22%3A%22true%22%7D",
+    "status": "pending",
+    "statusTokenHash": "805b7dcc4e7bb6faaa4f94e9ee2982f6e1948ddd457cbc2d7ac6b7f811ff852b",
+    "activation": true,
+    "createdAt": "2026-12-03T13:45:26.300Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-03T14:15:26.000Z"
   }
 ]
