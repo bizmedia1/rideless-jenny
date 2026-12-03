@@ -41054,5 +41054,24 @@
     "createdAt": "2026-12-03T14:25:08.992Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-03T14:55:08.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-24FF25F7000A7671",
+    "customerName": "Ununuma",
+    "email": "ununumalucky@gmail.com",
+    "phone": "09160735774",
+    "passwordHash": "scrypt$04fd004656c08fd8f551460a57b805ad$fa2d4d639f9415ab97a400f0c31fb0124fa12e5799b51e7e91c487ba2fee07bb3510b727f085501b833ace1cb093be6fb9f160264b0af694571935c67607b300",
+    "amount": 5200,
+    "amountKobo": 520000,
+    "method": "palmpay",
+    "provider": "movantra",
+    "reference": "rc_1796316274871_f582da689f",
+    "checkoutUrl": "https://checkout.palmpay.com/h5-checkout/?countryCode=NG&tntCode=PALMPAY&payToken=55052B3B963B3284F5D4906EE98E2E7E&orderNo=24261203164435415963&signKey=uCuQwcrXAMFASSn1XYmjkaJIneDuIUvjO-PbM9LurVo&signSession=24261203164435415963&appId=L260728141999587357421&productType=checkout&businessMode=three_mode&identityType=NEW&callable=%7B%22android%22%3A%22true%22%2C%22ios%22%3A%22true%22%7D",
+    "status": "pending",
+    "statusTokenHash": "80537a996649b3c9c0bdf9b5d2b645d622c08a96706622fe1fbffb5d423e41b4",
+    "activation": true,
+    "createdAt": "2026-12-03T16:44:35.573Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-03T17:14:35.000Z"
   }
 ]
