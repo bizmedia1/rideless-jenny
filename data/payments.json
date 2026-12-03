@@ -41111,5 +41111,24 @@
     "createdAt": "2026-12-03T18:18:40.969Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-03T18:48:40.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-2DE68897DCFD05C1",
+    "customerName": "Okemezi-Oharisi Princess",
+    "email": "okemezioharisideborah@gmail.com",
+    "phone": "07040828824",
+    "passwordHash": "scrypt$32a25d90f11b78b4bb13df2db059d712$41ce91cde0862ad641deea6fe74d6937211e94364048d27040af8f05cec98370baa6e9933fea30a4115d0311dfad175b8b684ca36874d31e33c9fea9301b2689",
+    "amount": 100,
+    "amountKobo": 10000,
+    "method": "palmpay",
+    "provider": "movantra",
+    "reference": "rc_1796322068241_8f0d2d874b",
+    "checkoutUrl": "https://checkout.palmpay.com/h5-checkout/?countryCode=NG&tntCode=PALMPAY&payToken=F271044FCE27680938C4AACD9806EB84&orderNo=24261203182108704122&signKey=T7wZzmJhFmiSgv2mSM7c5bDQlkeDApP5ieTgENpuOKs&signSession=24261203182108704122&appId=L260728141999587357421&productType=checkout&businessMode=three_mode&identityType=NEW&callable=%7B%22android%22%3A%22true%22%2C%22ios%22%3A%22true%22%7D",
+    "status": "pending",
+    "statusTokenHash": "5349cda9b46e211f42f08be13e9d1f28832b365d9d598f5d8bb6a51e17ce172d",
+    "activation": true,
+    "createdAt": "2026-12-03T18:21:08.866Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-03T18:51:08.000Z"
   }
 ]
