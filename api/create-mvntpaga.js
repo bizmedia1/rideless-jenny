@@ -343,7 +343,7 @@ module.exports = async function handler(req, res) {
       latestPayments,
       latestPaymentsResult.sha
     );
-  
+
     return send(res, 200, {
       status: true,
       paymentId,
@@ -362,7 +362,7 @@ module.exports = async function handler(req, res) {
       "[RIDELESSCHAT] PalmPay checkout creation error:",
       error.message
     );
-
+              
     return send(res, 500, {
       status: false,
       message: "Unable to start account activation. Please try again."
