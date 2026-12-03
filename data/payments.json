@@ -41178,18 +41178,20 @@
     "customerName": "Komolafe Sunday",
     "email": "komolafesunday335@gmail.com",
     "phone": "8064754593",
-    "passwordHash": "scrypt$b022c8fb7d7592a085a5d3e910763611$a3fce87b7f3abd2e9542e348dd289dae63da536fc35a6d5157fb6beb43f8b12fda96ac5acc3f8f23a4460624f4cd392d47f7dd7201c6f508f8d89a5a6ee69acb",
+    "passwordHash": null,
     "amount": 100,
     "amountKobo": 10000,
     "method": "palmpay",
     "provider": "movantra",
     "reference": "rc_1796325412605_996cc84a82",
     "checkoutUrl": "https://checkout.palmpay.com/h5-checkout/?countryCode=NG&tntCode=PALMPAY&payToken=E2ABEC17B69372A80698953B60276752&orderNo=24261203191653051529&signKey=vcAr8Romqz0EhnzMfcLfPJPcuP8RAjXEBRXbaoz_k7M&signSession=24261203191653051529&appId=L260728141999587357421&productType=checkout&businessMode=three_mode&identityType=NEW&callable=%7B%22android%22%3A%22true%22%2C%22ios%22%3A%22true%22%7D",
-    "status": "pending",
+    "status": "approved",
     "statusTokenHash": "c25a56bbae73f17bd12f312dca5cc36d572cc4f0b7976304877342ce28d71e2c",
     "activation": true,
     "createdAt": "2026-12-03T19:16:53.202Z",
-    "processedAt": null,
-    "activationExpiresAt": "2026-12-03T19:46:53.000Z"
+    "processedAt": "2026-12-03T19:21:59.091Z",
+    "activationExpiresAt": "2026-12-03T19:46:53.000Z",
+    "approvalSource": "palmpay_verification",
+    "providerPaymentStatus": true
   }
 ]
