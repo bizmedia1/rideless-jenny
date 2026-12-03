@@ -40067,5 +40067,23 @@
     "createdAt": "2026-12-03T06:09:29.982Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-03T06:59:29.981Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-F06666685C4F18C4",
+    "customerName": "Asibi Zidon",
+    "email": "asibi533@gmail.com",
+    "phone": "08142506916",
+    "passwordHash": "scrypt$2177a9a55ad6c89a32f43d64fdfd1d0c$2dbf055ec1a8a3eef70b88eaa607c8b9c0d421d3cdba93ab33b6ca5cdb260c58523c6c70293b2667472f38746f6370623c52682846c37760ab0609c82956fd30",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "paga",
+    "provider": "movantra",
+    "reference": "rc_1796278435015_b40506feb3",
+    "status": "pending",
+    "statusTokenHash": "338682417086859c01d2ba18df4043b2b70e642254b209ccea54f3571a0c70ab",
+    "activation": true,
+    "createdAt": "2026-12-03T06:13:56.390Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-03T07:03:56.389Z"
   }
 ]
