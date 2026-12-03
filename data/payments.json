@@ -40232,5 +40232,23 @@
     "createdAt": "2026-12-03T08:05:21.965Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-03T08:55:21.965Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-B71FEF95DB875AA6",
+    "customerName": "Lakan ksksn",
+    "email": "lskak@gmail.com",
+    "phone": "08102151515",
+    "passwordHash": "scrypt$21db3e756174e07192e3af30ddc8decc$6fb6c9a97c194360edd79704ffe9fd1ae4878709e92fefc3dd7c113c1fc8f1a873f5df1f9743d0be6c1777ca2400497b174458604fe6186bf54bdcbd7ba7f8cb",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "paga",
+    "provider": "movantra",
+    "reference": "rc_1796285414707_aebcb0633d",
+    "status": "pending",
+    "statusTokenHash": "5f6bb5201e13e7604d4464ca6e0d72c662e3bcb6cd8db200d24a7dfd1c1f9f3b",
+    "activation": true,
+    "createdAt": "2026-12-03T08:10:15.938Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-03T09:00:15.938Z"
   }
 ]
