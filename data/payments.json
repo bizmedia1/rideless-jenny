@@ -40288,5 +40288,24 @@
     "createdAt": "2026-12-03T09:04:28.793Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-03T09:34:28.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-C430378B852BE0CE",
+    "customerName": "Doubleman",
+    "email": "princedoubleman@gmail.com",
+    "phone": "08077756070",
+    "passwordHash": "scrypt$c9ce64757a35b7375d9402cc5c0ab0a8$64d413ac3c3f9fc83889c9241bae338531e1da4ff1906750b1a316ce223a04aa62c3c61a07bdda715e0350ac379c2760127ee927d63b4f9a8458404b9d5cb1c2",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "palmpay",
+    "provider": "movantra",
+    "reference": "rc_1796288877090_51c3f9e8de",
+    "checkoutUrl": "https://checkout.palmpay.com/h5-checkout/?countryCode=NG&tntCode=PALMPAY&payToken=75328F8482426DA5B3F6F3BF4411B1AA&orderNo=24261203090757448234&signKey=33KN-VbUOFYHnOjuJhn7_0fcXS9CWB0mkx-iTBiAiQ8&signSession=24261203090757448234&appId=L260728141999587357421&productType=checkout&businessMode=three_mode&identityType=NEW&callable=%7B%22android%22%3A%22true%22%2C%22ios%22%3A%22true%22%7D",
+    "status": "pending",
+    "statusTokenHash": "49b454406bbcdefcb530d654e01c5fcd72d92dc7c9c4971b8ad7f4ceee68f9d9",
+    "activation": true,
+    "createdAt": "2026-12-03T09:07:57.605Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-03T09:37:57.000Z"
   }
 ]
