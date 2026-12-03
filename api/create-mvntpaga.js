@@ -1,4 +1,3 @@
-
 const crypto = require("crypto");
 const { readJSON, writeJSON } = require("../lib/github-storage");
 
@@ -14,6 +13,9 @@ const ACTIVATION_EXPIRY_MINUTES = 50;
 
 const PALMPAY_CHECKOUT_URL =
   "https://api.movantrapay.com/v1/palmpay/checkout";
+
+const PALMPAY_RETURN_URL =
+  "https://ridelesschat.com.ng/?rideless_payment_return=1";
 
 function normalizeEmail(value) {
   return String(value || "").trim().toLowerCase();
@@ -148,10 +150,7 @@ module.exports = async function handler(req, res) {
       });
     }
 
-    const [usersResult] = await Promise.all([
-      readJSON(USERS_FILE, []),
-      readJSON(PAYMENTS_FILE, [])
-    ]);
+    const usersResult = await readJSON(USERS_FILE, []);
 
     const users = Array.isArray(usersResult.data)
       ? usersResult.data
@@ -180,13 +179,12 @@ module.exports = async function handler(req, res) {
       title: "Ridelesschat Account Activation",
       customer_name: customerName,
       customer_email: customerEmail,
-      customer_phone: customerPhone
-    };
+      customer_phone: customerPhone,
 
-    if (process.env.PALMPAY_CALLBACK_URL) {
-      providerPayload.callback_url =
-        process.env.PALMPAY_CALLBACK_URL;
-    }
+      // PalmPay browser return address
+      callback_url:
+        process.env.PALMPAY_CALLBACK_URL || PALMPAY_RETURN_URL
+    };
 
     const providerResponse = await fetch(
       PALMPAY_CHECKOUT_URL,
@@ -219,11 +217,6 @@ module.exports = async function handler(req, res) {
         "Invalid response received from PalmPay checkout."
       );
     }
-
-    /*
-     * PalmPay returns checkout fields at the top level.
-     * Also accept a nested data object for compatibility.
-     */
 
     const checkout =
       providerResult &&
@@ -305,12 +298,6 @@ module.exports = async function handler(req, res) {
       activationExpiresAt: expiresAt.toISOString()
     };
 
-    /*
-     * Re-read before saving.
-     * Preserve existing records and invalidate older
-     * pending activation attempts for this registration.
-     */
-
     const latestPaymentsResult = await readJSON(PAYMENTS_FILE, []);
 
     const latestPayments = Array.isArray(latestPaymentsResult.data)
@@ -362,7 +349,7 @@ module.exports = async function handler(req, res) {
       "[RIDELESSCHAT] PalmPay checkout creation error:",
       error.message
     );
-              
+
     return send(res, 500, {
       status: false,
       message: "Unable to start account activation. Please try again."
