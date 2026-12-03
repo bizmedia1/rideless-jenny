@@ -38152,12 +38152,14 @@
     "method": "paga",
     "provider": "movantra",
     "reference": "rc_1796237751039_1af0333994",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "cfa90602a9f43f2a0bbdece72811d2cabda1f80326b6df37805c8c8feb7a6033",
     "activation": true,
     "createdAt": "2026-12-02T18:55:57.174Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-02T19:45:57.174Z"
+    "activationExpiresAt": "2026-12-02T19:45:57.174Z",
+    "supersededAt": "2026-12-03T09:56:52.883Z",
+    "supersededReason": "New payment amount selected"
   },
   {
     "id": "PAY-RIDELESSCHAT-6D74AAF91C92B1B8",
@@ -40631,5 +40633,24 @@
     "createdAt": "2026-12-03T09:53:01.240Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-03T10:23:01.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-A0C5973ECC1AE634",
+    "customerName": "Precious  Raceal",
+    "email": "olatunjiorecious@gmail.com",
+    "phone": "08122115334",
+    "passwordHash": "scrypt$41632c5eaac83c31a7a93304bbca162d$cfe00fe21d384b82b7a71f5a04822dd6e19a613b671699aba2cda5c33ea30d59514d975a22bf10258a69dd8053524837a1d1b39cdc7fc902e071319f72f86cfe",
+    "amount": 100,
+    "amountKobo": 10000,
+    "method": "palmpay",
+    "provider": "movantra",
+    "reference": "rc_1796291812415_9540ce1d44",
+    "checkoutUrl": "https://checkout.palmpay.com/h5-checkout/?countryCode=NG&tntCode=PALMPAY&payToken=636E756CF2C425D164C784E752AD0D94&orderNo=24261203095652736329&signKey=I0r83AFR8N2jKhTQGzBYGMFSQs6DsM2ACwMFtziP-Uc&signSession=24261203095652736329&appId=L260728141999587357421&productType=checkout&businessMode=three_mode&identityType=NEW&callable=%7B%22android%22%3A%22true%22%2C%22ios%22%3A%22true%22%7D",
+    "status": "pending",
+    "statusTokenHash": "6c1c3f598e32f1ff9c6c854611720c76e3e58c9254bc3b6093481528cf9a3f29",
+    "activation": true,
+    "createdAt": "2026-12-03T09:56:52.883Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-03T10:26:52.000Z"
   }
 ]
