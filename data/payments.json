@@ -40511,5 +40511,24 @@
     "createdAt": "2026-12-03T09:35:10.678Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-03T10:05:10.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-5F2148B16ED5489B",
+    "customerName": "Asa winner Eghonghon",
+    "email": "asawinner72@icloud.com",
+    "phone": "07034069043",
+    "passwordHash": "scrypt$7cec93cf96c969548ec25656ba88a2d8$7b6cd23a26e489aaf7a417124ba7d0c1c529c2631dcc1e75837176182f35b9334886dfa362e43411dcae5ef637702e1bcc899c40fc80b5dbc82e12ca802f2c1c",
+    "amount": 5200,
+    "amountKobo": 520000,
+    "method": "palmpay",
+    "provider": "movantra",
+    "reference": "rc_1796290521078_86752553cc",
+    "checkoutUrl": "https://checkout.palmpay.com/h5-checkout/?countryCode=NG&tntCode=PALMPAY&payToken=8F4EC2F9227AEFA2A190D67B25AED0C2&orderNo=24261203093521406584&signKey=gyEjN9rsigoPZqs7_rQJDvllhbH3Y5W0DNv8b1yTjFY&signSession=24261203093521406584&appId=L260728141999587357421&productType=checkout&businessMode=three_mode&identityType=NEW&callable=%7B%22android%22%3A%22true%22%2C%22ios%22%3A%22true%22%7D",
+    "status": "pending",
+    "statusTokenHash": "ad951d6c9000b07d481d0849f21cd5ccae3f3fa319dbcb324be7553698d3453e",
+    "activation": true,
+    "createdAt": "2026-12-03T09:35:21.589Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-03T10:05:21.000Z"
   }
 ]
