@@ -19,6 +19,10 @@ const ACTIVATION_PRICES = {
 
 const EXPIRY_MINUTES = 30;
 
+function send(res, status, data) {
+  return res.status(status).json(data);
+}
+
 function normalizeEmail(value) {
   return String(value || "").trim().toLowerCase();
 }
@@ -47,19 +51,17 @@ function safeArray(value) {
   return Array.isArray(value) ? value : [];
 }
 
-function safeCompare(a, b) {
-  const first = Buffer.from(String(a || ""));
-  const second = Buffer.from(String(b || ""));
-
-  return first.length === second.length &&
-    crypto.timingSafeEqual(first, second);
-}
-
-function send(res, status, data) {
-  return res.status(status).json(data);
-}
-
 module.exports = async function handler(req, res) {
+  res.setHeader("Access-Control-Allow-Origin", "https://ridelesschat.com.ng");
+  res.setHeader("Access-Control-Allow-Methods", "POST, OPTIONS");
+  res.setHeader("Access-Control-Allow-Headers", "Content-Type");
+  res.setHeader("Access-Control-Max-Age", "86400");
+  res.setHeader("Cache-Control", "no-store");
+
+  if (req.method === "OPTIONS") {
+    return res.status(200).end();
+  }
+
   if (req.method !== "POST") {
     return send(res, 405, {
       success: false,
@@ -84,6 +86,7 @@ module.exports = async function handler(req, res) {
 
     const password = String(body.password || "");
     const amount = Number(body.amount);
+    const amountKobo = ACTIVATION_PRICES[amount];
 
     if (!customerName || !email || !phone || !password) {
       return send(res, 400, {
@@ -99,8 +102,6 @@ module.exports = async function handler(req, res) {
       });
     }
 
-    const amountKobo = ACTIVATION_PRICES[amount];
-
     if (!amountKobo) {
       return send(res, 400, {
         success: false,
@@ -108,9 +109,8 @@ module.exports = async function handler(req, res) {
       });
     }
 
-    const users = safeArray(
-      await readJSON(USERS_FILE, [])
-    );
+    const usersResult = await readJSON(USERS_FILE, []);
+    const users = safeArray(usersResult.data);
 
     const existingUser = users.find(user =>
       normalizeEmail(user.email) === email ||
@@ -124,14 +124,11 @@ module.exports = async function handler(req, res) {
       });
     }
 
-    const payments = safeArray(
-      await readJSON(PAYMENTS_FILE, [])
-    );
+    const paymentsResult = await readJSON(PAYMENTS_FILE, []);
+    const payments = safeArray(paymentsResult.data);
 
-    const now = new Date();
-    const nowISO = now.toISOString();
+    const nowISO = new Date().toISOString();
 
-    // Supersede previous pending registration attempts.
     for (const payment of payments) {
       if (
         payment.activation === true &&
@@ -167,13 +164,11 @@ module.exports = async function handler(req, res) {
       })
     });
 
-    let providerResult;
+    let providerResult = {};
 
     try {
       providerResult = await providerResponse.json();
-    } catch {
-      providerResult = {};
-    }
+    } catch {}
 
     if (!providerResponse.ok || !providerResult.payment) {
       console.error(
@@ -192,17 +187,9 @@ module.exports = async function handler(req, res) {
     const checkout = providerResult.payment;
 
     const reference = String(checkout.reference || "").trim();
-    const accountNumber = String(
-      checkout.account_number || ""
-    ).trim();
-
-    const accountName = String(
-      checkout.account_name || ""
-    ).trim();
-
-    const bankName = String(
-      checkout.bank_name || ""
-    ).trim();
+    const accountNumber = String(checkout.account_number || "").trim();
+    const accountName = String(checkout.account_name || "").trim();
+    const bankName = String(checkout.bank_name || "").trim();
 
     const returnedAmount = Number(
       checkout.total_kobo || checkout.amount_kobo
@@ -222,8 +209,7 @@ module.exports = async function handler(req, res) {
 
       return send(res, 502, {
         success: false,
-        message:
-          "The payment provider returned incomplete or incorrect payment details."
+        message: "Payment provider returned invalid payment details."
       });
     }
 
@@ -240,23 +226,22 @@ module.exports = async function handler(req, res) {
 
     const paymentRecord = {
       id: paymentId,
-      reference: reference,
+      reference,
 
-      customerName: customerName,
-      email: email,
-      phone: phone,
+      customerName,
+      email,
+      phone,
+      passwordHash,
 
-      passwordHash: passwordHash,
-
-      amount: amount,
-      amountKobo: amountKobo,
+      amount,
+      amountKobo,
 
       method: "checkout",
       provider: "movantra",
 
-      accountNumber: accountNumber,
-      accountName: accountName,
-      bankName: bankName,
+      accountNumber,
+      accountName,
+      bankName,
 
       status: "pending",
       statusTokenHash: hashToken(statusToken),
@@ -268,10 +253,8 @@ module.exports = async function handler(req, res) {
       activationExpiresAt: expiresAt
     };
 
-    // Re-read before saving to avoid overwriting newer payment records.
-    const latestPayments = safeArray(
-      await readJSON(PAYMENTS_FILE, [])
-    );
+    const latestResult = await readJSON(PAYMENTS_FILE, []);
+    const latestPayments = safeArray(latestResult.data);
 
     for (const payment of latestPayments) {
       if (
@@ -289,19 +272,23 @@ module.exports = async function handler(req, res) {
 
     latestPayments.push(paymentRecord);
 
-    await writeJSON(PAYMENTS_FILE, latestPayments);
+    await writeJSON(
+      PAYMENTS_FILE,
+      latestPayments,
+      latestResult.sha
+    );
 
     return send(res, 200, {
       success: true,
-      paymentId: paymentId,
-      statusToken: statusToken,
-      reference: reference,
+      paymentId,
+      statusToken,
+      reference,
 
       account_number: accountNumber,
       account_name: accountName,
       bank_name: bankName,
 
-      amount: amount,
+      amount,
       amount_kobo: amountKobo,
 
       expires_at: expiresAt,
