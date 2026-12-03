@@ -40250,5 +40250,24 @@
     "createdAt": "2026-12-03T08:10:15.938Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-03T09:00:15.938Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-58E72FD447511405",
+    "customerName": "Isaok oa",
+    "email": "oau@gmail.com",
+    "phone": "08123248974",
+    "passwordHash": "scrypt$2f79290de60392b24fae728892205a35$38ced63ac335f9ae6f0d14cf9d79ce86454ad018c880d014c04d7f6e34f86860febcc639f487ee3d1b1c45f58168c7f1db2324b07873588a19753ee9b0cfab61",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "palmpay",
+    "provider": "movantra",
+    "reference": "rc_1796288026026_d470b358e6",
+    "checkoutUrl": "https://checkout.palmpay.com/h5-checkout/?countryCode=NG&tntCode=PALMPAY&payToken=1FF75243117907D6D78D275063470E81&orderNo=24261203085346464374&signKey=iTnpIryqkKIj_k2D3-auoscLyhY-SJOFTIf8vkYH_WM&signSession=24261203085346464374&appId=L260728141999587357421&productType=checkout&businessMode=three_mode&identityType=NEW&callable=%7B%22android%22%3A%22true%22%2C%22ios%22%3A%22true%22%7D",
+    "status": "pending",
+    "statusTokenHash": "1364531c23e143f597af745480dd529feb6d2be0c9641a417e3bbd8d4f8b1ecb",
+    "activation": true,
+    "createdAt": "2026-12-03T08:53:46.630Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-03T09:23:46.000Z"
   }
 ]
