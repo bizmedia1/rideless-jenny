@@ -1,509 +1,323 @@
 
-
 const crypto = require("crypto");
 
-const { readJSON, writeJSON } = require("../lib/github-storage");
+const {
+  readJSON,
+  writeJSON
+} = require("../lib/github-storage");
 
 const PAYMENTS_FILE = "data/payments.json";
-
 const USERS_FILE = "data/users.json";
 
+const CHECKOUT_URL =
+  "https://api.movantrapay.com/v1/checkout/90b12ff418/initiate";
+
 const ACTIVATION_PRICES = {
-
   100: 10000,
-
   5200: 520000
-
 };
 
-const ACTIVATION_EXPIRY_MINUTES = 50;
+const EXPIRY_MINUTES = 30;
 
 function normalizeEmail(value) {
-
   return String(value || "").trim().toLowerCase();
-
 }
 
 function normalizePhone(value) {
-
   return String(value || "").replace(/\D/g, "");
-
 }
 
-function hashPassword(password) {
-
-  const salt = crypto.randomBytes(16).toString("hex");
-
-  const hash = crypto.scryptSync(password, salt, 64).toString("hex");
-
-  return `scrypt$${salt}$${hash}`;
-
-}
-
-function makeReference() {
-
-  return "rc_" + Date.now() + "_" + crypto.randomBytes(5).toString("hex");
-
-}
-
-function makePaymentId() {
-
-  return "PAY-RIDELESSCHAT-" +
-
-    crypto.randomBytes(8).toString("hex").toUpperCase();
-
+function makeId() {
+  return "rc_" + Date.now() + "_" +
+    crypto.randomBytes(8).toString("hex");
 }
 
 function makeStatusToken() {
-
   return crypto.randomBytes(32).toString("hex");
-
 }
 
 function hashToken(token) {
-
-  return crypto.createHash("sha256").update(token).digest("hex");
-
+  return crypto
+    .createHash("sha256")
+    .update(String(token))
+    .digest("hex");
 }
 
-function send(res, statusCode, data) {
+function safeArray(value) {
+  return Array.isArray(value) ? value : [];
+}
 
-  return res.status(statusCode).json(data);
+function safeCompare(a, b) {
+  const first = Buffer.from(String(a || ""));
+  const second = Buffer.from(String(b || ""));
 
+  return first.length === second.length &&
+    crypto.timingSafeEqual(first, second);
+}
+
+function send(res, status, data) {
+  return res.status(status).json(data);
 }
 
 module.exports = async function handler(req, res) {
-
-  res.setHeader("Access-Control-Allow-Origin", "*");
-
-  res.setHeader("Access-Control-Allow-Methods", "POST, OPTIONS");
-
-  res.setHeader("Access-Control-Allow-Headers", "Content-Type");
-
-  res.setHeader("Cache-Control", "no-store");
-
-  if (req.method === "OPTIONS") {
-
-    return res.status(200).end();
-
-  }
-
   if (req.method !== "POST") {
-
     return send(res, 405, {
-
-      status: false,
-
-      message: "Method not allowed."
-
+      success: false,
+      message: "Method not allowed"
     });
-
   }
 
   try {
-
-    if (!process.env.MOVANTRA_SECRET_KEY) {
-
-      throw new Error("Payment provider configuration is missing.");
-
-    }
-
     const body = req.body || {};
 
-    const customerName = String(body.customer_name || "").trim();
+    const customerName = String(
+      body.customer_name || body.name || ""
+    ).trim();
 
-    const customerEmail = normalizeEmail(body.customer_email);
+    const email = normalizeEmail(
+      body.customer_email || body.email
+    );
 
-    const customerPhone = String(body.customer_phone || "").trim();
-
-    const normalizedPhone = normalizePhone(customerPhone);
+    const phone = normalizePhone(
+      body.customer_phone || body.phone
+    );
 
     const password = String(body.password || "");
+    const amount = Number(body.amount);
 
-    const selectedAmount = Number(body.amount);
-
-    const selectedAmountKobo = ACTIVATION_PRICES[selectedAmount];
-
-    if (!selectedAmountKobo) {
-
+    if (!customerName || !email || !phone || !password) {
       return send(res, 400, {
-
-        status: false,
-
-        message: "Please select a valid activation amount."
-
+        success: false,
+        message: "Please provide all registration details."
       });
-
-    }
-
-    if (!customerName || customerName.length < 2) {
-
-      return send(res, 400, {
-
-        status: false,
-
-        message: "Enter your full name."
-
-      });
-
-    }
-
-    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(customerEmail)) {
-
-      return send(res, 400, {
-
-        status: false,
-
-        message: "Enter a valid email address."
-
-      });
-
-    }
-
-    if (normalizedPhone.length < 7) {
-
-      return send(res, 400, {
-
-        status: false,
-
-        message: "Enter a valid phone number."
-
-      });
-
     }
 
     if (password.length < 6) {
-
       return send(res, 400, {
-
-        status: false,
-
-        message: "Password must contain at least 6 characters."
-
+        success: false,
+        message: "Password must be at least 6 characters."
       });
-
     }
 
-    const [usersResult, paymentsResult] = await Promise.all([
+    const amountKobo = ACTIVATION_PRICES[amount];
 
-      readJSON(USERS_FILE, []),
+    if (!amountKobo) {
+      return send(res, 400, {
+        success: false,
+        message: "Invalid activation amount."
+      });
+    }
 
-      readJSON(PAYMENTS_FILE, [])
-
-    ]);
-
-    const users = Array.isArray(usersResult.data)
-
-      ? usersResult.data
-
-      : [];
-
-    const payments = Array.isArray(paymentsResult.data)
-
-      ? paymentsResult.data
-
-      : [];
+    const users = safeArray(
+      await readJSON(USERS_FILE, [])
+    );
 
     const existingUser = users.find(user =>
-
-      normalizeEmail(user.email) === customerEmail ||
-
-      normalizePhone(user.phone) === normalizedPhone
-
+      normalizeEmail(user.email) === email ||
+      normalizePhone(user.phone) === phone
     );
 
     if (existingUser) {
-
       return send(res, 409, {
-
-        status: false,
-
-        message: "An account with this email address or phone number already exists. Please log in."
-
+        success: false,
+        message: "An account with this email or phone already exists."
       });
-
     }
 
-    /*
-
-     * INVALIDATE THE PREVIOUS PENDING PAYMENT
-
-     * FOR THIS REGISTRATION.
-
-     */
-
-    const now = new Date();
-
-    const nowISO = now.toISOString();
-
-    let paymentsChanged = false;
-
-    for (const oldPayment of payments) {
-
-      const sameEmail =
-
-        normalizeEmail(oldPayment.email) === customerEmail;
-
-      const samePhone =
-
-        normalizePhone(oldPayment.phone) === normalizedPhone;
-
-      if (
-
-        oldPayment.activation === true &&
-
-        oldPayment.status === "pending" &&
-
-        (sameEmail || samePhone)
-
-      ) {
-
-        oldPayment.status = "superseded";
-
-        oldPayment.supersededAt = nowISO;
-
-        oldPayment.supersededReason = "New payment amount selected";
-
-        paymentsChanged = true;
-
-      }
-
-    }
-
-    /*
-
-     * SAVE INVALIDATION BEFORE GENERATING
-
-     * THE NEW PROVIDER ACCOUNT.
-
-     */
-
-    if (paymentsChanged) {
-
-      await writeJSON(
-
-        PAYMENTS_FILE,
-
-        payments,
-
-        paymentsResult.sha
-
-      );
-
-    }
-
-    const reference = makeReference();
-
-    const paymentId = makePaymentId();
-
-    const statusToken = makeStatusToken();
-
-    const passwordHash = hashPassword(password);
-
-    const providerPayload = {
-
-      amount_kobo: selectedAmountKobo,
-
-      customer_name: customerName,
-
-      customer_email: customerEmail,
-
-      reference,
-
-      expiry_minutes: ACTIVATION_EXPIRY_MINUTES
-
-    };
-
-    if (customerPhone) {
-
-      providerPayload.customer_phone = customerPhone;
-
-    }
-
-    if (process.env.PAGA_CALLBACK_URL) {
-
-      providerPayload.callback_url = process.env.PAGA_CALLBACK_URL;
-
-    }
-
-    const providerResponse = await fetch(
-
-      "https://api.movantrapay.com/v1/paga/dynamic-accounts",
-
-      {
-
-        method: "POST",
-
-        headers: {
-
-          "Content-Type": "application/json",
-
-          "Authorization": `Bearer ${process.env.MOVANTRA_SECRET_KEY}`
-
-        },
-
-        body: JSON.stringify(providerPayload)
-
-      }
-
+    const payments = safeArray(
+      await readJSON(PAYMENTS_FILE, [])
     );
 
-    const providerResult = await providerResponse.json();
+    const now = new Date();
+    const nowISO = now.toISOString();
 
-    if (
+    // Supersede previous pending registration attempts.
+    for (const payment of payments) {
+      if (
+        payment.activation === true &&
+        payment.status === "pending" &&
+        (
+          normalizeEmail(payment.email) === email ||
+          normalizePhone(payment.phone) === phone
+        )
+      ) {
+        payment.status = "superseded";
+        payment.supersededAt = nowISO;
+      }
+    }
 
-      !providerResponse.ok ||
+    const paymentId = makeId();
+    const statusToken = makeStatusToken();
 
-      providerResult.status !== true ||
+    const passwordHash = crypto
+      .createHash("sha256")
+      .update(password)
+      .digest("hex");
 
-      !providerResult.account_number ||
+    const providerResponse = await fetch(CHECKOUT_URL, {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json"
+      },
+      body: JSON.stringify({
+        customer_name: customerName,
+        customer_email: email,
+        customer_phone: phone,
+        amount_kobo: amountKobo
+      })
+    });
 
-      !providerResult.account_name ||
+    let providerResult;
 
-      !providerResult.bank_name
+    try {
+      providerResult = await providerResponse.json();
+    } catch {
+      providerResult = {};
+    }
 
-    ) {
-
+    if (!providerResponse.ok || !providerResult.payment) {
       console.error(
-
-        "[RIDELESSCHAT] Payment account creation failed:",
-
-        providerResult.message || providerResponse.status
-
+        "[RIDELESSCHAT] MOVANTRA CHECKOUT ERROR:",
+        providerResult
       );
 
       return send(res, 502, {
-
-        status: false,
-
-        message: providerResult.message ||
-
+        success: false,
+        message:
+          providerResult.message ||
           "Unable to generate payment account. Please try again."
-
       });
-
     }
 
-    const expiresAt = new Date(
+    const checkout = providerResult.payment;
 
-      Date.now() + ACTIVATION_EXPIRY_MINUTES * 60 * 1000
+    const reference = String(checkout.reference || "").trim();
+    const accountNumber = String(
+      checkout.account_number || ""
+    ).trim();
 
+    const accountName = String(
+      checkout.account_name || ""
+    ).trim();
+
+    const bankName = String(
+      checkout.bank_name || ""
+    ).trim();
+
+    const returnedAmount = Number(
+      checkout.total_kobo || checkout.amount_kobo
     );
 
+    if (
+      !reference ||
+      !accountNumber ||
+      !accountName ||
+      !bankName ||
+      returnedAmount !== amountKobo
+    ) {
+      console.error(
+        "[RIDELESSCHAT] INVALID CHECKOUT RESPONSE:",
+        checkout
+      );
+
+      return send(res, 502, {
+        success: false,
+        message:
+          "The payment provider returned incomplete or incorrect payment details."
+      });
+    }
+
+    const providerExpiry = checkout.expires_at
+      ? new Date(checkout.expires_at)
+      : null;
+
+    const expiresAt =
+      providerExpiry && !Number.isNaN(providerExpiry.getTime())
+        ? providerExpiry.toISOString()
+        : new Date(
+            Date.now() + EXPIRY_MINUTES * 60 * 1000
+          ).toISOString();
+
     const paymentRecord = {
-
       id: paymentId,
+      reference: reference,
 
-      customerName,
+      customerName: customerName,
+      email: email,
+      phone: phone,
 
-      email: customerEmail,
+      passwordHash: passwordHash,
 
-      phone: customerPhone,
+      amount: amount,
+      amountKobo: amountKobo,
 
-      passwordHash,
-
-      amount: selectedAmount,
-
-      amountKobo: selectedAmountKobo,
-
-      method: "paga",
-
+      method: "checkout",
       provider: "movantra",
 
-      reference,
+      accountNumber: accountNumber,
+      accountName: accountName,
+      bankName: bankName,
 
       status: "pending",
-
       statusTokenHash: hashToken(statusToken),
 
       activation: true,
 
-      createdAt: new Date().toISOString(),
-
+      createdAt: nowISO,
       processedAt: null,
-
-      activationExpiresAt: expiresAt.toISOString()
-
+      activationExpiresAt: expiresAt
     };
 
-    /*
+    // Re-read before saving to avoid overwriting newer payment records.
+    const latestPayments = safeArray(
+      await readJSON(PAYMENTS_FILE, [])
+    );
 
-     * RE-READ BEFORE APPENDING SO WE DON'T
-
-     * OVERWRITE THE INVALIDATION WRITE.
-
-     */
-
-    const latestPaymentsResult = await readJSON(PAYMENTS_FILE, []);
-
-    const latestPayments = Array.isArray(latestPaymentsResult.data)
-
-      ? latestPaymentsResult.data
-
-      : [];
+    for (const payment of latestPayments) {
+      if (
+        payment.activation === true &&
+        payment.status === "pending" &&
+        (
+          normalizeEmail(payment.email) === email ||
+          normalizePhone(payment.phone) === phone
+        )
+      ) {
+        payment.status = "superseded";
+        payment.supersededAt = nowISO;
+      }
+    }
 
     latestPayments.push(paymentRecord);
 
-    await writeJSON(
-
-      PAYMENTS_FILE,
-
-      latestPayments,
-
-      latestPaymentsResult.sha
-
-    );
+    await writeJSON(PAYMENTS_FILE, latestPayments);
 
     return send(res, 200, {
+      success: true,
+      paymentId: paymentId,
+      statusToken: statusToken,
+      reference: reference,
 
-      status: true,
+      account_number: accountNumber,
+      account_name: accountName,
+      bank_name: bankName,
 
-      paymentId,
+      amount: amount,
+      amount_kobo: amountKobo,
 
-      statusToken,
-
-      reference,
-
-      account_number: String(providerResult.account_number),
-
-      account_name: providerResult.account_name,
-
-      bank_name: providerResult.bank_name,
-
-      amount: selectedAmount,
-
-      amount_kobo: selectedAmountKobo,
-
-      fee_kobo: providerResult.fee_kobo || 0,
-
-      net_kobo: providerResult.net_kobo || selectedAmountKobo,
-
-      status_text: providerResult.status_text || "Pending payment",
-
-      expires_at: expiresAt.toISOString(),
-
-      mode: "paga"
-
+      expires_at: expiresAt,
+      status_text: "Awaiting payment",
+      mode: "checkout"
     });
 
   } catch (error) {
-
     console.error(
-
-      "[RIDELESSCHAT] Payment creation error:",
-
-      error.message
-
+      "[RIDELESSCHAT] CREATE CHECKOUT ERROR:",
+      error
     );
 
     return send(res, 500, {
-
-      status: false,
-
-      message: "Unable to start account activation. Please try again."
-
+      success: false,
+      message: "Unable to create payment. Please try again."
     });
-
   }
-
 };
