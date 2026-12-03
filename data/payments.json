@@ -40812,5 +40812,24 @@
     "createdAt": "2026-12-03T10:35:18.854Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-03T11:05:18.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-9CFCD09B4AB43022",
+    "customerName": "Promise chinonso Roland",
+    "email": "rolandpromise34@gmail.com",
+    "phone": "09133062721",
+    "passwordHash": "scrypt$5abeb5b352ee2cc5caac139611c997d3$8b0ddce6c535efd5561ca22e1142f71da1693d2e2360621008a5d4523a2a508130123ee2360f47040d0d22cf4429803dc8e9fdc67827938965e70a5d1edfef08",
+    "amount": 5200,
+    "amountKobo": 520000,
+    "method": "palmpay",
+    "provider": "movantra",
+    "reference": "rc_1796294223769_0a3c4373a0",
+    "checkoutUrl": "https://checkout.palmpay.com/h5-checkout/?countryCode=NG&tntCode=PALMPAY&payToken=9576512D1219FF39CFD3F8CCF2904899&orderNo=24261203103704206961&signKey=ZjPZBiw-xixpVTGkwg_5c5Kl-Z5nzMIfw4TvtgdF604&signSession=24261203103704206961&appId=L260728141999587357421&productType=checkout&businessMode=three_mode&identityType=NEW&callable=%7B%22android%22%3A%22true%22%2C%22ios%22%3A%22true%22%7D",
+    "status": "pending",
+    "statusTokenHash": "f8cec3ea3909d1dd9333745d58a8d361408ab55470f1714b8507a328a13f1b4f",
+    "activation": true,
+    "createdAt": "2026-12-03T10:37:04.349Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-03T11:07:04.000Z"
   }
 ]
