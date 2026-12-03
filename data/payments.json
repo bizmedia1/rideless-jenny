@@ -39977,5 +39977,23 @@
     "activationExpiresAt": "2026-12-03T05:37:30.929Z",
     "supersededAt": "2026-12-03T04:47:35.831Z",
     "supersededReason": "New payment amount selected"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-B422E8076D6A9FBD",
+    "customerName": "Rejoice Ngbowa",
+    "email": "rejoicengbowa@gmail.com",
+    "phone": "07086545980",
+    "passwordHash": "scrypt$354dc5786a39322cb4ae92f80ad1c827$d40387f88b1012c6f9e5aa410886bf1ffca676d73a0e5a3448a93f9cf3134ff257a60ef8242168fa92a7a09a5589773638e0d4d3f544cff5206d06fce45206b1",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "paga",
+    "provider": "movantra",
+    "reference": "rc_1796273258137_cc00e40b02",
+    "status": "pending",
+    "statusTokenHash": "5ee416dd495219ec651160488d7d7cbebd0c96dd845915a8b85f3632eeabe5ac",
+    "activation": true,
+    "createdAt": "2026-12-03T04:47:39.133Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-03T05:37:39.132Z"
   }
 ]
