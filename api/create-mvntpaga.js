@@ -50,11 +50,9 @@ function send(res, statusCode, data) {
   return res.status(statusCode).json(data);
 }
 
-/* Mask sensitive values before writing provider responses to logs. */
-
 function sanitizeProviderResponse(value, key) {
   const sensitiveKey =
-    /secret|token|password|authorization|email|phone|customer.?name|account.?number/i;
+    /secret|token|password|authorization|email|phone|customer.?name|account.?number|checkout.?url|sign.?key/i;
 
   if (key && sensitiveKey.test(key)) {
     return "[REDACTED]";
@@ -202,8 +200,9 @@ module.exports = async function handler(req, res) {
       }
     );
 
-    let providerResult;
     const rawResponse = await providerResponse.text();
+
+    let providerResult;
 
     try {
       providerResult = JSON.parse(rawResponse);
@@ -212,7 +211,7 @@ module.exports = async function handler(req, res) {
         "[RIDELESSCHAT] PALMPAY NON-JSON RESPONSE:",
         JSON.stringify({
           httpStatus: providerResponse.status,
-          responsePreview: rawResponse.slice(0, 2000)
+          responsePreview: rawResponse.slice(0, 1000)
         })
       );
 
@@ -221,12 +220,17 @@ module.exports = async function handler(req, res) {
       );
     }
 
+    /*
+     * PalmPay returns checkout fields at the top level.
+     * Also accept a nested data object for compatibility.
+     */
+
     const checkout =
       providerResult &&
       providerResult.data &&
       typeof providerResult.data === "object"
         ? providerResult.data
-        : {};
+        : providerResult;
 
     if (
       !providerResponse.ok ||
@@ -235,13 +239,9 @@ module.exports = async function handler(req, res) {
       !checkout.checkout_url
     ) {
       console.error(
-        "[RIDELESSCHAT] FULL PALMPAY RESPONSE:",
+        "[RIDELESSCHAT] PALMPAY CHECKOUT FAILED:",
         JSON.stringify({
           httpStatus: providerResponse.status,
-          topLevelKeys:
-            providerResult && typeof providerResult === "object"
-              ? Object.keys(providerResult)
-              : [],
           response: sanitizeProviderResponse(providerResult)
         })
       );
@@ -258,6 +258,15 @@ module.exports = async function handler(req, res) {
     if (String(checkout.reference) !== reference) {
       throw new Error(
         "PalmPay returned an unexpected payment reference."
+      );
+    }
+
+    if (
+      checkout.amount_kobo !== undefined &&
+      Number(checkout.amount_kobo) !== selectedAmountKobo
+    ) {
+      throw new Error(
+        "PalmPay returned an unexpected payment amount."
       );
     }
 
@@ -345,10 +354,9 @@ module.exports = async function handler(req, res) {
       amount_kobo: selectedAmountKobo,
       status_text: checkout.status || "pending",
       expires_at: expiresAt.toISOString(),
-      mode: checkout.mode || "palmpay"
+      mode: checkout.mode || "live"
     });
- 
-    
+
   } catch (error) {
     console.error(
       "[RIDELESSCHAT] PalmPay checkout creation error:",
