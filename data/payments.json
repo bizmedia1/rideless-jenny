@@ -41073,5 +41073,24 @@
     "createdAt": "2026-12-03T16:44:35.573Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-03T17:14:35.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-0FF67F4B53F4C6EC",
+    "customerName": "Deborah Marvelous",
+    "email": "dbrhmrvls@gmail.com",
+    "phone": "09125528580",
+    "passwordHash": "scrypt$0bc38aed1283867c98413fcaa4543c28$b632fb0827e1f2a0fcfb2df050dbb9ff8dad56df3ae79b3c4646b55dc7729a3bec68cb1ee589152727519e6fbee9d571816b5c16dd77da23eca88d326e9f0ec8",
+    "amount": 100,
+    "amountKobo": 10000,
+    "method": "palmpay",
+    "provider": "movantra",
+    "reference": "rc_1796317181304_6a473d4c0d",
+    "checkoutUrl": "https://checkout.palmpay.com/h5-checkout/?countryCode=NG&tntCode=PALMPAY&payToken=D3659209845C41C33729264AAA2A5CF6&orderNo=24261203165941774415&signKey=j2vPbFASxwfJRNNoMan-Owx62UkOeeDnOu1ktZ72BJc&signSession=24261203165941774415&appId=L260728141999587357421&productType=checkout&businessMode=three_mode&identityType=NEW&callable=%7B%22android%22%3A%22true%22%2C%22ios%22%3A%22true%22%7D",
+    "status": "pending",
+    "statusTokenHash": "c022806f0019639ddda0c452e342a4e46eef702c19eff66423bccd573b239388",
+    "activation": true,
+    "createdAt": "2026-12-03T16:59:41.912Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-03T17:29:41.000Z"
   }
 ]
