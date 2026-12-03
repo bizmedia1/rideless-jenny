@@ -40652,5 +40652,24 @@
     "createdAt": "2026-12-03T09:56:52.883Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-03T10:26:52.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-A9ED26D169CCEABD",
+    "customerName": "David Kelechi Jane",
+    "email": "davidjuliet4386@gmail.com",
+    "phone": "09012330905",
+    "passwordHash": "scrypt$774b75737f21a7201afd233c6b4d3e22$f1c85e97c28b93286c42a63f997186fe0cb0713c2db2a4e0b423fd952782b4f57ac8d7f1ed70e573363ace669db5b5bb36835b17cc155981274a1b9170076670",
+    "amount": 100,
+    "amountKobo": 10000,
+    "method": "palmpay",
+    "provider": "movantra",
+    "reference": "rc_1796292236151_60972ff1d0",
+    "checkoutUrl": "https://checkout.palmpay.com/h5-checkout/?countryCode=NG&tntCode=PALMPAY&payToken=5F3A4CE94C6290BD4579691C2DEF4960&orderNo=24261203100356673440&signKey=oKEtQLJ4bA0aMFLX1DyzhBHNpSujkXo17jmKrF8ac7E&signSession=24261203100356673440&appId=L260728141999587357421&productType=checkout&businessMode=three_mode&identityType=NEW&callable=%7B%22android%22%3A%22true%22%2C%22ios%22%3A%22true%22%7D",
+    "status": "pending",
+    "statusTokenHash": "009aa645c7aaa79f19262ced3f02835c6f7af63cc2adad9a5bbe98944f3c701f",
+    "activation": true,
+    "createdAt": "2026-12-03T10:03:56.817Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-03T10:33:56.000Z"
   }
 ]
