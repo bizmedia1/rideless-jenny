@@ -3815,5 +3815,16 @@
     "paymentId": "PAY-RIDELESSCHAT-ED62E20CFC90B2CE",
     "createdAt": "2026-12-03T12:53:50.374Z",
     "activatedAt": "2026-12-03T12:53:50.374Z"
+  },
+  {
+    "id": "RC-USER-40A987E4EE5F56E4",
+    "fullName": "Daniel I Nokot",
+    "email": "danielnokot@gmail.com",
+    "phone": "08029676662",
+    "passwordHash": "scrypt$5b00af736e7a27842973079b9de34f6f$e592951c6e684dca0aa94fd7ba855088f61c16c09ddfe30cb6325274ffec2592aa8182a78046c2912e71738f0caf62e89b347731f333d85a32813598f0778458",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-BEF89BB9C8511884",
+    "createdAt": "2026-12-03T13:47:36.690Z",
+    "activatedAt": "2026-12-03T13:47:36.690Z"
   }
 ]
