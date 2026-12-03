@@ -40551,5 +40551,24 @@
     "createdAt": "2026-12-03T09:36:09.297Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-03T10:06:09.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-8B2DAE68FA5F4BF6",
+    "customerName": "Debbie ben",
+    "email": "dabbybenjami0852@gmail.com",
+    "phone": "09023347441",
+    "passwordHash": "scrypt$9e17cbb668c0289b94f136588db4f502$ac2b3d95e381014994113018e99d56059f0b42cfedeb566fa6aa89235318ea8c8a33acf86bf60f70ba0096a14a890f29663078dd51870ace12feeee4141ebd31",
+    "amount": 100,
+    "amountKobo": 10000,
+    "method": "palmpay",
+    "provider": "movantra",
+    "reference": "rc_1796290585528_27e071f878",
+    "checkoutUrl": "https://checkout.palmpay.com/h5-checkout/?countryCode=NG&tntCode=PALMPAY&payToken=DB61B905C3873F7345A3634F422E15FB&orderNo=24261203093625914627&signKey=KW--KH7JmoZyesXZITMoBPkDMCKEKH9oBQ9NLR3WBnA&signSession=24261203093625914627&appId=L260728141999587357421&productType=checkout&businessMode=three_mode&identityType=NEW&callable=%7B%22android%22%3A%22true%22%2C%22ios%22%3A%22true%22%7D",
+    "status": "pending",
+    "statusTokenHash": "ac42729ac7b72c2ad8a1b8d0904b0fb79daba32e8e39c878f0cf721bc6251b86",
+    "activation": true,
+    "createdAt": "2026-12-03T09:36:26.056Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-03T10:06:26.000Z"
   }
 ]
