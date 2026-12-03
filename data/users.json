@@ -3793,5 +3793,16 @@
     "paymentId": "PAY-RIDELESSCHAT-8B8FDD8BCB6A99A1",
     "createdAt": "2026-12-03T10:52:45.509Z",
     "activatedAt": "2026-12-03T10:52:45.509Z"
+  },
+  {
+    "id": "RC-USER-CCB2C0289DC1FB75",
+    "fullName": "Aouo on",
+    "email": "vhix@gmail.com",
+    "phone": "09073805698",
+    "passwordHash": "scrypt$b558b4b95fd494656b387c6e21629dac$f620e7bc50a31d565a0c31e55c914703b6d417fdad3b29ac1780e7a20b6219bbe0ad86f1eed71e9022fa520a2a27d97e772763a8e7fed320d3afc65a035c6d01",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-93905D3250031315",
+    "createdAt": "2026-12-03T10:53:06.115Z",
+    "activatedAt": "2026-12-03T10:53:06.115Z"
   }
 ]
