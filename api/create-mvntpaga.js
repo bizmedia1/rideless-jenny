@@ -1,6 +1,6 @@
 
 const crypto = require("crypto");
-     
+
 const {
   readJSON,
   writeJSON
@@ -36,13 +36,8 @@ function makeId() {
     crypto.randomBytes(8).toString("hex");
 }
 
-function makeStatusToken() {
-  return crypto.randomBytes(32).toString("hex");
-}
-
 function hashToken(token) {
-  return crypto
-    .createHash("sha256")
+  return crypto.createHash("sha256")
     .update(String(token))
     .digest("hex");
 }
@@ -51,11 +46,29 @@ function safeArray(value) {
   return Array.isArray(value) ? value : [];
 }
 
+function getBody(req) {
+  if (req.body && typeof req.body === "object") {
+    return req.body;
+  }
+
+  if (typeof req.body === "string") {
+    try {
+      return JSON.parse(req.body);
+    } catch {
+      return {};
+    }
+  }
+
+  return {};
+}
+
 module.exports = async function handler(req, res) {
-  res.setHeader("Access-Control-Allow-Origin", "https://ridelesschat.com.ng");
+  res.setHeader(
+    "Access-Control-Allow-Origin",
+    "https://ridelesschat.com.ng"
+  );
   res.setHeader("Access-Control-Allow-Methods", "POST, OPTIONS");
   res.setHeader("Access-Control-Allow-Headers", "Content-Type");
-  res.setHeader("Access-Control-Max-Age", "86400");
   res.setHeader("Cache-Control", "no-store");
 
   if (req.method === "OPTIONS") {
@@ -65,12 +78,12 @@ module.exports = async function handler(req, res) {
   if (req.method !== "POST") {
     return send(res, 405, {
       success: false,
-      message: "Method not allowed"
+      message: "Method not allowed."
     });
   }
 
   try {
-    const body = req.body || {};
+    const body = getBody(req);
 
     const customerName = String(
       body.customer_name || body.name || ""
@@ -124,27 +137,8 @@ module.exports = async function handler(req, res) {
       });
     }
 
-    const paymentsResult = await readJSON(PAYMENTS_FILE, []);
-    const payments = safeArray(paymentsResult.data);
-
-    const nowISO = new Date().toISOString();
-
-    for (const payment of payments) {
-      if (
-        payment.activation === true &&
-        payment.status === "pending" &&
-        (
-          normalizeEmail(payment.email) === email ||
-          normalizePhone(payment.phone) === phone
-        )
-      ) {
-        payment.status = "superseded";
-        payment.supersededAt = nowISO;
-      }
-    }
-
     const paymentId = makeId();
-    const statusToken = makeStatusToken();
+    const statusToken = crypto.randomBytes(32).toString("hex");
 
     const passwordHash = crypto
       .createHash("sha256")
@@ -224,39 +218,11 @@ module.exports = async function handler(req, res) {
             Date.now() + EXPIRY_MINUTES * 60 * 1000
           ).toISOString();
 
-    const paymentRecord = {
-      id: paymentId,
-      reference,
+    const paymentsResult = await readJSON(PAYMENTS_FILE, []);
+    const payments = safeArray(paymentsResult.data);
+    const nowISO = new Date().toISOString();
 
-      customerName,
-      email,
-      phone,
-      passwordHash,
-
-      amount,
-      amountKobo,
-
-      method: "checkout",
-      provider: "movantra",
-
-      accountNumber,
-      accountName,
-      bankName,
-
-      status: "pending",
-      statusTokenHash: hashToken(statusToken),
-
-      activation: true,
-
-      createdAt: nowISO,
-      processedAt: null,
-      activationExpiresAt: expiresAt
-    };
-
-    const latestResult = await readJSON(PAYMENTS_FILE, []);
-    const latestPayments = safeArray(latestResult.data);
-
-    for (const payment of latestPayments) {
+    for (const payment of payments) {
       if (
         payment.activation === true &&
         payment.status === "pending" &&
@@ -270,12 +236,32 @@ module.exports = async function handler(req, res) {
       }
     }
 
-    latestPayments.push(paymentRecord);
+    payments.push({
+      id: paymentId,
+      reference,
+      customerName,
+      email,
+      phone,
+      passwordHash,
+      amount,
+      amountKobo,
+      method: "checkout",
+      provider: "movantra",
+      accountNumber,
+      accountName,
+      bankName,
+      status: "pending",
+      statusTokenHash: hashToken(statusToken),
+      activation: true,
+      createdAt: nowISO,
+      processedAt: null,
+      activationExpiresAt: expiresAt
+    });
 
     await writeJSON(
       PAYMENTS_FILE,
-      latestPayments,
-      latestResult.sha
+      payments,
+      paymentsResult.sha
     );
 
     return send(res, 200, {
@@ -283,14 +269,11 @@ module.exports = async function handler(req, res) {
       paymentId,
       statusToken,
       reference,
-
       account_number: accountNumber,
       account_name: accountName,
       bank_name: bankName,
-
       amount,
       amount_kobo: amountKobo,
-
       expires_at: expiresAt,
       status_text: "Awaiting payment",
       mode: "checkout"
