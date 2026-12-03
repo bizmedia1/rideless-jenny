@@ -69,6 +69,36 @@ function createSession(user) {
   };
 }
 
+async function verifyPalmPay(reference, secret) {
+  const response = await fetch(
+    "https://api.movantrapay.com/v1/palmpay/checkout/" +
+      encodeURIComponent(reference),
+    {
+      method: "GET",
+      headers: {
+        "Authorization": `Bearer ${secret}`,
+        "Accept": "application/json"
+      }
+    }
+  );
+
+  let result;
+
+  try {
+    result = await response.json();
+  } catch {
+    throw new Error("Invalid PalmPay verification response.");
+  }
+
+  if (!response.ok || result.status !== true || !result.data) {
+    throw new Error(
+      result.message || "Unable to verify PalmPay payment."
+    );
+  }
+
+  return result.data;
+}
+
 module.exports = async function handler(req, res) {
   res.setHeader("Access-Control-Allow-Origin", "*");
   res.setHeader("Access-Control-Allow-Methods", "POST, OPTIONS");
@@ -101,6 +131,12 @@ module.exports = async function handler(req, res) {
       });
     }
 
+    const secret = process.env.MOVANTRA_SECRET_KEY;
+
+    if (!secret) {
+      throw new Error("Payment provider configuration is missing.");
+    }
+
     const [
       paymentsResult,
       usersResult,
@@ -126,7 +162,7 @@ module.exports = async function handler(req, res) {
     const payment = payments.find(item =>
       item.id === paymentId &&
       item.provider === "movantra" &&
-      item.method === "paga" &&
+      item.method === "palmpay" &&
       item.activation === true &&
       ACTIVATION_PRICES_KOBO.includes(Number(item.amountKobo))
     );
@@ -175,11 +211,7 @@ module.exports = async function handler(req, res) {
 
       sessions = sessions.filter(session => {
         const expiry = new Date(session.expiresAt).getTime();
-
-        return (
-          Number.isFinite(expiry) &&
-          expiry > now
-        );
+        return Number.isFinite(expiry) && expiry > now;
       });
 
       const newSession = createSession(activeUser);
@@ -192,39 +224,124 @@ module.exports = async function handler(req, res) {
         sessionsResult.sha
       );
 
-      const safeUser = {
-        id: activeUser.id,
-        name: activeUser.name || activeUser.fullName || "",
-        email: activeUser.email || "",
-        phone: activeUser.phone || ""
-      };
-
       return send(res, 200, {
         status: true,
         paymentStatus: "approved",
         activated: true,
         token: newSession.token,
         expiresAt: newSession.session.expiresAt,
-        user: safeUser
+        user: {
+          id: activeUser.id,
+          name: activeUser.name || activeUser.fullName || "",
+          email: activeUser.email || "",
+          phone: activeUser.phone || ""
+        }
       });
     }
 
-    /* EXPIRED PAYMENT */
+    /* ONLY PENDING PAYMENTS CAN PROCEED */
 
-    const expiry = payment.activationExpiresAt
-      ? new Date(payment.activationExpiresAt).getTime()
-      : 0;
+    if (payment.status !== "pending") {
+      return send(res, 200, {
+        status: true,
+        paymentStatus: payment.status || "pending",
+        activated: false
+      });
+    }
+
+    /* CHECK FOR A NEWER REGISTRATION PAYMENT */
+
+    const paymentEmail = normalizeEmail(payment.email);
+    const paymentPhone = normalizePhone(payment.phone);
+
+    const newerPaymentExists = payments.some(item => {
+      if (
+        item.id === payment.id ||
+        item.activation !== true ||
+        item.provider !== "movantra" ||
+        item.method !== "palmpay"
+      ) {
+        return false;
+      }
+
+      const sameEmail =
+        normalizeEmail(item.email) === paymentEmail;
+
+      const samePhone =
+        normalizePhone(item.phone) === paymentPhone;
+
+      const isNewer =
+        new Date(item.createdAt || 0).getTime() >
+        new Date(payment.createdAt || 0).getTime();
+
+      return (
+        (sameEmail || samePhone) &&
+        isNewer &&
+        (
+          item.status === "pending" ||
+          item.status === "approved"
+        )
+      );
+    });
+
+    if (newerPaymentExists) {
+      payment.status = "superseded";
+      payment.supersededAt = new Date().toISOString();
+      payment.supersededReason =
+        "A newer payment attempt exists";
+
+      await writeJSON(
+        PAYMENTS_FILE,
+        payments,
+        paymentsResult.sha
+      );
+
+      return send(res, 200, {
+        status: true,
+        paymentStatus: "superseded",
+        activated: false
+      });
+    }
+
+    /* VERIFY DIRECTLY WITH PALMPAY */
+
+    const verification = await verifyPalmPay(
+      payment.reference,
+      secret
+    );
 
     if (
-      payment.status === "expired" ||
-      (
+      String(verification.reference || "") !==
+      String(payment.reference)
+    ) {
+      throw new Error("PalmPay reference does not match.");
+    }
+
+    const verifiedAmount = Number(verification.amount_kobo);
+
+    if (
+      !ACTIVATION_PRICES_KOBO.includes(Number(payment.amountKobo)) ||
+      verifiedAmount !== Number(payment.amountKobo)
+    ) {
+      return send(res, 400, {
+        status: false,
+        message: "Verified payment amount does not match the selected activation amount."
+      });
+    }
+
+    if (
+      verification.paid !== true &&
+      String(verification.status || "").toLowerCase() !== "paid"
+    ) {
+      const expiry = payment.activationExpiresAt
+        ? new Date(payment.activationExpiresAt).getTime()
+        : 0;
+
+      if (
         Number.isFinite(expiry) &&
         expiry > 0 &&
-        Date.now() > expiry &&
-        payment.status !== "approved"
-      )
-    ) {
-      if (payment.status !== "expired") {
+        Date.now() > expiry
+      ) {
         payment.status = "expired";
 
         await writeJSON(
@@ -232,33 +349,129 @@ module.exports = async function handler(req, res) {
           payments,
           paymentsResult.sha
         );
+
+        return send(res, 200, {
+          status: true,
+          paymentStatus: "expired",
+          activated: false
+        });
       }
 
       return send(res, 200, {
         status: true,
-        paymentStatus: "expired",
+        paymentStatus: "pending",
         activated: false
       });
     }
 
-    /* PENDING PAYMENT */
+    /* PAYMENT CONFIRMED: CREATE ACCOUNT */
+
+    if (!payment.passwordHash) {
+      throw new Error("Pending payment has no stored password hash.");
+    }
+
+    let user = users.find(item =>
+      item.paymentId === payment.id
+    );
+
+    if (!user) {
+      const existingAccount = users.find(item =>
+        normalizeEmail(item.email) === paymentEmail ||
+        normalizePhone(item.phone) === paymentPhone
+      );
+
+      if (existingAccount) {
+        return send(res, 409, {
+          status: false,
+          message: "An account already exists with these details."
+        });
+      }
+
+      const nowISO = new Date().toISOString();
+
+      user = {
+        id: "RC-USER-" +
+          crypto.randomBytes(8).toString("hex").toUpperCase(),
+        fullName: payment.customerName,
+        email: paymentEmail,
+        phone: payment.phone,
+        passwordHash: payment.passwordHash,
+        status: "active",
+        paymentId: payment.id,
+        createdAt: nowISO,
+        activatedAt: nowISO
+      };
+
+      users.push(user);
+
+      await writeJSON(
+        USERS_FILE,
+        users,
+        usersResult.sha
+      );
+    }
+
+    /* MARK PAYMENT APPROVED */
+
+    payment.status = "approved";
+    payment.processedAt = new Date().toISOString();
+    payment.approvalSource = "palmpay_verification";
+    payment.providerPaymentStatus = verification.status;
+    payment.passwordHash = null;
+
+    await writeJSON(
+      PAYMENTS_FILE,
+      payments,
+      paymentsResult.sha
+    );
+
+    /* CREATE LOGIN SESSION */
+
+    const now = Date.now();
+
+    sessions = sessions.filter(session => {
+      const expiry = new Date(session.expiresAt).getTime();
+      return Number.isFinite(expiry) && expiry > now;
+    });
+
+    const newSession = createSession(user);
+
+    sessions.push(newSession.session);
+
+    await writeJSON(
+      SESSIONS_FILE,
+      sessions,
+      sessionsResult.sha
+    );
+
+    console.log(
+      "[RIDELESSCHAT] PalmPay activation approved:",
+      payment.id
+    );
 
     return send(res, 200, {
       status: true,
-      paymentStatus: "pending",
-      activated: false
+      paymentStatus: "approved",
+      activated: true,
+      token: newSession.token,
+      expiresAt: newSession.session.expiresAt,
+      user: {
+        id: user.id,
+        name: user.name || user.fullName || "",
+        email: user.email || "",
+        phone: user.phone || ""
+      }
     });
 
   } catch (error) {
     console.error(
-      "[RIDELESSCHAT PAYMENT STATUS]",
+      "[RIDELESSCHAT PALMPAY PAYMENT STATUS]",
       error.message
     );
 
     return send(res, 500, {
       status: false,
-      message: "Unable to check payment status."
+      message: "Unable to verify payment. Please try again."
     });
   }
 };
-        
