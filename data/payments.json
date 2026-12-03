@@ -40953,7 +40953,7 @@
     "provider": "movantra",
     "reference": "rc_1796296443799_7c83c6d8e2",
     "checkoutUrl": "https://checkout.palmpay.com/h5-checkout/?countryCode=NG&tntCode=PALMPAY&payToken=AAE117EC1EFC388BB5BA88846C59C3B9&orderNo=24261203111404845140&signKey=9oAEWjLqIKSZ6sFz7Kq-GO6KsRuJpxN2WEF-hMetkm0&signSession=24261203111404845140&appId=L260728141999587357421&productType=checkout&businessMode=three_mode&identityType=NEW&callable=%7B%22android%22%3A%22true%22%2C%22ios%22%3A%22true%22%7D",
-    "status": "pending",
+    "status": "expired",
     "statusTokenHash": "61b5e891109bfdb84f8c0b334a6e2b89cb0bd604e3215ca4db2baf637fafb890",
     "activation": true,
     "createdAt": "2026-12-03T11:14:04.998Z",
