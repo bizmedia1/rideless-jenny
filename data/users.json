@@ -3804,5 +3804,16 @@
     "paymentId": "PAY-RIDELESSCHAT-93905D3250031315",
     "createdAt": "2026-12-03T10:53:06.115Z",
     "activatedAt": "2026-12-03T10:53:06.115Z"
+  },
+  {
+    "id": "RC-USER-8E5DCC3AB7ED8F3D",
+    "fullName": "Solomon Godswill",
+    "email": "solomonfavour2011@gmail.com",
+    "phone": "08101192032",
+    "passwordHash": "scrypt$e25ed5fd01be938b3dc302ea41fad502$0941071e658bd925dd436cc4c06a6526628d88a4240046b120a250ee545dd6d21fe185a0b2e3f876f4f3f0342cf7b3010ade59de4b18b3982e2ec9d3f4cd5b6f",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-ED62E20CFC90B2CE",
+    "createdAt": "2026-12-03T12:53:50.374Z",
+    "activatedAt": "2026-12-03T12:53:50.374Z"
   }
 ]
