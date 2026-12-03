@@ -40269,5 +40269,24 @@
     "createdAt": "2026-12-03T08:53:46.630Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-03T09:23:46.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-8EFD5A35C68E9004",
+    "customerName": "Obizoro chinecherem stephine",
+    "email": "obizorochinecherem@gmail.com",
+    "phone": "09136088508",
+    "passwordHash": "scrypt$eceb51e9663ed6d56592ef107c863253$3ff6429e47626ea43df20dfe58992b02d2811e2232c44b4446d071de69ae6986283f42966036d419ec9229b8b2a1f9644410ebac78018f43e21f65ed35b9dbeb",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "palmpay",
+    "provider": "movantra",
+    "reference": "rc_1796288668155_95c5dd3b11",
+    "checkoutUrl": "https://checkout.palmpay.com/h5-checkout/?countryCode=NG&tntCode=PALMPAY&payToken=D2F53B2AE7E14CA82B51348E012D4329&orderNo=24261203090428638688&signKey=_Eyt1O3AbTVG_wxIUAHglUh3cUCLz9OtRX-B89L70NE&signSession=24261203090428638688&appId=L260728141999587357421&productType=checkout&businessMode=three_mode&identityType=NEW&callable=%7B%22android%22%3A%22true%22%2C%22ios%22%3A%22true%22%7D",
+    "status": "pending",
+    "statusTokenHash": "29f12df9f2c22972ae71bc575581f8734fcc84515ea0626ddbd8ddf98dda4e42",
+    "activation": true,
+    "createdAt": "2026-12-03T09:04:28.793Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-03T09:34:28.000Z"
   }
 ]
