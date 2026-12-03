@@ -39811,12 +39811,14 @@
     "method": "paga",
     "provider": "movantra",
     "reference": "rc_1796253405333_a67330b91f",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "68f5a372fdf790acfbc5a5637621283028521321ca49cef144b84e97d65b419c",
     "activation": true,
     "createdAt": "2026-12-02T23:16:46.524Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-03T00:06:46.523Z"
+    "activationExpiresAt": "2026-12-03T00:06:46.523Z",
+    "supersededAt": "2026-12-03T10:40:44.625Z",
+    "supersededReason": "New payment amount selected"
   },
   {
     "id": "PAY-RIDELESSCHAT-14BF7D3FA33FED02",
@@ -40831,5 +40833,24 @@
     "createdAt": "2026-12-03T10:37:04.349Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-03T11:07:04.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-152D7FC80A802454",
+    "customerName": "Richard joy",
+    "email": "joyrichard@gmail.com",
+    "phone": "07059930224",
+    "passwordHash": "scrypt$9046ebaacaab6c970f071ec46bbb787d$405fe51e4e41945de7a9f769bb53cbd07d41372530fd8988daf079536d3605c895e4569bcca5e4061b6ef2226ae146bed79a03aaf61c96312baa5530534cc8d0",
+    "amount": 100,
+    "amountKobo": 10000,
+    "method": "palmpay",
+    "provider": "movantra",
+    "reference": "rc_1796294444155_dbef15e985",
+    "checkoutUrl": "https://checkout.palmpay.com/h5-checkout/?countryCode=NG&tntCode=PALMPAY&payToken=583ABCEF92F657DD6838DC3DDF9BABF4&orderNo=24261203104044482764&signKey=OCgUMV7GQ6V0f8Lf5ToSVSfzp9kA4lV_Z69IsnEdgtI&signSession=24261203104044482764&appId=L260728141999587357421&productType=checkout&businessMode=three_mode&identityType=NEW&callable=%7B%22android%22%3A%22true%22%2C%22ios%22%3A%22true%22%7D",
+    "status": "pending",
+    "statusTokenHash": "bd1578247090cea45696d73ee3d3081fedae0767798fe6ae00d0426656d4fe94",
+    "activation": true,
+    "createdAt": "2026-12-03T10:40:44.625Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-03T11:10:44.000Z"
   }
 ]
