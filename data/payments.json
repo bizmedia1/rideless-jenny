@@ -40570,5 +40570,24 @@
     "createdAt": "2026-12-03T09:36:26.056Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-03T10:06:26.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-10F2858945A41AB5",
+    "customerName": "Solomon Godswill",
+    "email": "solomonfavour2011@gmail.com",
+    "phone": "08101192032",
+    "passwordHash": "scrypt$9f98c12f54b96f5262eb9e1752b44001$fc9e495aed1cdc5a28edc5b9a327d0aa0a0934a7028951867de392878bfbfc5846fb5e24b8006dacac9fb5ecba7debecf3df525d46ee8157dc4f402d8e534267",
+    "amount": 100,
+    "amountKobo": 10000,
+    "method": "palmpay",
+    "provider": "movantra",
+    "reference": "rc_1796291244869_a9fde54467",
+    "checkoutUrl": "https://checkout.palmpay.com/h5-checkout/?countryCode=NG&tntCode=PALMPAY&payToken=A6152FD0287371D5723D30827651CA16&orderNo=24261203094725590128&signKey=MR6B_aFCnoQafoZJDlRMxI0fn-fDvwbZKTpIakMBzyg&signSession=24261203094725590128&appId=L260728141999587357421&productType=checkout&businessMode=three_mode&identityType=NEW&callable=%7B%22android%22%3A%22true%22%2C%22ios%22%3A%22true%22%7D",
+    "status": "pending",
+    "statusTokenHash": "8e091ca43f5ec388374b9c5dcee8dc096b9f906b9c2b3d61691ba1b395deccfb",
+    "activation": true,
+    "createdAt": "2026-12-03T09:47:25.748Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-03T10:17:25.000Z"
   }
 ]
