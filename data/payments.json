@@ -41311,5 +41311,28 @@
     "activationExpiresAt": "2026-12-03T22:34:23.449Z",
     "supersededAt": "2026-12-03T21:47:18.978Z",
     "supersededReason": "New payment amount selected"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-AECC8C2642CF6860",
+    "customerName": "Maksnls kans",
+    "email": "lais@gmail.com",
+    "phone": "08105445458",
+    "passwordHash": "scrypt$b636a9a0c5bf5b43b1a5587466fddd90$6bba33df5ebee18d503650ed9da7a9b0ea9db23df2e70266fa8dcd62387f2734d1b5468ffbdfbed856aff73eeda86ca36abf491d219da7b6fda4d5eddd1bd9de",
+    "amount": 5200,
+    "amountKobo": 520000,
+    "method": "virtual_account",
+    "provider": "movantra",
+    "reference": "rc_1796334441289_11c96b7bd4",
+    "customerRef": "rcust_1796334441289_989f04b0910ce8d6",
+    "accountNumber": "6677664870",
+    "accountName": "LAJ BEST CONCEPT-Maksnls",
+    "bankName": "PalmPay",
+    "providerMode": "live",
+    "status": "pending",
+    "statusTokenHash": "b6fe495981bb1be954aac297ef954a2f1a6c8a97650f430bb5e5c0aa31b3603a",
+    "activation": true,
+    "createdAt": "2026-12-03T21:47:18.978Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-03T22:37:21.992Z"
   }
 ]
