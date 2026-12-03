@@ -40974,5 +40974,24 @@
     "createdAt": "2026-12-03T11:29:45.642Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-03T11:59:45.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-EE6DADA91F6152C3",
+    "customerName": "Esther Anasonye",
+    "email": "estheranasonye@gmail.com",
+    "phone": "08165153723",
+    "passwordHash": "scrypt$40be7fcbf35a88ef8eca65a36cd506ec$863e199ba088178bb2b3513c5054019a4057aebe8efe8b1f51c6bc478fd4bc1d930ab432d0420af677c4b238395fa0d9bbe0e9da4a85e1e73c9cd731fcfd1808",
+    "amount": 5200,
+    "amountKobo": 520000,
+    "method": "palmpay",
+    "provider": "movantra",
+    "reference": "rc_1796298814426_c3897d6299",
+    "checkoutUrl": "https://checkout.palmpay.com/h5-checkout/?countryCode=NG&tntCode=PALMPAY&payToken=09CE22A2521185D997349B8569F8738B&orderNo=24261203115334878375&signKey=UzmAb4oA2iYLBSs18-kQ1rZyPXdyAnvYHPpeHWiNs7o&signSession=24261203115334878375&appId=L260728141999587357421&productType=checkout&businessMode=three_mode&identityType=NEW&callable=%7B%22android%22%3A%22true%22%2C%22ios%22%3A%22true%22%7D",
+    "status": "pending",
+    "statusTokenHash": "cc6b95ec3fd2f610eda0f090dcf21643d5842bdb4e2c8f11e5cf7d7865b41e4e",
+    "activation": true,
+    "createdAt": "2026-12-03T11:53:35.017Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-03T12:23:34.000Z"
   }
 ]
