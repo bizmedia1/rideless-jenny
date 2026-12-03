@@ -3782,5 +3782,16 @@
     "paymentId": "PAY-RIDELESSCHAT-7E8B89BDC16C8480",
     "createdAt": "2026-12-03T10:52:30.815Z",
     "activatedAt": "2026-12-03T10:52:30.815Z"
+  },
+  {
+    "id": "RC-USER-C66DD61B09B19D26",
+    "fullName": "Mbvf khh",
+    "email": "bjg@gmail.com",
+    "phone": "09080256932",
+    "passwordHash": "scrypt$a04368b685a462f424bb80bf50da7540$8f6a059962816015bddb0c9173fbf2c37ef1debe702abef1b67cd26159c35fe8b0bc9a172e51ad46b6728148599535e9a881339da39b8df3cf9e32e141a7feeb",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-8B8FDD8BCB6A99A1",
+    "createdAt": "2026-12-03T10:52:45.509Z",
+    "activatedAt": "2026-12-03T10:52:45.509Z"
   }
 ]
