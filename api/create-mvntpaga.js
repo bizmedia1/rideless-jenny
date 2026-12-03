@@ -347,7 +347,8 @@ module.exports = async function handler(req, res) {
       expires_at: expiresAt.toISOString(),
       mode: checkout.mode || "palmpay"
     });
-
+ 
+    
   } catch (error) {
     console.error(
       "[RIDELESSCHAT] PalmPay checkout creation error:",
