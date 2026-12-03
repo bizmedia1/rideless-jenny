@@ -40389,5 +40389,24 @@
     "createdAt": "2026-12-03T09:20:46.784Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-03T09:50:46.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-59FF6C619162CD29",
+    "customerName": "Zainabbabalola Olabisiola",
+    "email": "zainabbabalolaolabisiola@gmail.com",
+    "phone": "8159544557",
+    "passwordHash": "scrypt$e7c796cf207d4bd49543d76f07afdab6$d5ddead82dcd0bc88f388eef902118f06369b4aa5ade6491d509962c419ef3b6fa539347596c1cd0894c5c01a068dc60ba4b04e3967513416cad77e71c3d8a03",
+    "amount": 5200,
+    "amountKobo": 520000,
+    "method": "palmpay",
+    "provider": "movantra",
+    "reference": "rc_1796290022270_29d7e92b85",
+    "checkoutUrl": "https://checkout.palmpay.com/h5-checkout/?countryCode=NG&tntCode=PALMPAY&payToken=3F97D537F8B17E7E234BCCDC82C096C2&orderNo=24261203092702814706&signKey=0QoQQOynZHfKQtd2xY-lsG9Am65oBejMkTMjoQYcNMc&signSession=24261203092702814706&appId=L260728141999587357421&productType=checkout&businessMode=three_mode&identityType=NEW&callable=%7B%22android%22%3A%22true%22%2C%22ios%22%3A%22true%22%7D",
+    "status": "pending",
+    "statusTokenHash": "20602cfcf7be89b4a12990c32d7f17476dc8d6788ab00d54801ef7071123bf88",
+    "activation": true,
+    "createdAt": "2026-12-03T09:27:02.966Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-03T09:57:02.000Z"
   }
 ]
