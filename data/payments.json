@@ -41336,5 +41336,23 @@
     "activationExpiresAt": "2026-12-03T22:37:21.992Z",
     "supersededAt": "2026-12-03T21:48:28.616Z",
     "supersededReason": "New payment amount selected"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-6D451512BAEEE91F",
+    "customerName": "Kajsb kssjsb",
+    "email": "oaian@gmail.com",
+    "phone": "08105445458",
+    "passwordHash": "scrypt$d9d1eb1bbf011c3a891bdd80b049d114$c6b958b18a42b18cbcb7d41593d5a7798455def56a8673af312f68a54d9d65b10069b98931b8738c01f0a19cc838b89b337fdc59bc43100729ea2b7a09f1b321",
+    "amount": 100,
+    "amountKobo": 10000,
+    "method": "paga",
+    "provider": "movantra",
+    "reference": "rc_1796334510293_fecf976466",
+    "status": "pending",
+    "statusTokenHash": "0cef19e089841dc4b1abcd50e71621460a4bb884af22d854764c4aa1552fad0d",
+    "activation": true,
+    "createdAt": "2026-12-03T21:48:31.301Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-03T22:38:31.301Z"
   }
 ]
