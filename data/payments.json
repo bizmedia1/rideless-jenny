@@ -40408,5 +40408,24 @@
     "createdAt": "2026-12-03T09:27:02.966Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-03T09:57:02.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-93905D3250031315",
+    "customerName": "Aouo on",
+    "email": "vhix@gmail.com",
+    "phone": "09073805698",
+    "passwordHash": "scrypt$b558b4b95fd494656b387c6e21629dac$f620e7bc50a31d565a0c31e55c914703b6d417fdad3b29ac1780e7a20b6219bbe0ad86f1eed71e9022fa520a2a27d97e772763a8e7fed320d3afc65a035c6d01",
+    "amount": 100,
+    "amountKobo": 10000,
+    "method": "palmpay",
+    "provider": "movantra",
+    "reference": "rc_1796290029317_14c5b1ed0b",
+    "checkoutUrl": "https://checkout.palmpay.com/h5-checkout/?countryCode=NG&tntCode=PALMPAY&payToken=0E487B40EF061372CBFA9C064461904C&orderNo=24261203092709732327&signKey=1U_BtU3QvTS2qT4q8F98J6utPBvDCrB5nYY_qBYLiHk&signSession=24261203092709732327&appId=L260728141999587357421&productType=checkout&businessMode=three_mode&identityType=NEW&callable=%7B%22android%22%3A%22true%22%2C%22ios%22%3A%22true%22%7D",
+    "status": "pending",
+    "statusTokenHash": "628ea31a8ff19e180b2142f7ce60a09cb1f1a407cddefebfca5b86041b6672f1",
+    "activation": true,
+    "createdAt": "2026-12-03T09:27:09.871Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-03T09:57:09.000Z"
   }
 ]
