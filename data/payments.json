@@ -41232,5 +41232,23 @@
     "createdAt": "2026-12-03T21:04:01.781Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-03T21:54:01.781Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-5551D075B763CF32",
+    "customerName": "Soisisnksjs jsjsb",
+    "email": "msmsm@gmail.com",
+    "phone": "08106665249",
+    "passwordHash": "scrypt$cf4b33d0ace97ab6733bc364a4566b5f$db9978ecc5e22b04b5ce7c6003be1baed247cfd0b970dbb56e43383d44cd209c7add88d6799509faa95b1139a0f3b1aec9442ce7d290c3627b042320904c087b",
+    "amount": 5200,
+    "amountKobo": 520000,
+    "method": "paga",
+    "provider": "movantra",
+    "reference": "rc_1796331977801_4fda75f78b",
+    "status": "pending",
+    "statusTokenHash": "b2919d58b787b42c5262f448f29dddce655effa8986f36e06a87b3c5cd05907b",
+    "activation": true,
+    "createdAt": "2026-12-03T21:06:18.930Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-03T21:56:18.929Z"
   }
 ]
