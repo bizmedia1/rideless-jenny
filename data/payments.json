@@ -37281,12 +37281,14 @@
     "method": "paga",
     "provider": "movantra",
     "reference": "rc_1796234263591_be6616abdb",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "98c4ce4a40ac10a8672bf11d83db4fa6ea764fc1902ac91b03182244c1bf3788",
     "activation": true,
     "createdAt": "2026-12-02T17:57:44.510Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-02T18:47:44.510Z"
+    "activationExpiresAt": "2026-12-02T18:47:44.510Z",
+    "supersededAt": "2026-12-03T09:18:46.991Z",
+    "supersededReason": "New payment amount selected"
   },
   {
     "id": "PAY-RIDELESSCHAT-8605210FB3A83BE7",
@@ -40307,5 +40309,24 @@
     "createdAt": "2026-12-03T09:07:57.605Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-03T09:37:57.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-FAB04552CC57F6EF",
+    "customerName": "Goodnews manyana edet",
+    "email": "chaunwooaties@gmail.com",
+    "phone": "09132510777",
+    "passwordHash": "scrypt$4081f3ef8707edaafec12064fb24cfce$21d3c323c6c71aa3d8b97ad12b8fdd035584ca7ae73e919ae47fea22aa8b756affc665f69990b416123db45b9c0236c2fbffd6c6cde2dde1d0d809a43a350fc6",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "palmpay",
+    "provider": "movantra",
+    "reference": "rc_1796289526257_f2835a828b",
+    "checkoutUrl": "https://checkout.palmpay.com/h5-checkout/?countryCode=NG&tntCode=PALMPAY&payToken=682B1252244D504F7DD677325A0B6E1C&orderNo=24261203091846693734&signKey=5-5jluqfM8I0IDbctbUX9QJ5KKmv1pEx6Cu6UaSwLOA&signSession=24261203091846693734&appId=L260728141999587357421&productType=checkout&businessMode=three_mode&identityType=NEW&callable=%7B%22android%22%3A%22true%22%2C%22ios%22%3A%22true%22%7D",
+    "status": "pending",
+    "statusTokenHash": "b61cc9308de7c26477dc64b81a723afaf0913bd6325328bef9bb5356f066c0d8",
+    "activation": true,
+    "createdAt": "2026-12-03T09:18:46.991Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-03T09:48:46.000Z"
   }
 ]
