@@ -40141,5 +40141,23 @@
     "activationExpiresAt": "2026-12-03T07:43:02.993Z",
     "supersededAt": "2026-12-03T06:53:07.683Z",
     "supersededReason": "New payment amount selected"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-98792E359B3B7E60",
+    "customerName": "Christiana terkumbur",
+    "email": "andrewchristiana57@gmail.com",
+    "phone": "07065078185",
+    "passwordHash": "scrypt$1cc5da96e48784f81dddd784511a776d$3c6c9b38fb8e5bcb331e6ff567bbf6bb9096fd09856614565a53fa0fbc917006c77778c770ed65e9a1d632345ec77511e44dbc4e71f62ca877c041bb564345f4",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "paga",
+    "provider": "movantra",
+    "reference": "rc_1796280789509_d55e6de563",
+    "status": "pending",
+    "statusTokenHash": "d4c86c72545b5d9f252e41fcbcb4465768ab053928dffec9d4ff8c41a0059ec4",
+    "activation": true,
+    "createdAt": "2026-12-03T06:53:10.588Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-03T07:43:10.588Z"
   }
 ]
