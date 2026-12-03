@@ -40395,12 +40395,14 @@
     "provider": "movantra",
     "reference": "rc_1796289646274_b90810f834",
     "checkoutUrl": "https://checkout.palmpay.com/h5-checkout/?countryCode=NG&tntCode=PALMPAY&payToken=DE0A67A61B19540F0778B45EC562E714&orderNo=24261203092046611367&signKey=rooPcShiQn9N3NLXGC7qQDRhtB4QWUztyUq_d54PkxI&signSession=24261203092046611367&appId=L260728141999587357421&productType=checkout&businessMode=three_mode&identityType=NEW&callable=%7B%22android%22%3A%22true%22%2C%22ios%22%3A%22true%22%7D",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "611165b96f014ba3c799137f49793e1fbee5de1ff9191a7309ce67ad14b633ad",
     "activation": true,
     "createdAt": "2026-12-03T09:20:46.784Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-03T09:50:46.000Z"
+    "activationExpiresAt": "2026-12-03T09:50:46.000Z",
+    "supersededAt": "2026-12-03T21:03:58.724Z",
+    "supersededReason": "New payment amount selected"
   },
   {
     "id": "PAY-RIDELESSCHAT-59FF6C619162CD29",
