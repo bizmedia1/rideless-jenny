@@ -37022,12 +37022,14 @@
     "method": "paga",
     "provider": "movantra",
     "reference": "rc_1796233705354_3cfd28ea4d",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "2e9918be1016716c4aedca7b22be2c080f4dbddaa4289069bd37b1f9617ec309",
     "activation": true,
     "createdAt": "2026-12-02T17:48:26.661Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-02T18:38:26.661Z"
+    "activationExpiresAt": "2026-12-02T18:38:26.661Z",
+    "supersededAt": "2026-12-03T09:32:57.248Z",
+    "supersededReason": "New payment amount selected"
   },
   {
     "id": "PAY-RIDELESSCHAT-7CFA4AD29A3DC951",
@@ -40469,5 +40471,24 @@
     "createdAt": "2026-12-03T09:30:54.382Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-03T10:00:54.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-E532C9A927040D5F",
+    "customerName": "Kam",
+    "email": "kam@gmail.com",
+    "phone": "08069235412",
+    "passwordHash": "scrypt$a1ce817d657da0e5e2510843d8597799$f109ccb51b6852662861c2710693f9942d943c7f6ee8cacf1916a071f451cddce0b9186120cbb9753f3729f049d4df87e9051841565d65c73bd78014a361ca97",
+    "amount": 5200,
+    "amountKobo": 520000,
+    "method": "palmpay",
+    "provider": "movantra",
+    "reference": "rc_1796290376731_a37c016d6d",
+    "checkoutUrl": "https://checkout.palmpay.com/h5-checkout/?countryCode=NG&tntCode=PALMPAY&payToken=EE95D865CB89DAF4650BFA48FF1A539B&orderNo=24261203093257109783&signKey=Tz49784HEGkh7GacAM463v87eN-XQ2Jm3vnOimmiZD4&signSession=24261203093257109783&appId=L260728141999587357421&productType=checkout&businessMode=three_mode&identityType=NEW&callable=%7B%22android%22%3A%22true%22%2C%22ios%22%3A%22true%22%7D",
+    "status": "pending",
+    "statusTokenHash": "8c34282192db02887e1930c797aef12ec29cfd10b8850fcf0839997363eced31",
+    "activation": true,
+    "createdAt": "2026-12-03T09:32:57.248Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-03T10:02:57.000Z"
   }
 ]
