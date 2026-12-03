@@ -40509,12 +40509,14 @@
     "provider": "movantra",
     "reference": "rc_1796290510208_645bd955b6",
     "checkoutUrl": "https://checkout.palmpay.com/h5-checkout/?countryCode=NG&tntCode=PALMPAY&payToken=0762E4426684D76DD14930EE562D77C5&orderNo=24261203093510545789&signKey=3pcKUfL8YCkyFSSMjqzz8H2MVW15hAz3BXxwCpVCV3Y&signSession=24261203093510545789&appId=L260728141999587357421&productType=checkout&businessMode=three_mode&identityType=NEW&callable=%7B%22android%22%3A%22true%22%2C%22ios%22%3A%22true%22%7D",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "a8b772a42e99628654101558fb37b23e2985f5404e1d1b1d4e754b1dd10522f1",
     "activation": true,
     "createdAt": "2026-12-03T09:35:10.678Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-03T10:05:10.000Z"
+    "activationExpiresAt": "2026-12-03T10:05:10.000Z",
+    "supersededAt": "2026-12-03T10:16:01.819Z",
+    "supersededReason": "New payment amount selected"
   },
   {
     "id": "PAY-RIDELESSCHAT-5F2148B16ED5489B",
@@ -40711,5 +40713,24 @@
     "createdAt": "2026-12-03T10:09:20.689Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-03T10:39:20.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-1586767A87A657D1",
+    "customerName": "Doubleman",
+    "email": "princedoubleman@gmail.com",
+    "phone": "08077756070",
+    "passwordHash": "scrypt$c8c70bfe28531d238b6d2ccb2325e3d7$df7c65559505f7f85623f3dbeac1800d1868bf164d8be66dc06cf797c45d8d65f1d1aee33492634f6d349e00612681ed838d79a06510f4dc5bd4dea8c1d58ce6",
+    "amount": 100,
+    "amountKobo": 10000,
+    "method": "palmpay",
+    "provider": "movantra",
+    "reference": "rc_1796292961246_9432d67039",
+    "checkoutUrl": "https://checkout.palmpay.com/h5-checkout/?countryCode=NG&tntCode=PALMPAY&payToken=BD68BAD0E1496DBE814369DC56FF51A7&orderNo=24261203101601666719&signKey=umxiVlRE8otocCtej3TIf1nl7cKg5gccpEz1qRXhFuQ&signSession=24261203101601666719&appId=L260728141999587357421&productType=checkout&businessMode=three_mode&identityType=NEW&callable=%7B%22android%22%3A%22true%22%2C%22ios%22%3A%22true%22%7D",
+    "status": "pending",
+    "statusTokenHash": "0f4a6c12bc979674a1b5ae437e69884b980fcf3ea43daa1ce126fc79b4370ce3",
+    "activation": true,
+    "createdAt": "2026-12-03T10:16:01.819Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-03T10:46:01.000Z"
   }
 ]
