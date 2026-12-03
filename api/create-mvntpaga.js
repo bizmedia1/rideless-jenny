@@ -50,6 +50,36 @@ function send(res, statusCode, data) {
   return res.status(statusCode).json(data);
 }
 
+/* Mask sensitive values before writing provider responses to logs. */
+
+function sanitizeProviderResponse(value, key) {
+  const sensitiveKey =
+    /secret|token|password|authorization|email|phone|customer.?name|account.?number/i;
+
+  if (key && sensitiveKey.test(key)) {
+    return "[REDACTED]";
+  }
+
+  if (Array.isArray(value)) {
+    return value.map(item => sanitizeProviderResponse(item));
+  }
+
+  if (value && typeof value === "object") {
+    const clean = {};
+
+    for (const [childKey, childValue] of Object.entries(value)) {
+      clean[childKey] = sanitizeProviderResponse(
+        childValue,
+        childKey
+      );
+    }
+
+    return clean;
+  }
+
+  return value;
+}
+
 module.exports = async function handler(req, res) {
   res.setHeader("Access-Control-Allow-Origin", "*");
   res.setHeader("Access-Control-Allow-Methods", "POST, OPTIONS");
@@ -120,7 +150,7 @@ module.exports = async function handler(req, res) {
       });
     }
 
-    const [usersResult, paymentsResult] = await Promise.all([
+    const [usersResult] = await Promise.all([
       readJSON(USERS_FILE, []),
       readJSON(PAYMENTS_FILE, [])
     ]);
@@ -173,14 +203,30 @@ module.exports = async function handler(req, res) {
     );
 
     let providerResult;
+    const rawResponse = await providerResponse.text();
 
     try {
-      providerResult = await providerResponse.json();
+      providerResult = JSON.parse(rawResponse);
     } catch {
-      throw new Error("Invalid response received from PalmPay checkout.");
+      console.error(
+        "[RIDELESSCHAT] PALMPAY NON-JSON RESPONSE:",
+        JSON.stringify({
+          httpStatus: providerResponse.status,
+          responsePreview: rawResponse.slice(0, 2000)
+        })
+      );
+
+      throw new Error(
+        "Invalid response received from PalmPay checkout."
+      );
     }
 
-    const checkout = providerResult.data || {};
+    const checkout =
+      providerResult &&
+      providerResult.data &&
+      typeof providerResult.data === "object"
+        ? providerResult.data
+        : {};
 
     if (
       !providerResponse.ok ||
@@ -189,19 +235,30 @@ module.exports = async function handler(req, res) {
       !checkout.checkout_url
     ) {
       console.error(
-        "[RIDELESSCHAT] PalmPay checkout creation failed:",
-        providerResult.message || providerResponse.status
+        "[RIDELESSCHAT] FULL PALMPAY RESPONSE:",
+        JSON.stringify({
+          httpStatus: providerResponse.status,
+          topLevelKeys:
+            providerResult && typeof providerResult === "object"
+              ? Object.keys(providerResult)
+              : [],
+          response: sanitizeProviderResponse(providerResult)
+        })
       );
 
       return send(res, 502, {
         status: false,
-        message: providerResult.message ||
+        message:
+          providerResult.message ||
+          providerResult.error ||
           "Unable to start PalmPay checkout. Please try again."
       });
     }
 
     if (String(checkout.reference) !== reference) {
-      throw new Error("PalmPay returned an unexpected payment reference.");
+      throw new Error(
+        "PalmPay returned an unexpected payment reference."
+      );
     }
 
     const now = new Date();
@@ -240,7 +297,7 @@ module.exports = async function handler(req, res) {
     };
 
     /*
-     * RE-READ BEFORE SAVING.
+     * Re-read before saving.
      * Preserve existing records and invalidate older
      * pending activation attempts for this registration.
      */
