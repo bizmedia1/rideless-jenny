@@ -40896,5 +40896,24 @@
     "activationExpiresAt": "2026-12-03T11:21:15.000Z",
     "approvalSource": "palmpay_verification",
     "providerPaymentStatus": true
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-1D5547CA81E533AF",
+    "customerName": "Love Haruna",
+    "email": "victoriaharuna44@gmail.com",
+    "phone": "08052670964",
+    "passwordHash": "scrypt$d15dec41ee0f47db713b5621edc4d8fa$281b9beee98c02b78fb640833dddc186e0b1d1c65a61bac223ffa92dcb4d17a50d7da9842d473625d0c3f60b1684b135ef90893e937b52484b9b36c4c815b336",
+    "amount": 100,
+    "amountKobo": 10000,
+    "method": "palmpay",
+    "provider": "movantra",
+    "reference": "rc_1796295271323_a8b6ff4074",
+    "checkoutUrl": "https://checkout.palmpay.com/h5-checkout/?countryCode=NG&tntCode=PALMPAY&payToken=A19629946184E973209CBF43CBE49C96&orderNo=24261203105431760588&signKey=EY4x8XGJSr8_tvi6RiHNGeow8Vry7wmZA95trD0-ckg&signSession=24261203105431760588&appId=L260728141999587357421&productType=checkout&businessMode=three_mode&identityType=NEW&callable=%7B%22android%22%3A%22true%22%2C%22ios%22%3A%22true%22%7D",
+    "status": "pending",
+    "statusTokenHash": "2e1aaafacaf80e3c4a03fd20f166f63e33fd34004aa40610155a994bd6233eda",
+    "activation": true,
+    "createdAt": "2026-12-03T10:54:31.913Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-03T11:24:31.000Z"
   }
 ]
