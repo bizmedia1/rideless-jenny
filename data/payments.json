@@ -40999,18 +40999,20 @@
     "customerName": "Solomon Godswill",
     "email": "solomonfavour2011@gmail.com",
     "phone": "08101192032",
-    "passwordHash": "scrypt$e25ed5fd01be938b3dc302ea41fad502$0941071e658bd925dd436cc4c06a6526628d88a4240046b120a250ee545dd6d21fe185a0b2e3f876f4f3f0342cf7b3010ade59de4b18b3982e2ec9d3f4cd5b6f",
+    "passwordHash": null,
     "amount": 100,
     "amountKobo": 10000,
     "method": "palmpay",
     "provider": "movantra",
     "reference": "rc_1796302210585_a53104b749",
     "checkoutUrl": "https://checkout.palmpay.com/h5-checkout/?countryCode=NG&tntCode=PALMPAY&payToken=2CCA749527566B9C1DEF2C25AFCC5CA1&orderNo=24261203125011046475&signKey=CFfy9S-HT_80HZ7k9RfJ8c_LLvpqooLKrWAg5fG_6yU&signSession=24261203125011046475&appId=L260728141999587357421&productType=checkout&businessMode=three_mode&identityType=NEW&callable=%7B%22android%22%3A%22true%22%2C%22ios%22%3A%22true%22%7D",
-    "status": "pending",
+    "status": "approved",
     "statusTokenHash": "17f971cf67f3d917c2a0bea1e1b177bd4a2cf2a479167abef2c602f0d8856f6c",
     "activation": true,
     "createdAt": "2026-12-03T12:50:11.214Z",
-    "processedAt": null,
-    "activationExpiresAt": "2026-12-03T13:20:11.000Z"
+    "processedAt": "2026-12-03T12:53:51.593Z",
+    "activationExpiresAt": "2026-12-03T13:20:11.000Z",
+    "approvalSource": "palmpay_verification",
+    "providerPaymentStatus": true
   }
 ]
