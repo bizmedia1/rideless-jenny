@@ -40671,5 +40671,24 @@
     "createdAt": "2026-12-03T10:03:56.817Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-03T10:33:56.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-58FFF768B5F93772",
+    "customerName": "BLESSING",
+    "email": "blessingfunmilayo024@gmail.com",
+    "phone": "08125593939",
+    "passwordHash": "scrypt$7b8b31c489916b6cee1e27032c2b917f$cd8d8c73dc257ae88ea4ee8a25b8d2100888f3d6d5f77d4b646e98e609694455d7bf205db737ffec5211ee6ba1f7bf1418dc547f7b4f2cba342cdf8b68946396",
+    "amount": 5200,
+    "amountKobo": 520000,
+    "method": "palmpay",
+    "provider": "movantra",
+    "reference": "rc_1796292436053_4bb70a6c3d",
+    "checkoutUrl": "https://checkout.palmpay.com/h5-checkout/?countryCode=NG&tntCode=PALMPAY&payToken=14DB364015C338E4586D852B1041F8B5&orderNo=24261203100716602220&signKey=34AHm8ovdL6YPidz_HVb2dzD_V-BrDbkHpihel-od1Y&signSession=24261203100716602220&appId=L260728141999587357421&productType=checkout&businessMode=three_mode&identityType=NEW&callable=%7B%22android%22%3A%22true%22%2C%22ios%22%3A%22true%22%7D",
+    "status": "pending",
+    "statusTokenHash": "5b37c82d95dfbbb3f908260906e567445efd960867497db2566793efa0e70ef0",
+    "activation": true,
+    "createdAt": "2026-12-03T10:07:16.755Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-03T10:37:16.000Z"
   }
 ]
