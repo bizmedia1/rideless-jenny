@@ -37828,12 +37828,14 @@
     "method": "paga",
     "provider": "movantra",
     "reference": "rc_1796235970787_f6260ffea9",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "a58033a71b78529a124879d565d0c067c9f920bf6da05601f41105bac42e61d0",
     "activation": true,
     "createdAt": "2026-12-02T18:26:11.947Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-02T19:16:11.947Z"
+    "activationExpiresAt": "2026-12-02T19:16:11.947Z",
+    "supersededAt": "2026-12-03T18:50:42.590Z",
+    "supersededReason": "New payment amount selected"
   },
   {
     "id": "PAY-RIDELESSCHAT-8FFE7CE06F09CFC2",
@@ -41130,5 +41132,24 @@
     "createdAt": "2026-12-03T18:21:08.866Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-03T18:51:08.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-567ABBF7B74C6AB0",
+    "customerName": "Chinelo Happiness",
+    "email": "chinelohappiness55@gmail.com",
+    "phone": "09134481047",
+    "passwordHash": "scrypt$3ee7709252f77807f3e572514ba1c193$df8a80333bcab5afde8c1491b2b235a07bd420254afc6aa8c93e75c552c39d8340de6ec496b8553890f2aaf496c777b12c6bfd673cbe41cca487eb81b2041541",
+    "amount": 100,
+    "amountKobo": 10000,
+    "method": "palmpay",
+    "provider": "movantra",
+    "reference": "rc_1796323841954_1ae4127e8f",
+    "checkoutUrl": "https://checkout.palmpay.com/h5-checkout/?countryCode=NG&tntCode=PALMPAY&payToken=AEE2D90F5E02E13CAF2943BD0449935C&orderNo=24261203185042443551&signKey=Xy2ucupz5p8Jgpk5tiGD7y5MJVl4TzBcXIlL4sT8UkY&signSession=24261203185042443551&appId=L260728141999587357421&productType=checkout&businessMode=three_mode&identityType=NEW&callable=%7B%22android%22%3A%22true%22%2C%22ios%22%3A%22true%22%7D",
+    "status": "pending",
+    "statusTokenHash": "09db467e9b9cc71e2bc9f64d1114f0e64c162554e21d471a4784c8a0a01cd106",
+    "activation": true,
+    "createdAt": "2026-12-03T18:50:42.590Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-03T19:20:42.000Z"
   }
 ]
