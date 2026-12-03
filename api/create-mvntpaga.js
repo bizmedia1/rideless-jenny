@@ -1,358 +1,509 @@
+
+
 const crypto = require("crypto");
+
 const { readJSON, writeJSON } = require("../lib/github-storage");
 
 const PAYMENTS_FILE = "data/payments.json";
+
 const USERS_FILE = "data/users.json";
 
 const ACTIVATION_PRICES = {
+
   100: 10000,
+
   5200: 520000
+
 };
 
 const ACTIVATION_EXPIRY_MINUTES = 50;
 
-const PALMPAY_CHECKOUT_URL =
-  "https://api.movantrapay.com/v1/palmpay/checkout";
-
-const PALMPAY_RETURN_URL =
-  "https://ridelesschat.com.ng/?rideless_payment_return=1";
-
 function normalizeEmail(value) {
+
   return String(value || "").trim().toLowerCase();
+
 }
 
 function normalizePhone(value) {
+
   return String(value || "").replace(/\D/g, "");
+
 }
 
 function hashPassword(password) {
+
   const salt = crypto.randomBytes(16).toString("hex");
+
   const hash = crypto.scryptSync(password, salt, 64).toString("hex");
+
   return `scrypt$${salt}$${hash}`;
+
 }
 
 function makeReference() {
+
   return "rc_" + Date.now() + "_" + crypto.randomBytes(5).toString("hex");
+
 }
 
 function makePaymentId() {
+
   return "PAY-RIDELESSCHAT-" +
+
     crypto.randomBytes(8).toString("hex").toUpperCase();
+
 }
 
 function makeStatusToken() {
+
   return crypto.randomBytes(32).toString("hex");
+
 }
 
 function hashToken(token) {
+
   return crypto.createHash("sha256").update(token).digest("hex");
+
 }
 
 function send(res, statusCode, data) {
+
   return res.status(statusCode).json(data);
-}
 
-function sanitizeProviderResponse(value, key) {
-  const sensitiveKey =
-    /secret|token|password|authorization|email|phone|customer.?name|account.?number|checkout.?url|sign.?key/i;
-
-  if (key && sensitiveKey.test(key)) {
-    return "[REDACTED]";
-  }
-
-  if (Array.isArray(value)) {
-    return value.map(item => sanitizeProviderResponse(item));
-  }
-
-  if (value && typeof value === "object") {
-    const clean = {};
-
-    for (const [childKey, childValue] of Object.entries(value)) {
-      clean[childKey] = sanitizeProviderResponse(
-        childValue,
-        childKey
-      );
-    }
-
-    return clean;
-  }
-
-  return value;
 }
 
 module.exports = async function handler(req, res) {
+
   res.setHeader("Access-Control-Allow-Origin", "*");
+
   res.setHeader("Access-Control-Allow-Methods", "POST, OPTIONS");
+
   res.setHeader("Access-Control-Allow-Headers", "Content-Type");
+
   res.setHeader("Cache-Control", "no-store");
 
   if (req.method === "OPTIONS") {
+
     return res.status(200).end();
+
   }
 
   if (req.method !== "POST") {
+
     return send(res, 405, {
+
       status: false,
+
       message: "Method not allowed."
+
     });
+
   }
 
   try {
-    const secret = process.env.MOVANTRA_SECRET_KEY;
 
-    if (!secret) {
+    if (!process.env.MOVANTRA_SECRET_KEY) {
+
       throw new Error("Payment provider configuration is missing.");
+
     }
 
     const body = req.body || {};
 
     const customerName = String(body.customer_name || "").trim();
+
     const customerEmail = normalizeEmail(body.customer_email);
+
     const customerPhone = String(body.customer_phone || "").trim();
+
     const normalizedPhone = normalizePhone(customerPhone);
+
     const password = String(body.password || "");
 
     const selectedAmount = Number(body.amount);
+
     const selectedAmountKobo = ACTIVATION_PRICES[selectedAmount];
 
     if (!selectedAmountKobo) {
+
       return send(res, 400, {
+
         status: false,
+
         message: "Please select a valid activation amount."
+
       });
+
     }
 
     if (!customerName || customerName.length < 2) {
+
       return send(res, 400, {
+
         status: false,
+
         message: "Enter your full name."
+
       });
+
     }
 
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(customerEmail)) {
+
       return send(res, 400, {
+
         status: false,
+
         message: "Enter a valid email address."
+
       });
+
     }
 
     if (normalizedPhone.length < 7) {
+
       return send(res, 400, {
+
         status: false,
+
         message: "Enter a valid phone number."
+
       });
+
     }
 
     if (password.length < 6) {
+
       return send(res, 400, {
+
         status: false,
+
         message: "Password must contain at least 6 characters."
+
       });
+
     }
 
-    const usersResult = await readJSON(USERS_FILE, []);
+    const [usersResult, paymentsResult] = await Promise.all([
+
+      readJSON(USERS_FILE, []),
+
+      readJSON(PAYMENTS_FILE, [])
+
+    ]);
 
     const users = Array.isArray(usersResult.data)
+
       ? usersResult.data
+
+      : [];
+
+    const payments = Array.isArray(paymentsResult.data)
+
+      ? paymentsResult.data
+
       : [];
 
     const existingUser = users.find(user =>
+
       normalizeEmail(user.email) === customerEmail ||
+
       normalizePhone(user.phone) === normalizedPhone
+
     );
 
     if (existingUser) {
+
       return send(res, 409, {
+
         status: false,
+
         message: "An account with this email address or phone number already exists. Please log in."
+
       });
+
+    }
+
+    /*
+
+     * INVALIDATE THE PREVIOUS PENDING PAYMENT
+
+     * FOR THIS REGISTRATION.
+
+     */
+
+    const now = new Date();
+
+    const nowISO = now.toISOString();
+
+    let paymentsChanged = false;
+
+    for (const oldPayment of payments) {
+
+      const sameEmail =
+
+        normalizeEmail(oldPayment.email) === customerEmail;
+
+      const samePhone =
+
+        normalizePhone(oldPayment.phone) === normalizedPhone;
+
+      if (
+
+        oldPayment.activation === true &&
+
+        oldPayment.status === "pending" &&
+
+        (sameEmail || samePhone)
+
+      ) {
+
+        oldPayment.status = "superseded";
+
+        oldPayment.supersededAt = nowISO;
+
+        oldPayment.supersededReason = "New payment amount selected";
+
+        paymentsChanged = true;
+
+      }
+
+    }
+
+    /*
+
+     * SAVE INVALIDATION BEFORE GENERATING
+
+     * THE NEW PROVIDER ACCOUNT.
+
+     */
+
+    if (paymentsChanged) {
+
+      await writeJSON(
+
+        PAYMENTS_FILE,
+
+        payments,
+
+        paymentsResult.sha
+
+      );
+
     }
 
     const reference = makeReference();
+
     const paymentId = makePaymentId();
+
     const statusToken = makeStatusToken();
+
     const passwordHash = hashPassword(password);
 
     const providerPayload = {
-      reference,
-      amount_kobo: selectedAmountKobo,
-      title: "Ridelesschat Account Activation",
-      customer_name: customerName,
-      customer_email: customerEmail,
-      customer_phone: customerPhone,
 
-      // PalmPay browser return address
-      callback_url:
-        process.env.PALMPAY_CALLBACK_URL || PALMPAY_RETURN_URL
+      amount_kobo: selectedAmountKobo,
+
+      customer_name: customerName,
+
+      customer_email: customerEmail,
+
+      reference,
+
+      expiry_minutes: ACTIVATION_EXPIRY_MINUTES
+
     };
 
-    const providerResponse = await fetch(
-      PALMPAY_CHECKOUT_URL,
-      {
-        method: "POST",
-        headers: {
-          "Content-Type": "application/json",
-          "Authorization": `Bearer ${secret}`
-        },
-        body: JSON.stringify(providerPayload)
-      }
-    );
+    if (customerPhone) {
 
-    const rawResponse = await providerResponse.text();
+      providerPayload.customer_phone = customerPhone;
 
-    let providerResult;
-
-    try {
-      providerResult = JSON.parse(rawResponse);
-    } catch {
-      console.error(
-        "[RIDELESSCHAT] PALMPAY NON-JSON RESPONSE:",
-        JSON.stringify({
-          httpStatus: providerResponse.status,
-          responsePreview: rawResponse.slice(0, 1000)
-        })
-      );
-
-      throw new Error(
-        "Invalid response received from PalmPay checkout."
-      );
     }
 
-    const checkout =
-      providerResult &&
-      providerResult.data &&
-      typeof providerResult.data === "object"
-        ? providerResult.data
-        : providerResult;
+    if (process.env.PAGA_CALLBACK_URL) {
+
+      providerPayload.callback_url = process.env.PAGA_CALLBACK_URL;
+
+    }
+
+    const providerResponse = await fetch(
+
+      "https://api.movantrapay.com/v1/paga/dynamic-accounts",
+
+      {
+
+        method: "POST",
+
+        headers: {
+
+          "Content-Type": "application/json",
+
+          "Authorization": `Bearer ${process.env.MOVANTRA_SECRET_KEY}`
+
+        },
+
+        body: JSON.stringify(providerPayload)
+
+      }
+
+    );
+
+    const providerResult = await providerResponse.json();
 
     if (
+
       !providerResponse.ok ||
+
       providerResult.status !== true ||
-      !checkout.reference ||
-      !checkout.checkout_url
+
+      !providerResult.account_number ||
+
+      !providerResult.account_name ||
+
+      !providerResult.bank_name
+
     ) {
+
       console.error(
-        "[RIDELESSCHAT] PALMPAY CHECKOUT FAILED:",
-        JSON.stringify({
-          httpStatus: providerResponse.status,
-          response: sanitizeProviderResponse(providerResult)
-        })
+
+        "[RIDELESSCHAT] Payment account creation failed:",
+
+        providerResult.message || providerResponse.status
+
       );
 
       return send(res, 502, {
+
         status: false,
-        message:
-          providerResult.message ||
-          providerResult.error ||
-          "Unable to start PalmPay checkout. Please try again."
+
+        message: providerResult.message ||
+
+          "Unable to generate payment account. Please try again."
+
       });
+
     }
 
-    if (String(checkout.reference) !== reference) {
-      throw new Error(
-        "PalmPay returned an unexpected payment reference."
-      );
-    }
+    const expiresAt = new Date(
 
-    if (
-      checkout.amount_kobo !== undefined &&
-      Number(checkout.amount_kobo) !== selectedAmountKobo
-    ) {
-      throw new Error(
-        "PalmPay returned an unexpected payment amount."
-      );
-    }
+      Date.now() + ACTIVATION_EXPIRY_MINUTES * 60 * 1000
 
-    const now = new Date();
-    const nowISO = now.toISOString();
-
-    const providerExpiry = checkout.expires_at
-      ? new Date(checkout.expires_at)
-      : new Date(
-          Date.now() + ACTIVATION_EXPIRY_MINUTES * 60 * 1000
-        );
-
-    const expiresAt = Number.isFinite(providerExpiry.getTime())
-      ? providerExpiry
-      : new Date(
-          Date.now() + ACTIVATION_EXPIRY_MINUTES * 60 * 1000
-        );
+    );
 
     const paymentRecord = {
+
       id: paymentId,
+
       customerName,
+
       email: customerEmail,
+
       phone: customerPhone,
+
       passwordHash,
+
       amount: selectedAmount,
+
       amountKobo: selectedAmountKobo,
-      method: "palmpay",
+
+      method: "paga",
+
       provider: "movantra",
+
       reference,
-      checkoutUrl: checkout.checkout_url,
+
       status: "pending",
+
       statusTokenHash: hashToken(statusToken),
+
       activation: true,
-      createdAt: nowISO,
+
+      createdAt: new Date().toISOString(),
+
       processedAt: null,
+
       activationExpiresAt: expiresAt.toISOString()
+
     };
+
+    /*
+
+     * RE-READ BEFORE APPENDING SO WE DON'T
+
+     * OVERWRITE THE INVALIDATION WRITE.
+
+     */
 
     const latestPaymentsResult = await readJSON(PAYMENTS_FILE, []);
 
     const latestPayments = Array.isArray(latestPaymentsResult.data)
+
       ? latestPaymentsResult.data
+
       : [];
-
-    for (const oldPayment of latestPayments) {
-      const sameEmail =
-        normalizeEmail(oldPayment.email) === customerEmail;
-
-      const samePhone =
-        normalizePhone(oldPayment.phone) === normalizedPhone;
-
-      if (
-        oldPayment.activation === true &&
-        oldPayment.status === "pending" &&
-        (sameEmail || samePhone)
-      ) {
-        oldPayment.status = "superseded";
-        oldPayment.supersededAt = nowISO;
-        oldPayment.supersededReason =
-          "New payment amount selected";
-      }
-    }
 
     latestPayments.push(paymentRecord);
 
     await writeJSON(
+
       PAYMENTS_FILE,
+
       latestPayments,
+
       latestPaymentsResult.sha
+
     );
 
     return send(res, 200, {
+
       status: true,
+
       paymentId,
+
       statusToken,
+
       reference,
-      checkout_url: checkout.checkout_url,
+
+      account_number: String(providerResult.account_number),
+
+      account_name: providerResult.account_name,
+
+      bank_name: providerResult.bank_name,
+
       amount: selectedAmount,
+
       amount_kobo: selectedAmountKobo,
-      status_text: checkout.status || "pending",
+
+      fee_kobo: providerResult.fee_kobo || 0,
+
+      net_kobo: providerResult.net_kobo || selectedAmountKobo,
+
+      status_text: providerResult.status_text || "Pending payment",
+
       expires_at: expiresAt.toISOString(),
-      mode: checkout.mode || "live"
+
+      mode: "paga"
+
     });
 
   } catch (error) {
+
     console.error(
-      "[RIDELESSCHAT] PalmPay checkout creation error:",
+
+      "[RIDELESSCHAT] Payment creation error:",
+
       error.message
+
     );
 
     return send(res, 500, {
+
       status: false,
+
       message: "Unable to start account activation. Please try again."
+
     });
+
   }
+
 };
