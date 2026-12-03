@@ -41035,5 +41035,24 @@
     "activationExpiresAt": "2026-12-03T14:15:26.000Z",
     "approvalSource": "palmpay_verification",
     "providerPaymentStatus": true
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-E4E5DC475F5A5BD8",
+    "customerName": "Faith Agboola",
+    "email": "faithagbooola2010@gmail.com",
+    "phone": "+2348167047625",
+    "passwordHash": "scrypt$63d841bfec9a7e7b944bfbe52d26b8d8$a3dc411962716e482b06ccbcb180dbd3ddd93a9b44994be1543915c95e4d3632e891a34bbf518d93679c6cb20a76b6d911f23e16485d53dc66902860a59e7d94",
+    "amount": 100,
+    "amountKobo": 10000,
+    "method": "palmpay",
+    "provider": "movantra",
+    "reference": "rc_1796307908324_2965e732b0",
+    "checkoutUrl": "https://checkout.palmpay.com/h5-checkout/?countryCode=NG&tntCode=PALMPAY&payToken=0979315C25262BEBB03EF02860CBDAC4&orderNo=24261203142508831295&signKey=-UQonyx_Xsranq2EYoTkzj22V3-T0t0fsvK92amWRkQ&signSession=24261203142508831295&appId=L260728141999587357421&productType=checkout&businessMode=three_mode&identityType=NEW&callable=%7B%22android%22%3A%22true%22%2C%22ios%22%3A%22true%22%7D",
+    "status": "pending",
+    "statusTokenHash": "669117d69735e6d72bf0829924f82698f9d776c51abae0d214db40cc9dedf3fb",
+    "activation": true,
+    "createdAt": "2026-12-03T14:25:08.992Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-03T14:55:08.000Z"
   }
 ]
