@@ -40852,5 +40852,24 @@
     "createdAt": "2026-12-03T10:40:44.625Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-03T11:10:44.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-BFADD6569FBFF5B9",
+    "customerName": "Vicky smart",
+    "email": "vicklysmart@gmail.com",
+    "phone": "09115948784",
+    "passwordHash": "scrypt$371fac0e23f3acbfb2fb349936c45603$77474cfc857281603c4723e7487b2602553e5e790035a4434af9a17198fd6e62a0b786fb0e49fb717abaad78520220026054110a65fc0759e6028398f1bab99f",
+    "amount": 100,
+    "amountKobo": 10000,
+    "method": "palmpay",
+    "provider": "movantra",
+    "reference": "rc_1796294532996_11259f4fc7",
+    "checkoutUrl": "https://checkout.palmpay.com/h5-checkout/?countryCode=NG&tntCode=PALMPAY&payToken=6911B5BCF1D88A7078F34C4652467DE1&orderNo=24261203104213423481&signKey=mjFYWHKmztjMXsbD4HFVklsHAstw5YlS7J0FbJqgjz4&signSession=24261203104213423481&appId=L260728141999587357421&productType=checkout&businessMode=three_mode&identityType=NEW&callable=%7B%22android%22%3A%22true%22%2C%22ios%22%3A%22true%22%7D",
+    "status": "pending",
+    "statusTokenHash": "cf4c3f502cfa9427e54f4eff95ecf40b3a915e5561122a09ed1516ab672f3cf3",
+    "activation": true,
+    "createdAt": "2026-12-03T10:42:13.569Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-03T11:12:13.000Z"
   }
 ]
