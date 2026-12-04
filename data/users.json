@@ -4164,5 +4164,17 @@
     "paymentId": "rc_1796415768369_f523ef8f54b88ce6",
     "createdAt": "2026-12-04T20:23:52.735Z",
     "activatedAt": "2026-12-04T20:23:52.735Z"
+  },
+  {
+    "id": "RC-USER-652229051C5798EF",
+    "fullName": "Eledu joy",
+    "name": "Eledu joy",
+    "email": "happinesseledu@icloud.com",
+    "phone": "08116011516",
+    "passwordHash": "27d52c0266157dec3663aa317272467e86e15a9c3bbfe4a5e8221e0cfab62f94",
+    "status": "active",
+    "paymentId": "rc_1796416025534_c3231d570a8b6fc7",
+    "createdAt": "2026-12-04T20:28:33.409Z",
+    "activatedAt": "2026-12-04T20:28:33.409Z"
   }
 ]
