@@ -4140,5 +4140,17 @@
     "paymentId": "rc_1796414579922_6681d0c89d2c3d36",
     "createdAt": "2026-12-04T20:04:19.290Z",
     "activatedAt": "2026-12-04T20:04:19.290Z"
+  },
+  {
+    "id": "RC-USER-E11C8824EC2770C7",
+    "fullName": "Osuoha",
+    "name": "Osuoha",
+    "email": "osuoha@gmail.com",
+    "phone": "08069230841",
+    "passwordHash": "d93b91f28721e5595d5f5e99b48299d807a4e6bb0466be89257d584d2da56822",
+    "status": "active",
+    "paymentId": "rc_1796415093452_63f3e9590492e687",
+    "createdAt": "2026-12-04T20:12:36.792Z",
+    "activatedAt": "2026-12-04T20:12:36.792Z"
   }
 ]
