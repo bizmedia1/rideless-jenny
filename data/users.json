@@ -4092,5 +4092,17 @@
     "paymentId": "rc_1796413285768_fba21f6f565c36da",
     "createdAt": "2026-12-04T19:43:31.424Z",
     "activatedAt": "2026-12-04T19:43:31.424Z"
+  },
+  {
+    "id": "RC-USER-3F2F57978E998F47",
+    "fullName": "Adaugo opara",
+    "name": "Adaugo opara",
+    "email": "ugochiesther92@gmail.com",
+    "phone": "09042331121",
+    "passwordHash": "636917c4d68b73365864a3fbf546d0a4974df9c17de3614aa0be6c932e8bf0f1",
+    "status": "active",
+    "paymentId": "rc_1796413119341_ad60a9b5b8b4bc14",
+    "createdAt": "2026-12-04T19:44:17.848Z",
+    "activatedAt": "2026-12-04T19:44:17.848Z"
   }
 ]
