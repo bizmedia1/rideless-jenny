@@ -48396,7 +48396,6 @@
     "customerName": "Charity audu",
     "email": "kujeabuj@gmail.com",
     "phone": "09114100933",
-    "passwordHash": "b94fc0f1fd7375e4b17cc33b9d708dbd56c55a76f79f32f5ef203f1019dd3285",
     "amount": 3700,
     "amountKobo": 370000,
     "method": "checkout",
@@ -48404,12 +48403,13 @@
     "accountNumber": "3300034232",
     "accountName": "LAJ BEST CONCEPT",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "approved",
     "statusTokenHash": "ae5068218489bcf6e68fce9b6731e7cebdd11746094b706faaa9d007222bcd1f",
     "activation": true,
     "createdAt": "2026-12-04T21:28:59.532Z",
-    "processedAt": null,
-    "activationExpiresAt": "2026-12-04T21:58:59.000Z"
+    "processedAt": "2026-12-04T21:32:56.928Z",
+    "activationExpiresAt": "2026-12-04T21:58:59.000Z",
+    "approvalSource": "movantra_checkout_status"
   },
   {
     "id": "rc_1796419835824_62b3c3110a4b72b2",
