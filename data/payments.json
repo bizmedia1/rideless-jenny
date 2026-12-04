@@ -47915,5 +47915,26 @@
     "createdAt": "2026-12-04T20:37:47.960Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-04T21:07:47.000Z"
+  },
+  {
+    "id": "rc_1796416701475_6b46e9646be4f731",
+    "reference": "MVTPGC202612042138219d6be1bd",
+    "customerName": "Edmond Promise",
+    "email": "luckypromzy34@gmail.com",
+    "phone": "2349071120873",
+    "passwordHash": "f65dcc25da20df1058062767f870287b9f8394e83082e772255f52f89a5673c0",
+    "amount": 5200,
+    "amountKobo": 520000,
+    "method": "checkout",
+    "provider": "movantra",
+    "accountNumber": "0865946224",
+    "accountName": "LAJ BEST CONCEPT",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "29e498b4989aecaf0d301aff2cbf391b037edad2351f26c4ca7778e087771131",
+    "activation": true,
+    "createdAt": "2026-12-04T20:38:22.589Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-04T21:08:22.000Z"
   }
 ]
