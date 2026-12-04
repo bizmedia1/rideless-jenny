@@ -46343,7 +46343,6 @@
     "customerName": "Ese Jimmy blessing",
     "email": "savagejim125@gmail.com",
     "phone": "09021315490",
-    "passwordHash": "a6cdff6dd329c6c0f471f321907c39803a52a61110f8784874427aa5bb11e8dd",
     "amount": 3700,
     "amountKobo": 370000,
     "method": "checkout",
@@ -46351,12 +46350,13 @@
     "accountNumber": "2658560556",
     "accountName": "LAJ BEST CONCEPT",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "approved",
     "statusTokenHash": "7b0e2207b685a5085b48d09348ac1fc00c7871a7676ae26ac1dbb19d22aff427",
     "activation": true,
     "createdAt": "2026-12-04T19:43:11.036Z",
-    "processedAt": null,
-    "activationExpiresAt": "2026-12-04T20:13:10.000Z"
+    "processedAt": "2026-12-04T19:46:49.880Z",
+    "activationExpiresAt": "2026-12-04T20:13:10.000Z",
+    "approvalSource": "movantra_checkout_status"
   },
   {
     "id": "rc_1796413401345_b104ddfa45e81c49",
