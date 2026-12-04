@@ -4020,5 +4020,17 @@
     "paymentId": "rc_1796410756010_0b775acbaf81b13d",
     "createdAt": "2026-12-04T19:00:33.144Z",
     "activatedAt": "2026-12-04T19:00:33.144Z"
+  },
+  {
+    "id": "RC-USER-9D1CE60FAADA9D28",
+    "fullName": "Abigail  Danjuma",
+    "name": "Abigail  Danjuma",
+    "email": "zumshika@gmail.com",
+    "phone": "09047642675",
+    "passwordHash": "801e2e816057f7303de74697301df641bac0ea4a79ba6214538ca656ae44cd78",
+    "status": "active",
+    "paymentId": "rc_1796410904750_0ec47120107779b9",
+    "createdAt": "2026-12-04T19:04:03.003Z",
+    "activatedAt": "2026-12-04T19:04:03.003Z"
   }
 ]
