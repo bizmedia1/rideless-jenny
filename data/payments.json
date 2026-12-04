@@ -46312,5 +46312,26 @@
     "createdAt": "2026-12-04T19:41:26.822Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-04T20:11:26.000Z"
+  },
+  {
+    "id": "rc_1796413294699_a462a955a8faadc1",
+    "reference": "MVTPGC20261204204135a24921c3",
+    "customerName": "David uwem udo",
+    "email": "udodavid855@gmail.com",
+    "phone": "09165908476",
+    "passwordHash": "c08919e8b58eb47b47207a6bf07e349dfe14198e619a8f54b03f74f2c9437c66",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "checkout",
+    "provider": "movantra",
+    "accountNumber": "3393770969",
+    "accountName": "LAJ BEST CONCEPT",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "a949f91213e6924f0b99bb846dca4f8b0b5280d57ee590f50cb7a1ca89e4852b",
+    "activation": true,
+    "createdAt": "2026-12-04T19:41:36.056Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-04T20:11:35.000Z"
   }
 ]
