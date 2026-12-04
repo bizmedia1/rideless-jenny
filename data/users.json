@@ -3876,5 +3876,17 @@
     "paymentId": "rc_1796402732572_6113c3f1c05c445d",
     "createdAt": "2026-12-04T16:51:57.967Z",
     "activatedAt": "2026-12-04T16:51:57.967Z"
+  },
+  {
+    "id": "RC-USER-CFDF0F84C29F921D",
+    "fullName": "Nwafor juliet",
+    "name": "Nwafor juliet",
+    "email": "julietnwafor154@gmail.com",
+    "phone": "08035936676",
+    "passwordHash": "7649e0fa95fc5ee7dd6ad62283d8a9d9f205fec96ac97b97c875b706a363c203",
+    "status": "active",
+    "paymentId": "rc_1796403009922_463d01d12fa443b8",
+    "createdAt": "2026-12-04T16:52:23.557Z",
+    "activatedAt": "2026-12-04T16:52:23.557Z"
   }
 ]
