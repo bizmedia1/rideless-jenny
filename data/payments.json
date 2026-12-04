@@ -47082,7 +47082,6 @@
     "customerName": "Olaoye Aanuoluwapo",
     "email": "olaoyeaanuoluwapo4050@gmail.com",
     "phone": "09166434786",
-    "passwordHash": "2118e995df6182f842838323d7ee681092634d1c4a71b730c13f0fbf4d16541d",
     "amount": 5200,
     "amountKobo": 520000,
     "method": "checkout",
@@ -47090,12 +47089,13 @@
     "accountNumber": "2767148102",
     "accountName": "LAJ BEST CONCEPT",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "approved",
     "statusTokenHash": "6100b5cda55f62cdffad704dd2ca9b336a13e5d53ed763cccb083339d9ca8187",
     "activation": true,
     "createdAt": "2026-12-04T20:03:01.010Z",
-    "processedAt": null,
-    "activationExpiresAt": "2026-12-04T20:33:00.000Z"
+    "processedAt": "2026-12-04T20:04:20.529Z",
+    "activationExpiresAt": "2026-12-04T20:33:00.000Z",
+    "approvalSource": "movantra_checkout_status"
   },
   {
     "id": "rc_1796414582594_6a5e745fc32e9239",
