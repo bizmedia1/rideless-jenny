@@ -38714,12 +38714,13 @@
     "method": "paga",
     "provider": "movantra",
     "reference": "rc_1796239737476_44997e558b",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "803a002a89a6a45618734d9d9b707b17adee0a52b349dbf49cba1e502436b3eb",
     "activation": true,
     "createdAt": "2026-12-02T19:28:58.638Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-02T20:18:58.638Z"
+    "activationExpiresAt": "2026-12-02T20:18:58.638Z",
+    "supersededAt": "2026-12-04T20:30:29.100Z"
   },
   {
     "id": "PAY-RIDELESSCHAT-29DC008066576417",
@@ -47787,5 +47788,26 @@
     "createdAt": "2026-12-04T20:29:08.857Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-04T20:59:08.000Z"
+  },
+  {
+    "id": "rc_1796416227929_d1bfea6f056931c7",
+    "reference": "MVTPGC20261204213028af08d7da",
+    "customerName": "Daniel Bala",
+    "email": "balad6256@gmail.com",
+    "phone": "8165281736",
+    "passwordHash": "f28cb2fcc60935364a3079649e960588f6ebfcc65fb735a810853679017a65dd",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "checkout",
+    "provider": "movantra",
+    "accountNumber": "0156407519",
+    "accountName": "LAJ BEST CONCEPT",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "b3c19acf372da30c14c81070459226b61380e978787c533a6a418644312ba894",
+    "activation": true,
+    "createdAt": "2026-12-04T20:30:29.100Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-04T21:00:28.000Z"
   }
 ]
