@@ -3984,5 +3984,17 @@
     "paymentId": "rc_1796408117408_03e61eb89f79ed74",
     "createdAt": "2026-12-04T18:16:52.774Z",
     "activatedAt": "2026-12-04T18:16:52.774Z"
+  },
+  {
+    "id": "RC-USER-FDEB87A0B50813F9",
+    "fullName": "Njideka",
+    "name": "Njideka",
+    "email": "delightnjideka68@gmail.com",
+    "phone": "08067907261",
+    "passwordHash": "258d170421e7e852fc61213a47b507494d25d344fcafec6d0070d640edddd8c1",
+    "status": "active",
+    "paymentId": "rc_1796409846211_bf7c7f804d8cc9b9",
+    "createdAt": "2026-12-04T18:48:36.797Z",
+    "activatedAt": "2026-12-04T18:48:36.797Z"
   }
 ]
