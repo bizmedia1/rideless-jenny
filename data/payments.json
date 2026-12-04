@@ -41478,11 +41478,33 @@
     "accountNumber": "0528316171",
     "accountName": "LAJ BEST CONCEPT",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "0a3662000864a441563c4d06fcc5a9f96c6a239f13d6c1652f07c2edc9360612",
     "activation": true,
     "createdAt": "2026-12-04T05:06:56.958Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-04T05:36:56.000Z"
+    "activationExpiresAt": "2026-12-04T05:36:56.000Z",
+    "supersededAt": "2026-12-04T05:07:06.510Z"
+  },
+  {
+    "id": "rc_1796360825389_1f5cf4181f710c27",
+    "reference": "MVTPGC202612040607058edd37ff",
+    "customerName": "David Ayeni",
+    "email": "heritage3plus@gmail.com",
+    "phone": "9043368671",
+    "passwordHash": "47f11ac83ca59a8efca40efd8de6f22f46b4a36128c2677e256eefabd376dcd0",
+    "amount": 5200,
+    "amountKobo": 520000,
+    "method": "checkout",
+    "provider": "movantra",
+    "accountNumber": "0311487635",
+    "accountName": "LAJ BEST CONCEPT",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "bdef8a81829f679bdd785aa934704536007e33e3fd4d59576f5cd9bd57044ca4",
+    "activation": true,
+    "createdAt": "2026-12-04T05:07:06.510Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-04T05:37:06.000Z"
   }
 ]
