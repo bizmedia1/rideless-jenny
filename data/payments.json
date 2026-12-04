@@ -44068,7 +44068,6 @@
     "customerName": "Akinsanya odunayo",
     "email": "akinsanyaodunayo15@gmail.com",
     "phone": "07066786766",
-    "passwordHash": "5dc543564e76c69ae3e051c0e76ba3e152d208dfe57cf37803b9bdcb5f67ae71",
     "amount": 3700,
     "amountKobo": 370000,
     "method": "checkout",
@@ -44076,12 +44075,13 @@
     "accountNumber": "0041598256",
     "accountName": "LAJ BEST CONCEPT",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "approved",
     "statusTokenHash": "6847fbba7c425ff0fdfa339ab2bc884485a1861ece73005f50cfa3087d6c0ec7",
     "activation": true,
     "createdAt": "2026-12-04T17:49:00.577Z",
-    "processedAt": null,
-    "activationExpiresAt": "2026-12-04T18:19:00.000Z"
+    "processedAt": "2026-12-04T17:56:40.489Z",
+    "activationExpiresAt": "2026-12-04T18:19:00.000Z",
+    "approvalSource": "movantra_checkout_status"
   },
   {
     "id": "rc_1796406549204_7b2df59481f6f8b1",
