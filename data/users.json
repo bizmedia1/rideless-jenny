@@ -3888,5 +3888,17 @@
     "paymentId": "rc_1796403009922_463d01d12fa443b8",
     "createdAt": "2026-12-04T16:52:23.557Z",
     "activatedAt": "2026-12-04T16:52:23.557Z"
+  },
+  {
+    "id": "RC-USER-D25C0C1F9D0EEE61",
+    "fullName": "Bright Paul",
+    "name": "Bright Paul",
+    "email": "brightpaul146@gmail.com",
+    "phone": "07025198181",
+    "passwordHash": "d35b6adc5e8e630e62c9d770c85a8b4445c6aa45c58c6220bf033a879a8d6b23",
+    "status": "active",
+    "paymentId": "rc_1796404355580_4b2ad63244c491e0",
+    "createdAt": "2026-12-04T17:15:57.011Z",
+    "activatedAt": "2026-12-04T17:15:57.011Z"
   }
 ]
