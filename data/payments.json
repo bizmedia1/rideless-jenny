@@ -32945,12 +32945,13 @@
     "method": "paga",
     "provider": "movantra",
     "reference": "rc_1796158722801_b7ba0f79de",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "a299e820ba683b0742bc4bccb9bf08d94dd14db089e57d9c70644a6224df7aee",
     "activation": true,
     "createdAt": "2026-12-01T20:58:44.332Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-01T21:48:44.332Z"
+    "activationExpiresAt": "2026-12-01T21:48:44.332Z",
+    "supersededAt": "2026-12-04T18:52:32.220Z"
   },
   {
     "id": "PAY-RIDELESSCHAT-66E5000ED4E3011A",
@@ -45451,5 +45452,26 @@
     "createdAt": "2026-12-04T18:52:14.811Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-04T19:22:14.000Z"
+  },
+  {
+    "id": "rc_1796410351096_cdf69f2ebc2a3549",
+    "reference": "MVTPGC202612041952317822e5e7",
+    "customerName": "Agbata Sarah onyinye",
+    "email": "onyinyeagbata1@gmail.com",
+    "phone": "07070071970",
+    "passwordHash": "d5935eccd6de492a8ca0b6c95855833b2bbb039a235ac53b7f85704d9a5c40c8",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "checkout",
+    "provider": "movantra",
+    "accountNumber": "0590594244",
+    "accountName": "LAJ BEST CONCEPT",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "82fc29409284cf8acb1ae6ee67d1b82a3dcae8ca496f31cf25cbeb9db883999b",
+    "activation": true,
+    "createdAt": "2026-12-04T18:52:32.220Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-04T19:22:31.000Z"
   }
 ]
