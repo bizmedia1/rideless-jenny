@@ -3852,5 +3852,17 @@
     "paymentId": "rc_1796382898372_a5b15133d083d81c",
     "createdAt": "2026-12-04T11:18:13.722Z",
     "activatedAt": "2026-12-04T11:18:13.722Z"
+  },
+  {
+    "id": "RC-USER-15F513E239A94606",
+    "fullName": "Esther Etim",
+    "name": "Esther Etim",
+    "email": "estherasuquo414@gmail.com",
+    "phone": "08147211958",
+    "passwordHash": "3c357e16874b656ab358741a78641ed690c626848534486c1e86e4f831a2705c",
+    "status": "active",
+    "paymentId": "rc_1796385794923_73e7088d500875d9",
+    "createdAt": "2026-12-04T12:07:12.949Z",
+    "activatedAt": "2026-12-04T12:07:12.949Z"
   }
 ]
