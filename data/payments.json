@@ -45532,12 +45532,13 @@
     "accountNumber": "0548959282",
     "accountName": "LAJ BEST CONCEPT",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "2a3ac5fe81ef84543933d2ea42c562df10a45d7d5d85d0d7606bd1b6878f493f",
     "activation": true,
     "createdAt": "2026-12-04T18:54:30.372Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-04T19:24:30.000Z"
+    "activationExpiresAt": "2026-12-04T19:24:30.000Z",
+    "supersededAt": "2026-12-04T18:56:32.977Z"
   },
   {
     "id": "rc_1796410482493_d32a445946e6cbeb",
@@ -45580,5 +45581,26 @@
     "createdAt": "2026-12-04T18:55:05.645Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-04T19:25:05.000Z"
+  },
+  {
+    "id": "rc_1796410591939_f5dd5bcaf89acca0",
+    "reference": "MVTPGC20261204195632505e017c",
+    "customerName": "Justina victor abung",
+    "email": "abung8justina@gmail.com",
+    "phone": "07088048648",
+    "passwordHash": "5804fa3fd69b946baf5373b33836fe07cc2dd072e7d67e8440e9b4278ccaff9b",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "checkout",
+    "provider": "movantra",
+    "accountNumber": "3606669983",
+    "accountName": "LAJ BEST CONCEPT",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "9b9a1c190262ec71267643e8dafb870ff6191b0c4ff9b48f52d038dcad7c0b1b",
+    "activation": true,
+    "createdAt": "2026-12-04T18:56:32.977Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-04T19:26:32.000Z"
   }
 ]
