@@ -48138,7 +48138,6 @@
     "customerName": "Edeh Esther chioma",
     "email": "chiomaesther041@gmail.com",
     "phone": "09012533194",
-    "passwordHash": "9ac8ee8f7ad47a7d163c8e39414b82adb40b951194fba4b9723419fa6cabbaf2",
     "amount": 3700,
     "amountKobo": 370000,
     "method": "checkout",
@@ -48146,12 +48145,13 @@
     "accountNumber": "2074370160",
     "accountName": "LAJ BEST CONCEPT",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "approved",
     "statusTokenHash": "1293c614a1dcccbffde425848ea0ce0b55a381d85ca1ec8cf3f3f2f045f90ae5",
     "activation": true,
     "createdAt": "2026-12-04T21:03:02.042Z",
-    "processedAt": null,
-    "activationExpiresAt": "2026-12-04T21:33:01.000Z"
+    "processedAt": "2026-12-04T21:05:07.125Z",
+    "activationExpiresAt": "2026-12-04T21:33:01.000Z",
+    "approvalSource": "movantra_checkout_status"
   },
   {
     "id": "rc_1796418248151_9775ab6237191109",
