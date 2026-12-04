@@ -41642,7 +41642,6 @@
     "customerName": "Meshack victory",
     "email": "poweimeshack@gmail.com",
     "phone": "09136439595",
-    "passwordHash": "e27d94df10f126fa143193cbbb1523cf57eb5401bb2a07fbe6ed1392b52d8a1f",
     "amount": 3700,
     "amountKobo": 370000,
     "method": "checkout",
@@ -41650,11 +41649,12 @@
     "accountNumber": "1107975707",
     "accountName": "LAJ BEST CONCEPT",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "approved",
     "statusTokenHash": "abdc1e52e46a18a05b16ec72f572f66d9a0ea58703b7cbb8005d2cd3b5440b75",
     "activation": true,
     "createdAt": "2026-12-04T09:08:38.720Z",
-    "processedAt": null,
-    "activationExpiresAt": "2026-12-04T09:38:38.000Z"
+    "processedAt": "2026-12-04T09:10:34.003Z",
+    "activationExpiresAt": "2026-12-04T09:38:38.000Z",
+    "approvalSource": "movantra_checkout_status"
   }
 ]
