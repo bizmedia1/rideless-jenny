@@ -47709,7 +47709,6 @@
     "customerName": "Ugwu Chisom",
     "email": "chisomrosemary007@gmail.com",
     "phone": "09119360278",
-    "passwordHash": "3feb4b9ad23965096befafaae4828d48f8ca1a179f66e56d8a97dbe65e6e2a59",
     "amount": 3700,
     "amountKobo": 370000,
     "method": "checkout",
@@ -47717,12 +47716,13 @@
     "accountNumber": "2980364727",
     "accountName": "LAJ BEST CONCEPT",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "approved",
     "statusTokenHash": "49acf70bd2ee0bd20a73f754c831132f6ee7ee2949131eb5fa21f542a9b64dd9",
     "activation": true,
     "createdAt": "2026-12-04T20:22:49.533Z",
-    "processedAt": null,
-    "activationExpiresAt": "2026-12-04T20:52:49.000Z"
+    "processedAt": "2026-12-04T20:23:54.156Z",
+    "activationExpiresAt": "2026-12-04T20:52:49.000Z",
+    "approvalSource": "movantra_checkout_status"
   },
   {
     "id": "rc_1796415819032_9744e34e742c9466",
