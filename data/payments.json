@@ -42923,7 +42923,6 @@
     "customerName": "Enuesoke Esther",
     "email": "enuesokeesther@gmail.com",
     "phone": "08116980985",
-    "passwordHash": "9b8d3f02e0a5baed403e710e154eb6731c425c755d36ffcb7a60172418f387ef",
     "amount": 3700,
     "amountKobo": 370000,
     "method": "checkout",
@@ -42931,12 +42930,13 @@
     "accountNumber": "1126674526",
     "accountName": "LAJ BEST CONCEPT",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "approved",
     "statusTokenHash": "f941bf4322f97cb664821cf83f0d487e502ce33b9fcf40c9d078d7ab11c50488",
     "activation": true,
     "createdAt": "2026-12-04T16:45:33.944Z",
-    "processedAt": null,
-    "activationExpiresAt": "2026-12-04T17:15:33.000Z"
+    "processedAt": "2026-12-04T16:51:59.261Z",
+    "activationExpiresAt": "2026-12-04T17:15:33.000Z",
+    "approvalSource": "movantra_checkout_status"
   },
   {
     "id": "rc_1796402757770_f56b0f822c7df54d",
