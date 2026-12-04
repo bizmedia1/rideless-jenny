@@ -42612,12 +42612,13 @@
     "accountNumber": "3015889813",
     "accountName": "LAJ BEST CONCEPT",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "2ba0444f8d0583746e0d694a93fd2691c830f69c5c3a9141c6a88817485b70f2",
     "activation": true,
     "createdAt": "2026-12-04T16:34:13.692Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-04T17:04:13.000Z"
+    "activationExpiresAt": "2026-12-04T17:04:13.000Z",
+    "supersededAt": "2026-12-04T16:37:32.025Z"
   },
   {
     "id": "rc_1796402060738_ed4e8994cf541d7a",
@@ -42702,5 +42703,26 @@
     "createdAt": "2026-12-04T16:35:57.400Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-04T17:05:57.000Z"
+  },
+  {
+    "id": "rc_1796402250963_a6a1aba9aee8c226",
+    "reference": "MVTPGC2026120417373177b42c06",
+    "customerName": "Amarachi Marycynthia Julius",
+    "email": "juliusamarachi9@gmail.com",
+    "phone": "07026152984",
+    "passwordHash": "b443cd38c4e6055e1cf7b485c527248d0073dd9e0542938725617a26191a296e",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "checkout",
+    "provider": "movantra",
+    "accountNumber": "0857629102",
+    "accountName": "LAJ BEST CONCEPT",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "5b3451601eafa22d6e30790d6fd01b9d56ce172dad9785650ca33dc4c096991a",
+    "activation": true,
+    "createdAt": "2026-12-04T16:37:32.025Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-04T17:07:31.000Z"
   }
 ]
