@@ -13,7 +13,7 @@ const CHECKOUT_URL =
   "https://api.movantrapay.com/v1/checkout/90b12ff418/initiate";
 
 const ACTIVATION_PRICES = {
-  100: 10000,
+  3700: 370000,
   5200: 520000
 };
 
