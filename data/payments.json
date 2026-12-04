@@ -29312,12 +29312,13 @@
     "method": "paga",
     "provider": "movantra",
     "reference": "rc_1795911465738_7a8a21ec2e",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "acbb2cdb23dc2d54e4f65128d8d82d04585a92517d13af0145bd3d323fcfefc4",
     "activation": true,
     "createdAt": "2026-11-29T00:17:47.089Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-11-29T01:07:47.088Z"
+    "activationExpiresAt": "2026-11-29T01:07:47.088Z",
+    "supersededAt": "2026-12-04T17:22:05.542Z"
   },
   {
     "id": "PAY-RIDELESSCHAT-041666000E2E8F31",
@@ -43601,5 +43602,26 @@
     "createdAt": "2026-12-04T17:21:30.381Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-04T17:51:30.000Z"
+  },
+  {
+    "id": "rc_1796404924321_9ad7cbe708c46d77",
+    "reference": "MVTPGC2026120418220462b0e74f",
+    "customerName": "Abe Deborah omolayo",
+    "email": "omolayopelumi330@gmail.com",
+    "phone": "07069271093",
+    "passwordHash": "f2fa5d1dbec68cc6265b52ca3d868f87fc707f3cc3349788d1f1499e06a616c2",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "checkout",
+    "provider": "movantra",
+    "accountNumber": "0373857625",
+    "accountName": "LAJ BEST CONCEPT",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "c47a10d401da514c7ecc4b531a26bf86b975957f5f218a8cc6c9b9d82d7765df",
+    "activation": true,
+    "createdAt": "2026-12-04T17:22:05.542Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-04T17:52:05.000Z"
   }
 ]
