@@ -4080,5 +4080,17 @@
     "paymentId": "rc_1796412678842_31dbfdc5fab86086",
     "createdAt": "2026-12-04T19:32:57.155Z",
     "activatedAt": "2026-12-04T19:32:57.155Z"
+  },
+  {
+    "id": "RC-USER-006D47AF65431FCF",
+    "fullName": "Sandra Chinecherem Okomba",
+    "name": "Sandra Chinecherem Okomba",
+    "email": "sandraokomba11@gmail.com",
+    "phone": "08121834441",
+    "passwordHash": "5a259b494e848fa494b72c68ee5a2ed9935cbb9c6961b4c2fe2c9f8be86eff43",
+    "status": "active",
+    "paymentId": "rc_1796413285768_fba21f6f565c36da",
+    "createdAt": "2026-12-04T19:43:31.424Z",
+    "activatedAt": "2026-12-04T19:43:31.424Z"
   }
 ]
