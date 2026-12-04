@@ -4284,5 +4284,17 @@
     "paymentId": "rc_1796419738395_5ce5bc3758972439",
     "createdAt": "2026-12-04T21:32:55.565Z",
     "activatedAt": "2026-12-04T21:32:55.565Z"
+  },
+  {
+    "id": "RC-USER-D9ABDE5007DF65AC",
+    "fullName": "Benedict favour chinonso",
+    "name": "Benedict favour chinonso",
+    "email": "benedictchinonso862@gmail.com",
+    "phone": "09043668507",
+    "passwordHash": "69684de8b68705ee7da18b3e490daa3cf6c8f52ef0e5dc87b4b69c5b9d0f65f4",
+    "status": "active",
+    "paymentId": "rc_1796420378694_93cecc8ae0ff7330",
+    "createdAt": "2026-12-04T21:41:35.088Z",
+    "activatedAt": "2026-12-04T21:41:35.088Z"
   }
 ]
