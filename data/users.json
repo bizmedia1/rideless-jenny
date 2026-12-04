@@ -3864,5 +3864,17 @@
     "paymentId": "rc_1796385794923_73e7088d500875d9",
     "createdAt": "2026-12-04T12:07:12.949Z",
     "activatedAt": "2026-12-04T12:07:12.949Z"
+  },
+  {
+    "id": "RC-USER-1AD9DD8C9526EC55",
+    "fullName": "Enuesoke Esther",
+    "name": "Enuesoke Esther",
+    "email": "enuesokeesther@gmail.com",
+    "phone": "08116980985",
+    "passwordHash": "9b8d3f02e0a5baed403e710e154eb6731c425c755d36ffcb7a60172418f387ef",
+    "status": "active",
+    "paymentId": "rc_1796402732572_6113c3f1c05c445d",
+    "createdAt": "2026-12-04T16:51:57.967Z",
+    "activatedAt": "2026-12-04T16:51:57.967Z"
   }
 ]
