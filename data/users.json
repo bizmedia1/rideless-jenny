@@ -3972,5 +3972,17 @@
     "paymentId": "rc_1796407576556_1991885cd9c6d666",
     "createdAt": "2026-12-04T18:08:57.607Z",
     "activatedAt": "2026-12-04T18:08:57.607Z"
+  },
+  {
+    "id": "RC-USER-ACC4E81D40DAF096",
+    "fullName": "Adeola",
+    "name": "Adeola",
+    "email": "adeolaodebunmi158@gmail.com",
+    "phone": "08136417146",
+    "passwordHash": "99b08f55ef8a910891eddf358f38c918bd1755e4671ab97220b6835c931e32a6",
+    "status": "active",
+    "paymentId": "rc_1796408117408_03e61eb89f79ed74",
+    "createdAt": "2026-12-04T18:16:52.774Z",
+    "activatedAt": "2026-12-04T18:16:52.774Z"
   }
 ]
