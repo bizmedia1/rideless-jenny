@@ -41962,7 +41962,6 @@
     "customerName": "Esther Etim",
     "email": "estherasuquo414@gmail.com",
     "phone": "08147211958",
-    "passwordHash": "3c357e16874b656ab358741a78641ed690c626848534486c1e86e4f831a2705c",
     "amount": 3700,
     "amountKobo": 370000,
     "method": "checkout",
@@ -41970,11 +41969,12 @@
     "accountNumber": "0734692537",
     "accountName": "LAJ BEST CONCEPT",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "approved",
     "statusTokenHash": "75272459fd31cbeb08c53f0895f09f6704fb5360905f25dded5e78aac1a48c99",
     "activation": true,
     "createdAt": "2026-12-04T12:03:16.108Z",
-    "processedAt": null,
-    "activationExpiresAt": "2026-12-04T12:33:15.000Z"
+    "processedAt": "2026-12-04T12:07:14.427Z",
+    "activationExpiresAt": "2026-12-04T12:33:15.000Z",
+    "approvalSource": "movantra_checkout_status"
   }
 ]
