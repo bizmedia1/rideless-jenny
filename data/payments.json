@@ -44309,12 +44309,13 @@
     "accountNumber": "0477025641",
     "accountName": "LAJ BEST CONCEPT",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "cad2d90f89f6f74e7e25bdc08fe1cbcfaf0f5103d1c35e20c2a656c5c8655f8c",
     "activation": true,
     "createdAt": "2026-12-04T17:57:09.472Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-04T18:27:09.000Z"
+    "activationExpiresAt": "2026-12-04T18:27:09.000Z",
+    "supersededAt": "2026-12-04T17:58:08.710Z"
   },
   {
     "id": "rc_1796407072808_f8c9584c9487070f",
@@ -44357,5 +44358,26 @@
     "createdAt": "2026-12-04T17:58:06.148Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-04T18:28:05.000Z"
+  },
+  {
+    "id": "rc_1796407087594_4401a80bbc566d37",
+    "reference": "MVTPGC2026120418580748feb824",
+    "customerName": "Timothy Afolashade Oyinlola",
+    "email": "florenceanike579@gmail.com",
+    "phone": "08102513342",
+    "passwordHash": "918c06151b8deca4c542e811c82bfa1d8ae960876e31005569d18d7ded957e39",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "checkout",
+    "provider": "movantra",
+    "accountNumber": "0673834526",
+    "accountName": "LAJ BEST CONCEPT",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "a8632cca633d9a4b387c59022f49c43b66da52b6cfc8c463a6f79aaf74130b6e",
+    "activation": true,
+    "createdAt": "2026-12-04T17:58:08.710Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-04T18:28:08.000Z"
   }
 ]
