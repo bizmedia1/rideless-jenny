@@ -42711,12 +42711,13 @@
     "accountNumber": "2091192323",
     "accountName": "LAJ BEST CONCEPT",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "e31eac5a29943cd284a294df46fb31667ac9be077077ff50e88b4f8ff1ecda12",
     "activation": true,
     "createdAt": "2026-12-04T16:35:57.400Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-04T17:05:57.000Z"
+    "activationExpiresAt": "2026-12-04T17:05:57.000Z",
+    "supersededAt": "2026-12-04T18:35:25.864Z"
   },
   {
     "id": "rc_1796402250963_a6a1aba9aee8c226",
@@ -45002,5 +45003,26 @@
     "createdAt": "2026-12-04T18:34:02.194Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-04T19:04:01.000Z"
+  },
+  {
+    "id": "rc_1796409324403_9f784cf08d8f102c",
+    "reference": "MVTPGC202612041935243e49d324",
+    "customerName": "Sandra Chinecherem Okomba",
+    "email": "sandraokomba11@gmail.com",
+    "phone": "08121834441",
+    "passwordHash": "5a259b494e848fa494b72c68ee5a2ed9935cbb9c6961b4c2fe2c9f8be86eff43",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "checkout",
+    "provider": "movantra",
+    "accountNumber": "0842920230",
+    "accountName": "LAJ BEST CONCEPT",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "5980f6329b143fea69e54b9197f2e86d06bbbd42d4f2cdfc935ed031938eb4c2",
+    "activation": true,
+    "createdAt": "2026-12-04T18:35:25.864Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-04T19:05:25.000Z"
   }
 ]
