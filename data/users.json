@@ -4272,5 +4272,17 @@
     "paymentId": "rc_1796419571551_cef94a277c6c220a",
     "createdAt": "2026-12-04T21:31:49.346Z",
     "activatedAt": "2026-12-04T21:31:49.346Z"
+  },
+  {
+    "id": "RC-USER-CC3A27A4A00651E2",
+    "fullName": "Charity audu",
+    "name": "Charity audu",
+    "email": "kujeabuj@gmail.com",
+    "phone": "09114100933",
+    "passwordHash": "b94fc0f1fd7375e4b17cc33b9d708dbd56c55a76f79f32f5ef203f1019dd3285",
+    "status": "active",
+    "paymentId": "rc_1796419738395_5ce5bc3758972439",
+    "createdAt": "2026-12-04T21:32:55.565Z",
+    "activatedAt": "2026-12-04T21:32:55.565Z"
   }
 ]
