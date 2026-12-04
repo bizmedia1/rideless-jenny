@@ -4056,5 +4056,17 @@
     "paymentId": "rc_1796412475501_e30c4e441fa6e7c0",
     "createdAt": "2026-12-04T19:29:03.618Z",
     "activatedAt": "2026-12-04T19:29:03.618Z"
+  },
+  {
+    "id": "RC-USER-7CBD0A075AEE99CA",
+    "fullName": "Adedokun abiodun",
+    "name": "Adedokun abiodun",
+    "email": "ashabiarike19@gmail.com",
+    "phone": "09075710767",
+    "passwordHash": "24f7be70b65df8aea0f4c80b208afbe58a0f2009081820b059a8f62ebb3a7eb9",
+    "status": "active",
+    "paymentId": "rc_1796412505291_7bffe51fad600ce5",
+    "createdAt": "2026-12-04T19:29:49.024Z",
+    "activatedAt": "2026-12-04T19:29:49.024Z"
   }
 ]
