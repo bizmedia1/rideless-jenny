@@ -41131,12 +41131,13 @@
     "provider": "movantra",
     "reference": "rc_1796321920342_3cf30f6627",
     "checkoutUrl": "https://checkout.palmpay.com/h5-checkout/?countryCode=NG&tntCode=PALMPAY&payToken=987ABCCC9EF2FE4659E093A5B1295C6E&orderNo=24261203181840820545&signKey=jSNVZxRVCBQloIXjhdnGD111tQ8sapuFNgDPHmKz6GE&signSession=24261203181840820545&appId=L260728141999587357421&productType=checkout&businessMode=three_mode&identityType=NEW&callable=%7B%22android%22%3A%22true%22%2C%22ios%22%3A%22true%22%7D",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "b62f47d310483d774ed78173a9691843b2b570ed5e30cc9d4e900f80cd17e66d",
     "activation": true,
     "createdAt": "2026-12-03T18:18:40.969Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-03T18:48:40.000Z"
+    "activationExpiresAt": "2026-12-03T18:48:40.000Z",
+    "supersededAt": "2026-12-04T19:19:40.768Z"
   },
   {
     "id": "PAY-RIDELESSCHAT-2DE68897DCFD05C1",
@@ -46010,5 +46011,26 @@
     "createdAt": "2026-12-04T19:18:37.216Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-04T19:48:36.000Z"
+  },
+  {
+    "id": "rc_1796411978618_cdde998a90163702",
+    "reference": "MVTPGC20261204201938356e6c2e",
+    "customerName": "Saheed",
+    "email": "muhammedsaheedmuminat@gmail.com",
+    "phone": "08089374319",
+    "passwordHash": "940f38081b4f752950070994a84ec7c1cca0562537b47060ebfdd000cd10e34c",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "checkout",
+    "provider": "movantra",
+    "accountNumber": "2578008453",
+    "accountName": "LAJ BEST CONCEPT",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "b784c5b241dc59c0cb26016947d5ae4da0073be8a78948ea6d7d07a5b1ad43ab",
+    "activation": true,
+    "createdAt": "2026-12-04T19:19:40.768Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-04T19:49:40.000Z"
   }
 ]
