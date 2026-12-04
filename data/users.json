@@ -4128,5 +4128,17 @@
     "paymentId": "rc_1796413416277_d96fd448af8ddc8e",
     "createdAt": "2026-12-04T19:47:10.220Z",
     "activatedAt": "2026-12-04T19:47:10.220Z"
+  },
+  {
+    "id": "RC-USER-E9D3BC10E116C047",
+    "fullName": "Olaoye Aanuoluwapo",
+    "name": "Olaoye Aanuoluwapo",
+    "email": "olaoyeaanuoluwapo4050@gmail.com",
+    "phone": "09166434786",
+    "passwordHash": "2118e995df6182f842838323d7ee681092634d1c4a71b730c13f0fbf4d16541d",
+    "status": "active",
+    "paymentId": "rc_1796414579922_6681d0c89d2c3d36",
+    "createdAt": "2026-12-04T20:04:19.290Z",
+    "activatedAt": "2026-12-04T20:04:19.290Z"
   }
 ]
