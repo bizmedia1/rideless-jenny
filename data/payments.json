@@ -41262,12 +41262,13 @@
     "method": "paga",
     "provider": "movantra",
     "reference": "rc_1796332096493_53831df2b9",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "a21200144c9e66a1db7e1e92ac8058aa20006dad3c67676cee633b868879697b",
     "activation": true,
     "createdAt": "2026-12-03T21:08:18.409Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-03T21:58:18.408Z"
+    "activationExpiresAt": "2026-12-03T21:58:18.408Z",
+    "supersededAt": "2026-12-04T00:01:43.365Z"
   },
   {
     "id": "PAY-RIDELESSCHAT-92BA69ACA04FD903",
@@ -41354,5 +41355,26 @@
     "createdAt": "2026-12-03T21:48:31.301Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-03T22:38:31.301Z"
+  },
+  {
+    "id": "rc_1796342502221_92cf0918e70a3cbe",
+    "reference": "MVTPGC20261204010142a721b39a",
+    "customerName": "Poui ohj",
+    "email": "byby@gmail.com",
+    "phone": "08106665246",
+    "passwordHash": "a054f1013c88a6fd110946a33fcc43bfdec984e174402032e69503b10d49bcb6",
+    "amount": 100,
+    "amountKobo": 10000,
+    "method": "checkout",
+    "provider": "movantra",
+    "accountNumber": "1835095489",
+    "accountName": "LAJ BEST CONCEPT",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "6568a5a8722079c8f9acdf46b3e47e9fa6e2fe84b41ae29fd503035ca59d0b38",
+    "activation": true,
+    "createdAt": "2026-12-04T00:01:43.365Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-04T00:31:42.000Z"
   }
 ]
