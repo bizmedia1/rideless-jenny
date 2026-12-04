@@ -45387,5 +45387,26 @@
     "createdAt": "2026-12-04T18:52:02.613Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-04T19:22:01.000Z"
+  },
+  {
+    "id": "rc_1796410325113_71f80db3eb9f1198",
+    "reference": "MVTPGC202612041952051cde49f0",
+    "customerName": "Yaro Priscilla",
+    "email": "priscillayaro919@gmail.com",
+    "phone": "07084410535",
+    "passwordHash": "a3236110d92943db44d8bbf012ea6eb4eafc4923967c4768a4aca9bbaf9223da",
+    "amount": 5200,
+    "amountKobo": 520000,
+    "method": "checkout",
+    "provider": "movantra",
+    "accountNumber": "2828017907",
+    "accountName": "LAJ BEST CONCEPT",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "9d9a772571301364615d31c8a6c510d4092c8159ab7e92a27c1cd5805230b14e",
+    "activation": true,
+    "createdAt": "2026-12-04T18:52:06.032Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-04T19:22:05.000Z"
   }
 ]
