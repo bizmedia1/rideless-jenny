@@ -3912,5 +3912,17 @@
     "paymentId": "rc_1796406320204_7c131ba08637eeb8",
     "createdAt": "2026-12-04T17:46:46.927Z",
     "activatedAt": "2026-12-04T17:46:46.927Z"
+  },
+  {
+    "id": "RC-USER-10F58A73CF352337",
+    "fullName": "Ayuba Paul",
+    "name": "Ayuba Paul",
+    "email": "aypaul656@gmail.com",
+    "phone": "07070735853",
+    "passwordHash": "b66fc6c236119751b9d37dadb316c407eaf772876a91aeda303b8e372ba950f2",
+    "status": "active",
+    "paymentId": "rc_1796406758545_ab8b19ea3e46168e",
+    "createdAt": "2026-12-04T17:54:06.292Z",
+    "activatedAt": "2026-12-04T17:54:06.292Z"
   }
 ]
