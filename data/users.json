@@ -4104,5 +4104,17 @@
     "paymentId": "rc_1796413119341_ad60a9b5b8b4bc14",
     "createdAt": "2026-12-04T19:44:17.848Z",
     "activatedAt": "2026-12-04T19:44:17.848Z"
+  },
+  {
+    "id": "RC-USER-B4C86D16561452CB",
+    "fullName": "Ese Jimmy blessing",
+    "name": "Ese Jimmy blessing",
+    "email": "savagejim125@gmail.com",
+    "phone": "09021315490",
+    "passwordHash": "a6cdff6dd329c6c0f471f321907c39803a52a61110f8784874427aa5bb11e8dd",
+    "status": "active",
+    "paymentId": "rc_1796413389699_6071957daddfbb42",
+    "createdAt": "2026-12-04T19:46:48.445Z",
+    "activatedAt": "2026-12-04T19:46:48.445Z"
   }
 ]
