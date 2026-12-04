@@ -38972,12 +38972,13 @@
     "method": "paga",
     "provider": "movantra",
     "reference": "rc_1796241162089_0aabfc8659",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "6f53a108f4df294b3f8374791a730d3b936603c1af1ecc542e184879ee1a5229",
     "activation": true,
     "createdAt": "2026-12-02T19:52:43.306Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-02T20:42:43.306Z"
+    "activationExpiresAt": "2026-12-02T20:42:43.306Z",
+    "supersededAt": "2026-12-04T17:59:00.507Z"
   },
   {
     "id": "PAY-RIDELESSCHAT-B0EE33C366DA62FB",
@@ -44379,5 +44380,26 @@
     "createdAt": "2026-12-04T17:58:08.710Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-04T18:28:08.000Z"
+  },
+  {
+    "id": "rc_1796407139432_2352c56af88aa844",
+    "reference": "MVTPGC20261204185859c5d24c6a",
+    "customerName": "Akwudo Chidubem",
+    "email": "dlewan352@gmail.com",
+    "phone": "08129102074",
+    "passwordHash": "df8dfa37333843414ff9f2c74d10e1ada7f18977df963847c62253e4573e1199",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "checkout",
+    "provider": "movantra",
+    "accountNumber": "1586688910",
+    "accountName": "LAJ BEST CONCEPT",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "cf201412d24b76afa298ed4ebac1286a42b4dda8f7167e37bb5a0a013648a4b6",
+    "activation": true,
+    "createdAt": "2026-12-04T17:59:00.507Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-04T18:29:00.000Z"
   }
 ]
