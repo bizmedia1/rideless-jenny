@@ -46075,5 +46075,26 @@
     "createdAt": "2026-12-04T19:21:08.774Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-04T19:51:08.000Z"
+  },
+  {
+    "id": "rc_1796412088418_69de79bea6d2747c",
+    "reference": "MVTPGC20261204202128ad08e136",
+    "customerName": "Salamatu kamara",
+    "email": "salamatuflidl25@gamil.com",
+    "phone": "23279145109",
+    "passwordHash": "6f0428c0b4540bdd7c06422af898b447ff2118daa2ff9dda4a08d4c30ae2b597",
+    "amount": 5200,
+    "amountKobo": 520000,
+    "method": "checkout",
+    "provider": "movantra",
+    "accountNumber": "0893871145",
+    "accountName": "LAJ BEST CONCEPT",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "4deda79f00da6dc2cc57d933ed0828530755c99559da62782f7072f914130979",
+    "activation": true,
+    "createdAt": "2026-12-04T19:21:30.454Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-04T19:51:29.000Z"
   }
 ]
