@@ -4044,5 +4044,17 @@
     "paymentId": "rc_1796411863172_3bf6f78b9e00bcba",
     "createdAt": "2026-12-04T19:21:07.454Z",
     "activatedAt": "2026-12-04T19:21:07.454Z"
+  },
+  {
+    "id": "RC-USER-73ECBD5126A08F84",
+    "fullName": "Ogunuku Tamaraemi",
+    "name": "Ogunuku Tamaraemi",
+    "email": "tamaraemiogunuku@gmail.com",
+    "phone": "08159032941",
+    "passwordHash": "1e8af83cd713dc015542a8f7148e6c489492388e11374166246cbbcb0db08460",
+    "status": "active",
+    "paymentId": "rc_1796412475501_e30c4e441fa6e7c0",
+    "createdAt": "2026-12-04T19:29:03.618Z",
+    "activatedAt": "2026-12-04T19:29:03.618Z"
   }
 ]
