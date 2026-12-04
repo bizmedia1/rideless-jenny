@@ -48302,5 +48302,26 @@
     "createdAt": "2026-12-04T21:21:05.660Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-04T21:51:05.000Z"
+  },
+  {
+    "id": "rc_1796419383320_f863cfae6a9ad8b9",
+    "reference": "MVTPGC20261204222303cf266f20",
+    "customerName": "Miracle Orjiugo",
+    "email": "miracleorjiugo700@gmail.com",
+    "phone": "2347026527987",
+    "passwordHash": "612672ad6d3cba6b3fcc4b15285f6262b00b1800dfd7f6da75f32ea491e1728a",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "checkout",
+    "provider": "movantra",
+    "accountNumber": "2758814733",
+    "accountName": "LAJ BEST CONCEPT",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "9c86abad15dc5cd2b68ce704bbdd74ce2641c32d399e080068826ae40bc02371",
+    "activation": true,
+    "createdAt": "2026-12-04T21:23:04.695Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-04T21:53:04.000Z"
   }
 ]
