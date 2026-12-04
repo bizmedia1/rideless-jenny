@@ -4032,5 +4032,17 @@
     "paymentId": "rc_1796410904750_0ec47120107779b9",
     "createdAt": "2026-12-04T19:04:03.003Z",
     "activatedAt": "2026-12-04T19:04:03.003Z"
+  },
+  {
+    "id": "RC-USER-DF3D18E1CF162B46",
+    "fullName": "Patience gambo",
+    "name": "Patience gambo",
+    "email": "patiencegambo21@gmail.com",
+    "phone": "09058633245",
+    "passwordHash": "5b207a36e281e6d07c5c43aa0c86e7ce253c587d55e88a552d66281c216aa34a",
+    "status": "active",
+    "paymentId": "rc_1796411863172_3bf6f78b9e00bcba",
+    "createdAt": "2026-12-04T19:21:07.454Z",
+    "activatedAt": "2026-12-04T19:21:07.454Z"
   }
 ]
