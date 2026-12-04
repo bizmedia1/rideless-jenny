@@ -43762,12 +43762,13 @@
     "accountNumber": "0868810504",
     "accountName": "LAJ BEST CONCEPT",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "e75d172a1592e762f6c3614bae6ef45db473f2ecc4df9656765c9145b26e5055",
     "activation": true,
     "createdAt": "2026-12-04T17:36:50.137Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-04T18:06:49.000Z"
+    "activationExpiresAt": "2026-12-04T18:06:49.000Z",
+    "supersededAt": "2026-12-04T18:46:38.905Z"
   },
   {
     "id": "rc_1796405922544_dfeb00dce6db0266",
@@ -45238,5 +45239,26 @@
     "createdAt": "2026-12-04T18:46:32.769Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-04T19:16:32.000Z"
+  },
+  {
+    "id": "rc_1796409997861_055fc57cad89584c",
+    "reference": "MVTPGC20261204194637f4d56795",
+    "customerName": "Peace Cecilia obia",
+    "email": "qbarbiepeter@gmail.com",
+    "phone": "09014648627",
+    "passwordHash": "f82f23c78c6fbc4d87c43b1bf7e5763634d5031ab2af9a8b66a35df21a5cc85e",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "checkout",
+    "provider": "movantra",
+    "accountNumber": "3537006107",
+    "accountName": "LAJ BEST CONCEPT",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "dee6cd79d03e5fdcfd77aaca1ea7b23c577ac148ef12ae68460ccb5bd4262448",
+    "activation": true,
+    "createdAt": "2026-12-04T18:46:38.905Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-04T19:16:38.000Z"
   }
 ]
