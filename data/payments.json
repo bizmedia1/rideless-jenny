@@ -45651,7 +45651,6 @@
     "customerName": "Adaobi Chisom",
     "email": "chinonsochisom3@gmail.com",
     "phone": "08029426589",
-    "passwordHash": "4cf17c80cb6957cf5fd7b6bee661d1d6690c1d9f9c70232341db9e1a321b905c",
     "amount": 5200,
     "amountKobo": 520000,
     "method": "checkout",
@@ -45659,11 +45658,12 @@
     "accountNumber": "0466282888",
     "accountName": "LAJ BEST CONCEPT",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "approved",
     "statusTokenHash": "619c2e0c9eab23e31ce71e573009ea7bbcb1f5a168cc15c837907f6c89d02367",
     "activation": true,
     "createdAt": "2026-12-04T18:59:17.081Z",
-    "processedAt": null,
-    "activationExpiresAt": "2026-12-04T19:29:16.000Z"
+    "processedAt": "2026-12-04T19:00:34.329Z",
+    "activationExpiresAt": "2026-12-04T19:29:16.000Z",
+    "approvalSource": "movantra_checkout_status"
   }
 ]
