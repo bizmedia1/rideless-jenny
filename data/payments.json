@@ -46632,11 +46632,33 @@
     "accountNumber": "0756272137",
     "accountName": "LAJ BEST CONCEPT",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "0af4181bb2a304c2f90aada8869e30e94211bab31e4aa5f7be72fbd34fa68ae7",
     "activation": true,
     "createdAt": "2026-12-04T19:56:31.001Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-04T20:26:30.000Z"
+    "activationExpiresAt": "2026-12-04T20:26:30.000Z",
+    "supersededAt": "2026-12-04T19:56:40.714Z"
+  },
+  {
+    "id": "rc_1796414199450_6a07c4b933f047ba",
+    "reference": "MVTPGC20261204205639b36cbdcd",
+    "customerName": "Akinniyi Mercy",
+    "email": "mercyadefolake147@gmail.com",
+    "phone": "09163991303",
+    "passwordHash": "b37b08672ee2bba367781b60c3a6167b5cb26338ec7b03d53d4be36e20e33eda",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "checkout",
+    "provider": "movantra",
+    "accountNumber": "0440673396",
+    "accountName": "LAJ BEST CONCEPT",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "18951ea2c2501e12de9682e855ffffdf90fac3de986a6d01964fc978a6f49eb6",
+    "activation": true,
+    "createdAt": "2026-12-04T19:56:40.714Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-04T20:26:40.000Z"
   }
 ]
