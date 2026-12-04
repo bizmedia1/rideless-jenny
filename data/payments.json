@@ -42253,5 +42253,26 @@
     "createdAt": "2026-12-04T15:10:40.167Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-04T15:40:39.000Z"
+  },
+  {
+    "id": "rc_1796399175964_9578a2c56b5ffc02",
+    "reference": "MVTPGC20261204164616fab18a1c",
+    "customerName": "Regina Christian",
+    "email": "reginadiamond57@gmail.com",
+    "phone": "09060612803",
+    "passwordHash": "950f94f7baeb61060e388667518d1be9116d526e833ccd3ceefbb667af617b0f",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "checkout",
+    "provider": "movantra",
+    "accountNumber": "0775497995",
+    "accountName": "LAJ BEST CONCEPT",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "49580aea22455af2b7f6d8a7225e3b0b19b862bee30f3875ac071b6cd515c586",
+    "activation": true,
+    "createdAt": "2026-12-04T15:46:17.371Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-04T16:16:16.000Z"
   }
 ]
