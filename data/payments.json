@@ -46191,7 +46191,6 @@
     "customerName": "Ogunuku Tamaraemi",
     "email": "tamaraemiogunuku@gmail.com",
     "phone": "08159032941",
-    "passwordHash": "1e8af83cd713dc015542a8f7148e6c489492388e11374166246cbbcb0db08460",
     "amount": 3700,
     "amountKobo": 370000,
     "method": "checkout",
@@ -46199,12 +46198,13 @@
     "accountNumber": "0648508188",
     "accountName": "LAJ BEST CONCEPT",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "approved",
     "statusTokenHash": "4d087d3f0d7b0472066ea60781690c86d99ecc0ab2b0abdde7740b8b603e58ec",
     "activation": true,
     "createdAt": "2026-12-04T19:27:57.331Z",
-    "processedAt": null,
-    "activationExpiresAt": "2026-12-04T19:57:56.000Z"
+    "processedAt": "2026-12-04T19:29:04.894Z",
+    "activationExpiresAt": "2026-12-04T19:57:56.000Z",
+    "approvalSource": "movantra_checkout_status"
   },
   {
     "id": "rc_1796412505291_7bffe51fad600ce5",
