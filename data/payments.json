@@ -46699,12 +46699,13 @@
     "accountNumber": "3544055527",
     "accountName": "LAJ BEST CONCEPT",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "5acac099444a72e52e7558479fb28efff6b241e658d07d847d75427bc2217dc1",
     "activation": true,
     "createdAt": "2026-12-04T19:56:47.923Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-04T20:26:47.000Z"
+    "activationExpiresAt": "2026-12-04T20:26:47.000Z",
+    "supersededAt": "2026-12-04T20:01:18.422Z"
   },
   {
     "id": "rc_1796414212540_f47d6b7724e8a054",
@@ -47010,5 +47011,26 @@
     "createdAt": "2026-12-04T20:01:09.483Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-04T20:31:09.000Z"
+  },
+  {
+    "id": "rc_1796414477334_ff501cac9becae81",
+    "reference": "MVTPGC202612042101173d493602",
+    "customerName": "Audu joy otegwu",
+    "email": "audujoy513@gmail.com",
+    "phone": "09018370702",
+    "passwordHash": "7f14afaea89bdd9884b8d45fb1ba60a40d21a11f88aa31f1cc3f845b33cd58ec",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "checkout",
+    "provider": "movantra",
+    "accountNumber": "2041641060",
+    "accountName": "LAJ BEST CONCEPT",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "a46a9e0577758cbb6c7767a88aedbd98de7d6e7ba60fc2b33f8cf9213cd2e705",
+    "activation": true,
+    "createdAt": "2026-12-04T20:01:18.422Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-04T20:31:18.000Z"
   }
 ]
