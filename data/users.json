@@ -3828,5 +3828,17 @@
     "paymentId": "rc_1796375317391_002e5816d543abbb",
     "createdAt": "2026-12-04T09:10:32.763Z",
     "activatedAt": "2026-12-04T09:10:32.763Z"
+  },
+  {
+    "id": "RC-USER-39CF96B6B318DEAC",
+    "fullName": "Destiny Emem bassey",
+    "name": "Destiny Emem bassey",
+    "email": "nancybassey@gmail.com",
+    "phone": "09134134746",
+    "passwordHash": "32f64eb24f7d07628a1d97d03bffe69db3fb23fcdcbf57abb66c5848daaf38ef",
+    "status": "active",
+    "paymentId": "rc_1796378764842_e2169e149f129199",
+    "createdAt": "2026-12-04T10:08:17.075Z",
+    "activatedAt": "2026-12-04T10:08:17.075Z"
   }
 ]
