@@ -43514,5 +43514,26 @@
     "createdAt": "2026-12-04T17:18:13.184Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-04T17:48:12.000Z"
+  },
+  {
+    "id": "rc_1796404802940_92521d413e424e0d",
+    "reference": "MVTPGC202612041820036aa45a82",
+    "customerName": "Aneke chisom Rita",
+    "email": "mrsnonnibuss@gmail.com",
+    "phone": "08165069577",
+    "passwordHash": "8a99313f520fa82b21f20b05a4a8d38aabcac610dc3ec344a3adfd0532265760",
+    "amount": 5200,
+    "amountKobo": 520000,
+    "method": "checkout",
+    "provider": "movantra",
+    "accountNumber": "2063692259",
+    "accountName": "LAJ BEST CONCEPT",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "220045b8bd58d371d1ef888b8377961f66a32a0159fa339e33a2bdd71da397b2",
+    "activation": true,
+    "createdAt": "2026-12-04T17:20:04.079Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-04T17:50:03.000Z"
   }
 ]
