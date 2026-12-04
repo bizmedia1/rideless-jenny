@@ -3837,5 +3837,17 @@
     "paymentId": "PAY-RIDELESSCHAT-20A4BB11A965A58B",
     "createdAt": "2026-12-03T19:21:57.886Z",
     "activatedAt": "2026-12-03T19:21:57.886Z"
+  },
+  {
+    "id": "RC-USER-C41A4294D482CFF5",
+    "fullName": "Poui ohj",
+    "name": "Poui ohj",
+    "email": "byby@gmail.com",
+    "phone": "08106665246",
+    "passwordHash": "a054f1013c88a6fd110946a33fcc43bfdec984e174402032e69503b10d49bcb6",
+    "status": "active",
+    "paymentId": "rc_1796342502221_92cf0918e70a3cbe",
+    "createdAt": "2026-12-04T00:03:40.933Z",
+    "activatedAt": "2026-12-04T00:03:40.933Z"
   }
 ]
