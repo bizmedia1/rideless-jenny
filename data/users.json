@@ -3805,39 +3805,7 @@
     "createdAt": "2026-12-03T10:53:06.115Z",
     "activatedAt": "2026-12-03T10:53:06.115Z"
   },
-  {
-    "id": "RC-USER-8E5DCC3AB7ED8F3D",
-    "fullName": "Solomon Godswill",
-    "email": "solomonfavour2011@gmail.com",
-    "phone": "08101192032",
-    "passwordHash": "scrypt$e25ed5fd01be938b3dc302ea41fad502$0941071e658bd925dd436cc4c06a6526628d88a4240046b120a250ee545dd6d21fe185a0b2e3f876f4f3f0342cf7b3010ade59de4b18b3982e2ec9d3f4cd5b6f",
-    "status": "active",
-    "paymentId": "PAY-RIDELESSCHAT-ED62E20CFC90B2CE",
-    "createdAt": "2026-12-03T12:53:50.374Z",
-    "activatedAt": "2026-12-03T12:53:50.374Z"
-  },
-  {
-    "id": "RC-USER-40A987E4EE5F56E4",
-    "fullName": "Daniel I Nokot",
-    "email": "danielnokot@gmail.com",
-    "phone": "08029676662",
-    "passwordHash": "scrypt$5b00af736e7a27842973079b9de34f6f$e592951c6e684dca0aa94fd7ba855088f61c16c09ddfe30cb6325274ffec2592aa8182a78046c2912e71738f0caf62e89b347731f333d85a32813598f0778458",
-    "status": "active",
-    "paymentId": "PAY-RIDELESSCHAT-BEF89BB9C8511884",
-    "createdAt": "2026-12-03T13:47:36.690Z",
-    "activatedAt": "2026-12-03T13:47:36.690Z"
-  },
-  {
-    "id": "RC-USER-ED53C4D9A2E0497D",
-    "fullName": "Komolafe Sunday",
-    "email": "komolafesunday335@gmail.com",
-    "phone": "8064754593",
-    "passwordHash": "scrypt$b022c8fb7d7592a085a5d3e910763611$a3fce87b7f3abd2e9542e348dd289dae63da536fc35a6d5157fb6beb43f8b12fda96ac5acc3f8f23a4460624f4cd392d47f7dd7201c6f508f8d89a5a6ee69acb",
-    "status": "active",
-    "paymentId": "PAY-RIDELESSCHAT-20A4BB11A965A58B",
-    "createdAt": "2026-12-03T19:21:57.886Z",
-    "activatedAt": "2026-12-03T19:21:57.886Z"
-  },
+
   {
     "id": "RC-USER-C41A4294D482CFF5",
     "fullName": "Poui ohj",
