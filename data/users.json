@@ -4152,5 +4152,17 @@
     "paymentId": "rc_1796415093452_63f3e9590492e687",
     "createdAt": "2026-12-04T20:12:36.792Z",
     "activatedAt": "2026-12-04T20:12:36.792Z"
+  },
+  {
+    "id": "RC-USER-1CBC42B7B1812A37",
+    "fullName": "Ugwu Chisom",
+    "name": "Ugwu Chisom",
+    "email": "chisomrosemary007@gmail.com",
+    "phone": "09119360278",
+    "passwordHash": "3feb4b9ad23965096befafaae4828d48f8ca1a179f66e56d8a97dbe65e6e2a59",
+    "status": "active",
+    "paymentId": "rc_1796415768369_f523ef8f54b88ce6",
+    "createdAt": "2026-12-04T20:23:52.735Z",
+    "activatedAt": "2026-12-04T20:23:52.735Z"
   }
 ]
