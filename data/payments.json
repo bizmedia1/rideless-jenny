@@ -47117,5 +47117,26 @@
     "createdAt": "2026-12-04T20:03:03.765Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-04T20:33:03.000Z"
+  },
+  {
+    "id": "rc_1796414696957_badb3d886707bf08",
+    "reference": "MVTPGC2026120421045724c662d4",
+    "customerName": "Margaret Undie",
+    "email": "undiemargaret3@gmail.com",
+    "phone": "09065968071",
+    "passwordHash": "5260272a93812dc17dae0da4a460945dfd2d29f3f4332b36f527f244d262f14c",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "checkout",
+    "provider": "movantra",
+    "accountNumber": "1673628690",
+    "accountName": "LAJ BEST CONCEPT",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "4f47b77d2ceffbe1a123b75140f9eaddfa38b0ed6c5774d64f730e766ca79acc",
+    "activation": true,
+    "createdAt": "2026-12-04T20:04:58.040Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-04T20:34:57.000Z"
   }
 ]
