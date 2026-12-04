@@ -4260,5 +4260,17 @@
     "paymentId": "rc_1796419525686_1e64a21bc9fee35c",
     "createdAt": "2026-12-04T21:27:17.351Z",
     "activatedAt": "2026-12-04T21:27:17.351Z"
+  },
+  {
+    "id": "RC-USER-EAF41B95EE3839CB",
+    "fullName": "Peace chiamaka Samuel",
+    "name": "Peace chiamaka Samuel",
+    "email": "samuelpeace044@gmail.com",
+    "phone": "08148760497",
+    "passwordHash": "577463c7aa2ed7279d0ffbefeaaf0b5f0032cfef43878760f0bbcbc38e4b1aa9",
+    "status": "active",
+    "paymentId": "rc_1796419571551_cef94a277c6c220a",
+    "createdAt": "2026-12-04T21:31:49.346Z",
+    "activatedAt": "2026-12-04T21:31:49.346Z"
   }
 ]
