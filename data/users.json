@@ -4212,5 +4212,17 @@
     "paymentId": "rc_1796416613884_c712aa26b7c3c50e",
     "createdAt": "2026-12-04T20:45:00.559Z",
     "activatedAt": "2026-12-04T20:45:00.559Z"
+  },
+  {
+    "id": "RC-USER-5D8D46AA6831E92D",
+    "fullName": "Edeh Esther chioma",
+    "name": "Edeh Esther chioma",
+    "email": "chiomaesther041@gmail.com",
+    "phone": "09012533194",
+    "passwordHash": "9ac8ee8f7ad47a7d163c8e39414b82adb40b951194fba4b9723419fa6cabbaf2",
+    "status": "active",
+    "paymentId": "rc_1796418180825_a77e940ade647e6a",
+    "createdAt": "2026-12-04T21:05:05.935Z",
+    "activatedAt": "2026-12-04T21:05:05.935Z"
   }
 ]
