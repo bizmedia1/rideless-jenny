@@ -4248,5 +4248,17 @@
     "paymentId": "rc_1796419236463_5b7fc054600c7b95",
     "createdAt": "2026-12-04T21:23:25.357Z",
     "activatedAt": "2026-12-04T21:23:25.357Z"
+  },
+  {
+    "id": "RC-USER-41381BCBD4FB765B",
+    "fullName": "Osueke Augusta Sobechukwu",
+    "name": "Osueke Augusta Sobechukwu",
+    "email": "sobechukwuaugusta@gmail.com",
+    "phone": "08127555370",
+    "passwordHash": "7082e5c774dd2c1ab65687ecc534409ed823842d9fb1a214845dea89a12a6ebf",
+    "status": "active",
+    "paymentId": "rc_1796419525686_1e64a21bc9fee35c",
+    "createdAt": "2026-12-04T21:27:17.351Z",
+    "activatedAt": "2026-12-04T21:27:17.351Z"
   }
 ]
