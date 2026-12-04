@@ -48815,12 +48815,13 @@
     "accountNumber": "2093189257",
     "accountName": "LAJ BEST CONCEPT",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "995a8d09a6d3108e061f02155a0749bef1c500bfc5967ab2d85c89a411bab0d8",
     "activation": true,
     "createdAt": "2026-12-04T22:48:08.876Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-04T23:18:08.000Z"
+    "activationExpiresAt": "2026-12-04T23:18:08.000Z",
+    "supersededAt": "2026-12-04T22:55:00.830Z"
   },
   {
     "id": "rc_1796424500755_4dfa2ac862679ada",
@@ -48842,5 +48843,26 @@
     "createdAt": "2026-12-04T22:48:21.861Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-04T23:18:21.000Z"
+  },
+  {
+    "id": "rc_1796424899568_5d520396ad8d9334",
+    "reference": "MVTPGC202612042354592b59eea1",
+    "customerName": "Emmanuel divine",
+    "email": "de276744@gmil.com",
+    "phone": "09125864998",
+    "passwordHash": "8a8ba7aa15fd2457318312c77ddd810f7545bf30ea14af220e81a7e7d449c580",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "checkout",
+    "provider": "movantra",
+    "accountNumber": "1916578717",
+    "accountName": "LAJ BEST CONCEPT",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "57fa17e5708e74868ea003baab45449efda6da02df5363e89e79ffa3eba9278b",
+    "activation": true,
+    "createdAt": "2026-12-04T22:55:00.830Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-04T23:25:00.000Z"
   }
 ]
