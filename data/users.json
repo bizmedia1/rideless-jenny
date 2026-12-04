@@ -3924,5 +3924,17 @@
     "paymentId": "rc_1796406758545_ab8b19ea3e46168e",
     "createdAt": "2026-12-04T17:54:06.292Z",
     "activatedAt": "2026-12-04T17:54:06.292Z"
+  },
+  {
+    "id": "RC-USER-6A8E3EDDF23E4743",
+    "fullName": "Akinsanya odunayo",
+    "name": "Akinsanya odunayo",
+    "email": "akinsanyaodunayo15@gmail.com",
+    "phone": "07066786766",
+    "passwordHash": "5dc543564e76c69ae3e051c0e76ba3e152d208dfe57cf37803b9bdcb5f67ae71",
+    "status": "active",
+    "paymentId": "rc_1796406539487_8fefe3afe2e977ab",
+    "createdAt": "2026-12-04T17:56:39.188Z",
+    "activatedAt": "2026-12-04T17:56:39.188Z"
   }
 ]
