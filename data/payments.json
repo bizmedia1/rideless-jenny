@@ -46177,12 +46177,13 @@
     "accountNumber": "2406420512",
     "accountName": "LAJ BEST CONCEPT",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "29c93335f0cec16ea38c0541039758181e82244b8703c3869c80d58f31ecaaa1",
     "activation": true,
     "createdAt": "2026-12-04T19:27:41.597Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-04T19:57:41.000Z"
+    "activationExpiresAt": "2026-12-04T19:57:41.000Z",
+    "supersededAt": "2026-12-04T19:28:26.710Z"
   },
   {
     "id": "rc_1796412475501_e30c4e441fa6e7c0",
@@ -46204,5 +46205,26 @@
     "createdAt": "2026-12-04T19:27:57.331Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-04T19:57:56.000Z"
+  },
+  {
+    "id": "rc_1796412505291_7bffe51fad600ce5",
+    "reference": "MVTPGC20261204202825d89722a7",
+    "customerName": "Adedokun abiodun",
+    "email": "ashabiarike19@gmail.com",
+    "phone": "09075710767",
+    "passwordHash": "24f7be70b65df8aea0f4c80b208afbe58a0f2009081820b059a8f62ebb3a7eb9",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "checkout",
+    "provider": "movantra",
+    "accountNumber": "0185165471",
+    "accountName": "LAJ BEST CONCEPT",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "4f5ad88300cdc784ffc2c7efaf0561028a7b592f48ec679a07b645e3cdf06ff2",
+    "activation": true,
+    "createdAt": "2026-12-04T19:28:26.710Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-04T19:58:26.000Z"
   }
 ]
