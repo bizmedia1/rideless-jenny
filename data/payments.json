@@ -43029,7 +43029,6 @@
     "customerName": "Nwafor juliet",
     "email": "julietnwafor154@gmail.com",
     "phone": "08035936676",
-    "passwordHash": "7649e0fa95fc5ee7dd6ad62283d8a9d9f205fec96ac97b97c875b706a363c203",
     "amount": 5200,
     "amountKobo": 520000,
     "method": "checkout",
@@ -43037,12 +43036,13 @@
     "accountNumber": "3645689641",
     "accountName": "LAJ BEST CONCEPT",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "approved",
     "statusTokenHash": "2ba8fced090ca394cb7dd23656ba85b2140504a4450e1326c1edbf6aad2c74f2",
     "activation": true,
     "createdAt": "2026-12-04T16:50:11.205Z",
-    "processedAt": null,
-    "activationExpiresAt": "2026-12-04T17:20:10.000Z"
+    "processedAt": "2026-12-04T16:52:25.015Z",
+    "activationExpiresAt": "2026-12-04T17:20:10.000Z",
+    "approvalSource": "movantra_checkout_status"
   },
   {
     "id": "rc_1796403050238_f50ef1a7aff2b1b4",
