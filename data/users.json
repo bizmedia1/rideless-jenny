@@ -4200,5 +4200,17 @@
     "paymentId": "rc_1796416649764_382969fc15535903",
     "createdAt": "2026-12-04T20:43:24.624Z",
     "activatedAt": "2026-12-04T20:43:24.624Z"
+  },
+  {
+    "id": "RC-USER-FDD9E8B93FD774C7",
+    "fullName": "Daniella Bala",
+    "name": "Daniella Bala",
+    "email": "daniellabala07@gmail.com",
+    "phone": "08123061672",
+    "passwordHash": "489742353cba08e7241dbeb51582c56323e70959dc0bd8a715e620ac8e2e67e4",
+    "status": "active",
+    "paymentId": "rc_1796416613884_c712aa26b7c3c50e",
+    "createdAt": "2026-12-04T20:45:00.559Z",
+    "activatedAt": "2026-12-04T20:45:00.559Z"
   }
 ]
