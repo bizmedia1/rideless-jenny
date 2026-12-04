@@ -46385,7 +46385,6 @@
     "customerName": "Av blinks",
     "email": "avblinks4@gmail.com",
     "phone": "224612840698",
-    "passwordHash": "d6847a01fd2579739c2033ccd152b28262a8076d6ca656d91669eb363267e620",
     "amount": 3700,
     "amountKobo": 370000,
     "method": "checkout",
@@ -46393,12 +46392,13 @@
     "accountNumber": "2981584858",
     "accountName": "LAJ BEST CONCEPT",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "approved",
     "statusTokenHash": "423ca5a1d5d3226b8e7c3c84cdb48ce6840325349c7b2045978da4d9ec6a5cfc",
     "activation": true,
     "createdAt": "2026-12-04T19:43:37.389Z",
-    "processedAt": null,
-    "activationExpiresAt": "2026-12-04T20:13:37.000Z"
+    "processedAt": "2026-12-04T19:47:11.556Z",
+    "activationExpiresAt": "2026-12-04T20:13:37.000Z",
+    "approvalSource": "movantra_checkout_status"
   },
   {
     "id": "rc_1796413445137_5420da6095810825",
