@@ -42211,5 +42211,26 @@
     "createdAt": "2026-12-04T14:36:34.281Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-04T15:06:33.000Z"
+  },
+  {
+    "id": "rc_1796395614057_d87ee5545bfd9d24",
+    "reference": "MVTPGC2026120415465469c7ebbe",
+    "customerName": "Amafor chibueze",
+    "email": "amaforchibueze@gmail.com",
+    "phone": "09039982700",
+    "passwordHash": "2e4e2b9809a706a83eb91cf855dff4cd3073dc1a15e57b6d59e1a13fd5d33838",
+    "amount": 5200,
+    "amountKobo": 520000,
+    "method": "checkout",
+    "provider": "movantra",
+    "accountNumber": "0959578393",
+    "accountName": "LAJ BEST CONCEPT",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "2bf6ca6a53a379f8a94e35377b0359ef55b671908b1b6c94fd800330f601d661",
+    "activation": true,
+    "createdAt": "2026-12-04T14:46:55.306Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-04T15:16:54.000Z"
   }
 ]
