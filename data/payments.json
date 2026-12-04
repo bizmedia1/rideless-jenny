@@ -46280,7 +46280,6 @@
     "customerName": "Adaugo opara",
     "email": "ugochiesther92@gmail.com",
     "phone": "09042331121",
-    "passwordHash": "636917c4d68b73365864a3fbf546d0a4974df9c17de3614aa0be6c932e8bf0f1",
     "amount": 3700,
     "amountKobo": 370000,
     "method": "checkout",
@@ -46288,12 +46287,13 @@
     "accountNumber": "3708731175",
     "accountName": "LAJ BEST CONCEPT",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "approved",
     "statusTokenHash": "f5c56929b8a2db8ab76132928d55a00c3599714a541133a15c8ef606ca85ab8f",
     "activation": true,
     "createdAt": "2026-12-04T19:38:40.421Z",
-    "processedAt": null,
-    "activationExpiresAt": "2026-12-04T20:08:40.000Z"
+    "processedAt": "2026-12-04T19:44:19.006Z",
+    "activationExpiresAt": "2026-12-04T20:08:40.000Z",
+    "approvalSource": "movantra_checkout_status"
   },
   {
     "id": "rc_1796413285768_fba21f6f565c36da",
