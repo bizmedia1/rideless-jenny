@@ -3996,5 +3996,17 @@
     "paymentId": "rc_1796409846211_bf7c7f804d8cc9b9",
     "createdAt": "2026-12-04T18:48:36.797Z",
     "activatedAt": "2026-12-04T18:48:36.797Z"
+  },
+  {
+    "id": "RC-USER-67A5409419B37F60",
+    "fullName": "Justina victor abung",
+    "name": "Justina victor abung",
+    "email": "abung8justina@gmail.com",
+    "phone": "07088048648",
+    "passwordHash": "5804fa3fd69b946baf5373b33836fe07cc2dd072e7d67e8440e9b4278ccaff9b",
+    "status": "active",
+    "paymentId": "rc_1796410591939_f5dd5bcaf89acca0",
+    "createdAt": "2026-12-04T18:58:45.821Z",
+    "activatedAt": "2026-12-04T18:58:45.821Z"
   }
 ]
