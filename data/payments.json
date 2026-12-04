@@ -47751,7 +47751,6 @@
     "customerName": "Eledu joy",
     "email": "happinesseledu@icloud.com",
     "phone": "08116011516",
-    "passwordHash": "27d52c0266157dec3663aa317272467e86e15a9c3bbfe4a5e8221e0cfab62f94",
     "amount": 3700,
     "amountKobo": 370000,
     "method": "checkout",
@@ -47759,11 +47758,12 @@
     "accountNumber": "2243572955",
     "accountName": "LAJ BEST CONCEPT",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "approved",
     "statusTokenHash": "10fc90e7681eb236f517244175f1dc1918a8a29d2da587b9a256eb32bbc41470",
     "activation": true,
     "createdAt": "2026-12-04T20:27:06.611Z",
-    "processedAt": null,
-    "activationExpiresAt": "2026-12-04T20:57:06.000Z"
+    "processedAt": "2026-12-04T20:28:34.567Z",
+    "activationExpiresAt": "2026-12-04T20:57:06.000Z",
+    "approvalSource": "movantra_checkout_status"
   }
 ]
