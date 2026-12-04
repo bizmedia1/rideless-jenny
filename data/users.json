@@ -4068,5 +4068,17 @@
     "paymentId": "rc_1796412505291_7bffe51fad600ce5",
     "createdAt": "2026-12-04T19:29:49.024Z",
     "activatedAt": "2026-12-04T19:29:49.024Z"
+  },
+  {
+    "id": "RC-USER-E3CDB81D76039688",
+    "fullName": "Amarachi Marycynthia Julius",
+    "name": "Amarachi Marycynthia Julius",
+    "email": "juliusamarachi9@gmail.com",
+    "phone": "07026152984",
+    "passwordHash": "b443cd38c4e6055e1cf7b485c527248d0073dd9e0542938725617a26191a296e",
+    "status": "active",
+    "paymentId": "rc_1796412678842_31dbfdc5fab86086",
+    "createdAt": "2026-12-04T19:32:57.155Z",
+    "activatedAt": "2026-12-04T19:32:57.155Z"
   }
 ]
