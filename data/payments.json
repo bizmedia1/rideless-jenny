@@ -48224,7 +48224,6 @@
     "customerName": "Onah favour",
     "email": "favourzara752@gmail.com",
     "phone": "09047809446",
-    "passwordHash": "2b1f9903254d3cf3897bbbe9441a7a226bfe69355dab5526b0b41f23878ecc0e",
     "amount": 3700,
     "amountKobo": 370000,
     "method": "checkout",
@@ -48232,12 +48231,13 @@
     "accountNumber": "0457100012",
     "accountName": "LAJ BEST CONCEPT",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "approved",
     "statusTokenHash": "12acf58bd0e000a5191bbddd9c505eb7ddd7ab79a87b69a9a2e7b410b742ba8f",
     "activation": true,
     "createdAt": "2026-12-04T21:15:12.454Z",
-    "processedAt": null,
-    "activationExpiresAt": "2026-12-04T21:45:12.000Z"
+    "processedAt": "2026-12-04T21:17:15.628Z",
+    "activationExpiresAt": "2026-12-04T21:45:12.000Z",
+    "approvalSource": "movantra_checkout_status"
   },
   {
     "id": "rc_1796418983395_a855c007342716d1",
