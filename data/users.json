@@ -4188,5 +4188,17 @@
     "paymentId": "rc_1796416298840_27629acaf2688bf2",
     "createdAt": "2026-12-04T20:33:12.381Z",
     "activatedAt": "2026-12-04T20:33:12.381Z"
+  },
+  {
+    "id": "RC-USER-C6342EA8EE3CE51D",
+    "fullName": "Maryjane chinyere",
+    "name": "Maryjane chinyere",
+    "email": "maryjane1246780@gmail.com",
+    "phone": "07081080226",
+    "passwordHash": "de21cc6545269baee64fcafe636d1985bb433663289c96a7a83c02b4e0b64f10",
+    "status": "active",
+    "paymentId": "rc_1796416649764_382969fc15535903",
+    "createdAt": "2026-12-04T20:43:24.624Z",
+    "activatedAt": "2026-12-04T20:43:24.624Z"
   }
 ]
