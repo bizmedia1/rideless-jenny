@@ -44345,7 +44345,6 @@
     "customerName": "Uwaechia fortune",
     "email": "fortuneuwaechia553@gmail.com",
     "phone": "09015982350",
-    "passwordHash": "cdd0a156556b8063733174772ce456fb79a027993117ee13d0f31650372d6cad",
     "amount": 3700,
     "amountKobo": 370000,
     "method": "checkout",
@@ -44353,12 +44352,13 @@
     "accountNumber": "0356037655",
     "accountName": "LAJ BEST CONCEPT",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "approved",
     "statusTokenHash": "4c20c8f153d21488fd2887dc40f485d7c8c0427c5beff5a04562cc5db07d9843",
     "activation": true,
     "createdAt": "2026-12-04T17:58:06.148Z",
-    "processedAt": null,
-    "activationExpiresAt": "2026-12-04T18:28:05.000Z"
+    "processedAt": "2026-12-04T18:00:35.662Z",
+    "activationExpiresAt": "2026-12-04T18:28:05.000Z",
+    "approvalSource": "movantra_checkout_status"
   },
   {
     "id": "rc_1796407087594_4401a80bbc566d37",
