@@ -41897,7 +41897,6 @@
     "customerName": "Pelumi Blessing",
     "email": "pelumiblessing3510@gmail.com",
     "phone": "2349067833065",
-    "passwordHash": "5b010b374fdfd9f22575f2cce69d84b29b5587b5af73e7e4173c342608d0bab7",
     "amount": 3700,
     "amountKobo": 370000,
     "method": "checkout",
@@ -41905,11 +41904,12 @@
     "accountNumber": "0822589411",
     "accountName": "LAJ BEST CONCEPT",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "approved",
     "statusTokenHash": "186f63b4438c2744e7ff0d96b3498c713548bcea6b73ec2f3bf366016385a15e",
     "activation": true,
     "createdAt": "2026-12-04T11:14:59.653Z",
-    "processedAt": null,
-    "activationExpiresAt": "2026-12-04T11:44:59.000Z"
+    "processedAt": "2026-12-04T11:18:14.983Z",
+    "activationExpiresAt": "2026-12-04T11:44:59.000Z",
+    "approvalSource": "movantra_checkout_status"
   }
 ]
