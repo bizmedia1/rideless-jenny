@@ -47321,7 +47321,6 @@
     "customerName": "Osuoha",
     "email": "osuoha@gmail.com",
     "phone": "08069230841",
-    "passwordHash": "d93b91f28721e5595d5f5e99b48299d807a4e6bb0466be89257d584d2da56822",
     "amount": 3700,
     "amountKobo": 370000,
     "method": "checkout",
@@ -47329,12 +47328,13 @@
     "accountNumber": "1426924086",
     "accountName": "LAJ BEST CONCEPT",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "approved",
     "statusTokenHash": "ce000cef484ae5709bcbc5bd5791bbd1b02d53e9bd1b624f4bc2fce608d7ccf1",
     "activation": true,
     "createdAt": "2026-12-04T20:11:34.375Z",
-    "processedAt": null,
-    "activationExpiresAt": "2026-12-04T20:41:34.000Z"
+    "processedAt": "2026-12-04T20:12:38.034Z",
+    "activationExpiresAt": "2026-12-04T20:41:34.000Z",
+    "approvalSource": "movantra_checkout_status"
   },
   {
     "id": "rc_1796415096822_851571de5628facf",
