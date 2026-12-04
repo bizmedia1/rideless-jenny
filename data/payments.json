@@ -41362,7 +41362,6 @@
     "customerName": "Poui ohj",
     "email": "byby@gmail.com",
     "phone": "08106665246",
-    "passwordHash": "a054f1013c88a6fd110946a33fcc43bfdec984e174402032e69503b10d49bcb6",
     "amount": 100,
     "amountKobo": 10000,
     "method": "checkout",
@@ -41370,11 +41369,12 @@
     "accountNumber": "1835095489",
     "accountName": "LAJ BEST CONCEPT",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "approved",
     "statusTokenHash": "6568a5a8722079c8f9acdf46b3e47e9fa6e2fe84b41ae29fd503035ca59d0b38",
     "activation": true,
     "createdAt": "2026-12-04T00:01:43.365Z",
-    "processedAt": null,
-    "activationExpiresAt": "2026-12-04T00:31:42.000Z"
+    "processedAt": "2026-12-04T00:03:42.168Z",
+    "activationExpiresAt": "2026-12-04T00:31:42.000Z",
+    "approvalSource": "movantra_checkout_status"
   }
 ]
