@@ -38200,12 +38200,13 @@
     "method": "paga",
     "provider": "movantra",
     "reference": "rc_1796237806895_3205406824",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "7780f44b6b9f6fadc3836f711cc61861d0acc17fe32d20f0a31140413db4a969",
     "activation": true,
     "createdAt": "2026-12-02T18:56:48.052Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-02T19:46:48.052Z"
+    "activationExpiresAt": "2026-12-02T19:46:48.052Z",
+    "supersededAt": "2026-12-04T17:36:50.137Z"
   },
   {
     "id": "PAY-RIDELESSCHAT-3551F80BBC2D0BDE",
@@ -43733,5 +43734,26 @@
     "createdAt": "2026-12-04T17:34:49.574Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-04T18:04:49.000Z"
+  },
+  {
+    "id": "rc_1796405808495_cb556a61cd47af47",
+    "reference": "MVTPGC20261204183648e7e02a1f",
+    "customerName": "Peace Egbiri",
+    "email": "qbarbiepeter@gmail.com",
+    "phone": "09014648627",
+    "passwordHash": "f82f23c78c6fbc4d87c43b1bf7e5763634d5031ab2af9a8b66a35df21a5cc85e",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "checkout",
+    "provider": "movantra",
+    "accountNumber": "0868810504",
+    "accountName": "LAJ BEST CONCEPT",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "e75d172a1592e762f6c3614bae6ef45db473f2ecc4df9656765c9145b26e5055",
+    "activation": true,
+    "createdAt": "2026-12-04T17:36:50.137Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-04T18:06:49.000Z"
   }
 ]
