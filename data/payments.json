@@ -46212,7 +46212,6 @@
     "customerName": "Adedokun abiodun",
     "email": "ashabiarike19@gmail.com",
     "phone": "09075710767",
-    "passwordHash": "24f7be70b65df8aea0f4c80b208afbe58a0f2009081820b059a8f62ebb3a7eb9",
     "amount": 3700,
     "amountKobo": 370000,
     "method": "checkout",
@@ -46220,11 +46219,12 @@
     "accountNumber": "0185165471",
     "accountName": "LAJ BEST CONCEPT",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "approved",
     "statusTokenHash": "4f5ad88300cdc784ffc2c7efaf0561028a7b592f48ec679a07b645e3cdf06ff2",
     "activation": true,
     "createdAt": "2026-12-04T19:28:26.710Z",
-    "processedAt": null,
-    "activationExpiresAt": "2026-12-04T19:58:26.000Z"
+    "processedAt": "2026-12-04T19:29:50.149Z",
+    "activationExpiresAt": "2026-12-04T19:58:26.000Z",
+    "approvalSource": "movantra_checkout_status"
   }
 ]
