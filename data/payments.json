@@ -47096,5 +47096,26 @@
     "createdAt": "2026-12-04T20:03:01.010Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-04T20:33:00.000Z"
+  },
+  {
+    "id": "rc_1796414582594_6a5e745fc32e9239",
+    "reference": "MVTPGC20261204210302e432fb3b",
+    "customerName": "Maryjane chinyere",
+    "email": "maryjane1246780@gmail.com",
+    "phone": "07081080226",
+    "passwordHash": "de21cc6545269baee64fcafe636d1985bb433663289c96a7a83c02b4e0b64f10",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "checkout",
+    "provider": "movantra",
+    "accountNumber": "2001926835",
+    "accountName": "LAJ BEST CONCEPT",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "5654b964ae0a1f74bc17b06350fee6bba4dcd4f033b396108a68811a7ca08de9",
+    "activation": true,
+    "createdAt": "2026-12-04T20:03:03.765Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-04T20:33:03.000Z"
   }
 ]
