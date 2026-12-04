@@ -47837,7 +47837,6 @@
     "customerName": "Nwibo Esther Somtochukwu",
     "email": "esthersomto18@gmail.com",
     "phone": "09048473282",
-    "passwordHash": "1fbcda276f46bb0d3424072e13a006bfe62c37f11834c875215e81cdd1c841d3",
     "amount": 3700,
     "amountKobo": 370000,
     "method": "checkout",
@@ -47845,11 +47844,12 @@
     "accountNumber": "1953119786",
     "accountName": "LAJ BEST CONCEPT",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "approved",
     "statusTokenHash": "dca57f930e007b0ccaef41f5f7b2422d1c72b53c94a82e73e4d29e8fcac66c33",
     "activation": true,
     "createdAt": "2026-12-04T20:31:40.212Z",
-    "processedAt": null,
-    "activationExpiresAt": "2026-12-04T21:01:39.000Z"
+    "processedAt": "2026-12-04T20:33:13.974Z",
+    "activationExpiresAt": "2026-12-04T21:01:39.000Z",
+    "approvalSource": "movantra_checkout_status"
   }
 ]
