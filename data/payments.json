@@ -44539,7 +44539,6 @@
     "customerName": "Obinna chioma goodness",
     "email": "crushybankzc@gmail.com",
     "phone": "08104077884",
-    "passwordHash": "ae285c60298a9900c56d78192bc8077031a054df161b67bee8ebebd381d84e5b",
     "amount": 3700,
     "amountKobo": 370000,
     "method": "checkout",
@@ -44547,12 +44546,13 @@
     "accountNumber": "1788650786",
     "accountName": "LAJ BEST CONCEPT",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "approved",
     "statusTokenHash": "975b969afb0ee82f800579e153b25371f02bdae7fcb2bfc47b63c24f135e32fb",
     "activation": true,
     "createdAt": "2026-12-04T18:06:17.825Z",
-    "processedAt": null,
-    "activationExpiresAt": "2026-12-04T18:36:17.000Z"
+    "processedAt": "2026-12-04T18:08:58.871Z",
+    "activationExpiresAt": "2026-12-04T18:36:17.000Z",
+    "approvalSource": "movantra_checkout_status"
   },
   {
     "id": "rc_1796407604986_b911a99f9a1f8f98",
