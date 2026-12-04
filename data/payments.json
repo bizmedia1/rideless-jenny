@@ -45183,7 +45183,6 @@
     "customerName": "Njideka",
     "email": "delightnjideka68@gmail.com",
     "phone": "08067907261",
-    "passwordHash": "258d170421e7e852fc61213a47b507494d25d344fcafec6d0070d640edddd8c1",
     "amount": 3700,
     "amountKobo": 370000,
     "method": "checkout",
@@ -45191,12 +45190,13 @@
     "accountNumber": "3751181769",
     "accountName": "LAJ BEST CONCEPT",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "approved",
     "statusTokenHash": "f3b2eadd103e3a86b9d908d44c2aabda740a53da022bab0d68f4d0763156e8be",
     "activation": true,
     "createdAt": "2026-12-04T18:44:07.542Z",
-    "processedAt": null,
-    "activationExpiresAt": "2026-12-04T19:14:07.000Z"
+    "processedAt": "2026-12-04T18:48:37.958Z",
+    "activationExpiresAt": "2026-12-04T19:14:07.000Z",
+    "approvalSource": "movantra_checkout_status"
   },
   {
     "id": "rc_1796409880543_ffe69e0dc1376790",
