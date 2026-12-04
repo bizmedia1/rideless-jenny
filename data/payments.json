@@ -47860,7 +47860,6 @@
     "customerName": "Daniella Bala",
     "email": "daniellabala07@gmail.com",
     "phone": "08123061672",
-    "passwordHash": "489742353cba08e7241dbeb51582c56323e70959dc0bd8a715e620ac8e2e67e4",
     "amount": 3700,
     "amountKobo": 370000,
     "method": "checkout",
@@ -47868,12 +47867,13 @@
     "accountNumber": "3245834339",
     "accountName": "LAJ BEST CONCEPT",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "approved",
     "statusTokenHash": "1a658ae0ba9544bf19a278b525c8c03e7eb11c71ac957975f069f56cc6f91726",
     "activation": true,
     "createdAt": "2026-12-04T20:36:55.096Z",
-    "processedAt": null,
-    "activationExpiresAt": "2026-12-04T21:06:54.000Z"
+    "processedAt": "2026-12-04T20:45:01.655Z",
+    "activationExpiresAt": "2026-12-04T21:06:54.000Z",
+    "approvalSource": "movantra_checkout_status"
   },
   {
     "id": "rc_1796416649764_382969fc15535903",
