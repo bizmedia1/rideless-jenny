@@ -43471,5 +43471,26 @@
     "createdAt": "2026-12-04T17:16:23.525Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-04T17:46:23.000Z"
+  },
+  {
+    "id": "rc_1796404643503_a218dc9be78c6ae8",
+    "reference": "MVTPGC20261204181723b33b08af",
+    "customerName": "Akpoke",
+    "email": "akpokeuchenna595@gmail.com",
+    "phone": "08159085302",
+    "passwordHash": "7d16c20060a31faabfb23b0f6ed214ae90e164e00c1492446da0e7413fcb7dcb",
+    "amount": 5200,
+    "amountKobo": 520000,
+    "method": "checkout",
+    "provider": "movantra",
+    "accountNumber": "1740446406",
+    "accountName": "LAJ BEST CONCEPT",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "025463b1ae446e59c13885693012a719284e79c81a04bc3fb4cff6bf70ceb7a4",
+    "activation": true,
+    "createdAt": "2026-12-04T17:17:24.548Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-04T17:47:24.000Z"
   }
 ]
