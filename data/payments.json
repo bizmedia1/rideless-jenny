@@ -43466,12 +43466,13 @@
     "accountNumber": "2617038128",
     "accountName": "LAJ BEST CONCEPT",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "db995023e34ed115cd2f074c0ebe6a860d43d6383c86b7b449a76f4e43a0d2c9",
     "activation": true,
     "createdAt": "2026-12-04T17:16:23.525Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-04T17:46:23.000Z"
+    "activationExpiresAt": "2026-12-04T17:46:23.000Z",
+    "supersededAt": "2026-12-04T17:20:18.743Z"
   },
   {
     "id": "rc_1796404643503_a218dc9be78c6ae8",
@@ -43557,5 +43558,26 @@
     "createdAt": "2026-12-04T17:20:15.342Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-04T17:50:14.000Z"
+  },
+  {
+    "id": "rc_1796404817533_415fe279b7892415",
+    "reference": "MVTPGC202612041820179c716a72",
+    "customerName": "Pretty precious",
+    "email": "preciousndidi210@gmail.com",
+    "phone": "08166067031",
+    "passwordHash": "06c97f8be8119821fe536df50ee1d5060ea829886a0fda6aacdc78f8d2b24c77",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "checkout",
+    "provider": "movantra",
+    "accountNumber": "0327678836",
+    "accountName": "LAJ BEST CONCEPT",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "df67534a28cc1e41b02dd449d29af3e40c2060b1b6d4c948fd969fed397253f8",
+    "activation": true,
+    "createdAt": "2026-12-04T17:20:18.743Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-04T17:50:18.000Z"
   }
 ]
