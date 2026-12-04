@@ -32964,12 +32964,13 @@
     "method": "paga",
     "provider": "movantra",
     "reference": "rc_1796158889919_8f40262ee8",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "8774ea379d54397162c64fb68d8803ce2fe591177c30e6158417abd695431424",
     "activation": true,
     "createdAt": "2026-12-01T21:01:31.247Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-01T21:51:31.246Z"
+    "activationExpiresAt": "2026-12-01T21:51:31.246Z",
+    "supersededAt": "2026-12-04T19:06:51.053Z"
   },
   {
     "id": "PAY-RIDELESSCHAT-8657F046B9C1F282",
@@ -45751,5 +45752,26 @@
     "createdAt": "2026-12-04T19:05:29.081Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-04T19:35:28.000Z"
+  },
+  {
+    "id": "rc_1796411209829_a0e7a2effcb1c403",
+    "reference": "MVTPGC202612042006500f9eb77b",
+    "customerName": "Golden Onyekwere",
+    "email": "goldenonyekwere71@gmail.com",
+    "phone": "09046273929",
+    "passwordHash": "0881a6a9c2fa42be9e777c7296f379bce63be53af4246241293aa47194397877",
+    "amount": 5200,
+    "amountKobo": 520000,
+    "method": "checkout",
+    "provider": "movantra",
+    "accountNumber": "2200063858",
+    "accountName": "LAJ BEST CONCEPT",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "534281337e0854c229aee18e4a675b8488b96e5a00745fbba99e6894690c13c4",
+    "activation": true,
+    "createdAt": "2026-12-04T19:06:51.053Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-04T19:36:50.000Z"
   }
 ]
