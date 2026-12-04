@@ -32595,12 +32595,13 @@
     "method": "paga",
     "provider": "movantra",
     "reference": "rc_1796156670336_04a0580038",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "111e1e56dc90cede5630b5f21b9126f12aaf82961f4753c5493dc4d08a1853d9",
     "activation": true,
     "createdAt": "2026-12-01T20:24:31.521Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-01T21:14:31.520Z"
+    "activationExpiresAt": "2026-12-01T21:14:31.520Z",
+    "supersededAt": "2026-12-04T09:08:38.720Z"
   },
   {
     "id": "PAY-RIDELESSCHAT-63E04EFD8C56F0E0",
@@ -41634,5 +41635,26 @@
     "createdAt": "2026-12-04T09:02:01.766Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-04T09:32:01.000Z"
+  },
+  {
+    "id": "rc_1796375317391_002e5816d543abbb",
+    "reference": "MVTPGC202612041008372cb2cf0a",
+    "customerName": "Meshack victory",
+    "email": "poweimeshack@gmail.com",
+    "phone": "09136439595",
+    "passwordHash": "e27d94df10f126fa143193cbbb1523cf57eb5401bb2a07fbe6ed1392b52d8a1f",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "checkout",
+    "provider": "movantra",
+    "accountNumber": "1107975707",
+    "accountName": "LAJ BEST CONCEPT",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "abdc1e52e46a18a05b16ec72f572f66d9a0ea58703b7cbb8005d2cd3b5440b75",
+    "activation": true,
+    "createdAt": "2026-12-04T09:08:38.720Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-04T09:38:38.000Z"
   }
 ]
