@@ -44113,7 +44113,6 @@
     "customerName": "Tyoapine Monica",
     "email": "monicatyoapine634@gmail.com",
     "phone": "07041895811",
-    "passwordHash": "537bcdb4736df9666db6a695bbce6b6cf13458aa15b3cea2de757846df9887dc",
     "amount": 3700,
     "amountKobo": 370000,
     "method": "checkout",
@@ -44121,12 +44120,13 @@
     "accountNumber": "1330812929",
     "accountName": "LAJ BEST CONCEPT",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "approved",
     "statusTokenHash": "fb3442dd1d87c108df8c40a4b364970d13e5ab9f12d533833248cf8ec520e0bf",
     "activation": true,
     "createdAt": "2026-12-04T17:49:26.220Z",
-    "processedAt": null,
-    "activationExpiresAt": "2026-12-04T18:19:25.000Z"
+    "processedAt": "2026-12-04T18:03:30.972Z",
+    "activationExpiresAt": "2026-12-04T18:19:25.000Z",
+    "approvalSource": "movantra_checkout_status"
   },
   {
     "id": "rc_1796406636907_29745f8876710ee3",
