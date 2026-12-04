@@ -3840,5 +3840,17 @@
     "paymentId": "rc_1796378764842_e2169e149f129199",
     "createdAt": "2026-12-04T10:08:17.075Z",
     "activatedAt": "2026-12-04T10:08:17.075Z"
+  },
+  {
+    "id": "RC-USER-50B9EE1E31302DEE",
+    "fullName": "Pelumi Blessing",
+    "name": "Pelumi Blessing",
+    "email": "pelumiblessing3510@gmail.com",
+    "phone": "2349067833065",
+    "passwordHash": "5b010b374fdfd9f22575f2cce69d84b29b5587b5af73e7e4173c342608d0bab7",
+    "status": "active",
+    "paymentId": "rc_1796382898372_a5b15133d083d81c",
+    "createdAt": "2026-12-04T11:18:13.722Z",
+    "activatedAt": "2026-12-04T11:18:13.722Z"
   }
 ]
