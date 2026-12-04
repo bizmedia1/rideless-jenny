@@ -3960,5 +3960,17 @@
     "paymentId": "rc_1796406565114_8d9170c94663ab16",
     "createdAt": "2026-12-04T18:03:29.770Z",
     "activatedAt": "2026-12-04T18:03:29.770Z"
+  },
+  {
+    "id": "RC-USER-1A82D79D4CF35E3A",
+    "fullName": "Obinna chioma goodness",
+    "name": "Obinna chioma goodness",
+    "email": "crushybankzc@gmail.com",
+    "phone": "08104077884",
+    "passwordHash": "ae285c60298a9900c56d78192bc8077031a054df161b67bee8ebebd381d84e5b",
+    "status": "active",
+    "paymentId": "rc_1796407576556_1991885cd9c6d666",
+    "createdAt": "2026-12-04T18:08:57.607Z",
+    "activatedAt": "2026-12-04T18:08:57.607Z"
   }
 ]
