@@ -45773,5 +45773,26 @@
     "createdAt": "2026-12-04T19:06:51.053Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-04T19:36:50.000Z"
+  },
+  {
+    "id": "rc_1796411228698_5a53796bef95a563",
+    "reference": "MVTPGC2026120420070821fa5fa3",
+    "customerName": "Augustin Edna",
+    "email": "augustinedna48@gmail.com",
+    "phone": "07042288862",
+    "passwordHash": "534f93afd282107a0703e9e0e32c11fbbe67ddaeb1084b6984bcc90332384d2d",
+    "amount": 5200,
+    "amountKobo": 520000,
+    "method": "checkout",
+    "provider": "movantra",
+    "accountNumber": "0640566960",
+    "accountName": "LAJ BEST CONCEPT",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "e014e16a4565d1268b69f9778f00402e22f6e2ef6c243eff20fb91edd113e0cf",
+    "activation": true,
+    "createdAt": "2026-12-04T19:07:09.728Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-04T19:37:09.000Z"
   }
 ]
