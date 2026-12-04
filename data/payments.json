@@ -48267,7 +48267,6 @@
     "customerName": "Abubakar zainab",
     "email": "az08074544333@gmail.com",
     "phone": "08074544333",
-    "passwordHash": "730652361f85c8a57277d82e2c38f70394a86d947ec9b1c49639b1efc0833bf3",
     "amount": 3700,
     "amountKobo": 370000,
     "method": "checkout",
@@ -48275,12 +48274,13 @@
     "accountNumber": "2844881629",
     "accountName": "LAJ BEST CONCEPT",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "approved",
     "statusTokenHash": "b0117606e892979fb6decb3cc66b228ceec865b12611113fda0379f1eb50fcd3",
     "activation": true,
     "createdAt": "2026-12-04T21:20:37.676Z",
-    "processedAt": null,
-    "activationExpiresAt": "2026-12-04T21:50:37.000Z"
+    "processedAt": "2026-12-04T21:23:26.559Z",
+    "activationExpiresAt": "2026-12-04T21:50:37.000Z",
+    "approvalSource": "movantra_checkout_status"
   },
   {
     "id": "rc_1796419264490_9d82f7ca4e8c3d6b",
