@@ -47851,5 +47851,26 @@
     "processedAt": "2026-12-04T20:33:13.974Z",
     "activationExpiresAt": "2026-12-04T21:01:39.000Z",
     "approvalSource": "movantra_checkout_status"
+  },
+  {
+    "id": "rc_1796416613884_c712aa26b7c3c50e",
+    "reference": "MVTPGC2026120421365466db129b",
+    "customerName": "Daniella Bala",
+    "email": "daniellabala07@gmail.com",
+    "phone": "08123061672",
+    "passwordHash": "489742353cba08e7241dbeb51582c56323e70959dc0bd8a715e620ac8e2e67e4",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "checkout",
+    "provider": "movantra",
+    "accountNumber": "3245834339",
+    "accountName": "LAJ BEST CONCEPT",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "1a658ae0ba9544bf19a278b525c8c03e7eb11c71ac957975f069f56cc6f91726",
+    "activation": true,
+    "createdAt": "2026-12-04T20:36:55.096Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-04T21:06:54.000Z"
   }
 ]
