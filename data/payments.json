@@ -43956,7 +43956,6 @@
     "customerName": "Deborah Simon",
     "email": "deborahsiomn08@gmail.com",
     "phone": "09026308496",
-    "passwordHash": "d2d3b48197992fe701b80c527a133d4db4322a275cb9de12abf49ac4a3d67c32",
     "amount": 5200,
     "amountKobo": 520000,
     "method": "checkout",
@@ -43964,12 +43963,13 @@
     "accountNumber": "1750638860",
     "accountName": "LAJ BEST CONCEPT",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "approved",
     "statusTokenHash": "0e1eb1d0527c30fe1c1e5820f09ef1e8a99473ceffcbe4c022970b56a33df276",
     "activation": true,
     "createdAt": "2026-12-04T17:45:21.281Z",
-    "processedAt": null,
-    "activationExpiresAt": "2026-12-04T18:15:20.000Z"
+    "processedAt": "2026-12-04T17:46:48.419Z",
+    "activationExpiresAt": "2026-12-04T18:15:20.000Z",
+    "approvalSource": "movantra_checkout_status"
   },
   {
     "id": "rc_1796406358169_efceddf56f8469f4",
