@@ -44710,7 +44710,6 @@
     "customerName": "Adeola",
     "email": "adeolaodebunmi158@gmail.com",
     "phone": "08136417146",
-    "passwordHash": "99b08f55ef8a910891eddf358f38c918bd1755e4671ab97220b6835c931e32a6",
     "amount": 3700,
     "amountKobo": 370000,
     "method": "checkout",
@@ -44718,11 +44717,12 @@
     "accountNumber": "1460002087",
     "accountName": "LAJ BEST CONCEPT",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "approved",
     "statusTokenHash": "98570257a13b7b2b4f593c0e3ead8cb2a104c8859a3b7281a5429cfbdf2cd0a7",
     "activation": true,
     "createdAt": "2026-12-04T18:15:18.558Z",
-    "processedAt": null,
-    "activationExpiresAt": "2026-12-04T18:45:18.000Z"
+    "processedAt": "2026-12-04T18:16:54.097Z",
+    "activationExpiresAt": "2026-12-04T18:45:18.000Z",
+    "approvalSource": "movantra_checkout_status"
   }
 ]
