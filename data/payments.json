@@ -39633,12 +39633,13 @@
     "method": "paga",
     "provider": "movantra",
     "reference": "rc_1796249832421_7f23f3894a",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "d6c6fb2cfab9a58b079b1fd1a71484355488465a9bce3d681d6295bf63e759e7",
     "activation": true,
     "createdAt": "2026-12-02T22:17:13.793Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-02T23:07:13.793Z"
+    "activationExpiresAt": "2026-12-02T23:07:13.793Z",
+    "supersededAt": "2026-12-04T11:24:49.214Z"
   },
   {
     "id": "PAY-RIDELESSCHAT-7926E6A8DC56D686",
@@ -41911,5 +41912,26 @@
     "processedAt": "2026-12-04T11:18:14.983Z",
     "activationExpiresAt": "2026-12-04T11:44:59.000Z",
     "approvalSource": "movantra_checkout_status"
+  },
+  {
+    "id": "rc_1796383487989_f514d8a042ffc11d",
+    "reference": "MVTPGC2026120412244834f556e7",
+    "customerName": "Esther Etim",
+    "email": "estherasuquo414@gmail.com",
+    "phone": "08147211958",
+    "passwordHash": "3c357e16874b656ab358741a78641ed690c626848534486c1e86e4f831a2705c",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "checkout",
+    "provider": "movantra",
+    "accountNumber": "1732282641",
+    "accountName": "LAJ BEST CONCEPT",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "7652ea944d289a66e9dfe8b2908ad6001279a6afd33e1b149b089dc0ce4c56ba",
+    "activation": true,
+    "createdAt": "2026-12-04T11:24:49.214Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-04T11:54:48.000Z"
   }
 ]
