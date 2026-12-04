@@ -2072,67 +2072,10 @@
     "expiresAt": 1798879655364
   },
   {
-    "id": "37620fb3-25ab-4f4b-bad3-02184ce558c9",
-    "tokenHash": "62041345d1d7532ce47b33f3f6ca1169ca4c6538a99cd44e4289f4ccbcf38bf9",
-    "userId": "RC-USER-B59FB73F7AC73AD3",
-    "paymentId": "PAY-RIDELESSCHAT-7E8B89BDC16C8480",
-    "createdAt": "2026-12-03T10:52:34.653Z",
-    "expiresAt": "2027-01-02T10:52:34.653Z"
-  },
-  {
-    "id": "3df588a5-8e98-4a8d-9821-6184e4b33b23",
-    "tokenHash": "c61b9f8a6cb8fd0e31df5a09eb0256bdc281d702d406fbab55c30da84f487018",
-    "userId": "RC-USER-C66DD61B09B19D26",
-    "paymentId": "PAY-RIDELESSCHAT-8B8FDD8BCB6A99A1",
-    "createdAt": "2026-12-03T10:52:48.426Z",
-    "expiresAt": "2027-01-02T10:52:48.426Z"
-  },
-  {
-    "id": "59928ce5-aecb-4516-bd32-fe20e58995f0",
-    "tokenHash": "032318de15c321a9d503de959a1dc9cb005e72ed3bfbaed2fa22aaede831f839",
-    "userId": "RC-USER-CCB2C0289DC1FB75",
-    "paymentId": "PAY-RIDELESSCHAT-93905D3250031315",
-    "createdAt": "2026-12-03T10:53:09.356Z",
-    "expiresAt": "2027-01-02T10:53:09.356Z"
-  },
-  {
-    "id": "0d0f68d4-ec0f-4bfd-aeab-22f8721433fc",
-    "tokenHash": "e93db5c964a0f94d1c4e86d4c0d0009a03c826dcaa199b28b39061eb79312818",
-    "userId": "RC-USER-8E5DCC3AB7ED8F3D",
-    "paymentId": "PAY-RIDELESSCHAT-ED62E20CFC90B2CE",
-    "createdAt": "2026-12-03T12:53:53.168Z",
-    "expiresAt": "2027-01-02T12:53:53.168Z"
-  },
-  {
-    "id": "4cf557b2-b1ca-4cad-982c-c0526e547b88",
-    "tokenHash": "4d7b1b43002e5b21b4ee5f8cff293a130c757006103c160f273607993e7fbbf9",
-    "userId": "RC-USER-40A987E4EE5F56E4",
-    "paymentId": "PAY-RIDELESSCHAT-BEF89BB9C8511884",
-    "createdAt": "2026-12-03T13:47:39.901Z",
-    "expiresAt": "2027-01-02T13:47:39.901Z"
-  },
-  {
-    "id": "5fa7387e-0301-4939-8a44-df889d342082",
-    "tokenHash": "fed5ec78ad814f7eb4eed6b3deb27680e4d5b9d12abef37ffdb7bdd43185fc07",
-    "userId": "RC-USER-C41A4294D482CFF5",
-    "paymentId": "rc_1796342502221_92cf0918e70a3cbe",
-    "createdAt": "2026-12-04T00:03:43.923Z",
-    "expiresAt": "2027-01-03T00:03:43.923Z"
-  },
-  {
-    "id": "6a5a0906-6407-48cc-ac39-628ae7eeb4f5",
-    "tokenHash": "cce47916beeb21ec1f4dd5fcdb70fbe68e64f6e44fa5c9c393fa1b1d40c974ec",
-    "userId": "RC-USER-086F005C4E12C3A3",
-    "paymentId": "rc_1796375317391_002e5816d543abbb",
-    "createdAt": "2026-12-04T09:10:36.242Z",
-    "expiresAt": "2027-01-03T09:10:36.242Z"
-  },
-  {
-    "id": "fd9f28e8-9bcb-4509-a31c-366bfb745a75",
-    "tokenHash": "305494f4b93e3f1ec38c6f92be49feb8bce40d5b8af891b61f6e456e9320c5ca",
-    "userId": "RC-USER-39CF96B6B318DEAC",
-    "paymentId": "rc_1796378764842_e2169e149f129199",
-    "createdAt": "2026-12-04T10:08:19.918Z",
-    "expiresAt": "2027-01-03T10:08:19.918Z"
+    "id": "efcc2c0c-d726-4d04-9553-85a6dd5b453d",
+    "userId": "RC-USER-1B8CC4F9C1089B6C",
+    "tokenHash": "55a0de3699409708e6f8ed3f73d8a42106002effc43d79f7acc3698746b146f3",
+    "createdAt": "2026-12-04T10:15:15.857Z",
+    "expiresAt": 1798971315857
   }
 ]
