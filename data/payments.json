@@ -48331,7 +48331,6 @@
     "customerName": "Osueke Augusta Sobechukwu",
     "email": "sobechukwuaugusta@gmail.com",
     "phone": "08127555370",
-    "passwordHash": "7082e5c774dd2c1ab65687ecc534409ed823842d9fb1a214845dea89a12a6ebf",
     "amount": 5200,
     "amountKobo": 520000,
     "method": "checkout",
@@ -48339,12 +48338,13 @@
     "accountNumber": "2294239791",
     "accountName": "LAJ BEST CONCEPT",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "approved",
     "statusTokenHash": "93e701317c98ef373166428ceb6ef24f5f92ff42e6800e1142e2de8b4397792a",
     "activation": true,
     "createdAt": "2026-12-04T21:25:26.820Z",
-    "processedAt": null,
-    "activationExpiresAt": "2026-12-04T21:55:26.000Z"
+    "processedAt": "2026-12-04T21:27:18.653Z",
+    "activationExpiresAt": "2026-12-04T21:55:26.000Z",
+    "approvalSource": "movantra_checkout_status"
   },
   {
     "id": "rc_1796419571551_cef94a277c6c220a",
