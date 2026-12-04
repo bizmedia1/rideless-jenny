@@ -46234,7 +46234,6 @@
     "customerName": "Amarachi Marycynthia Julius",
     "email": "juliusamarachi9@gmail.com",
     "phone": "07026152984",
-    "passwordHash": "b443cd38c4e6055e1cf7b485c527248d0073dd9e0542938725617a26191a296e",
     "amount": 3700,
     "amountKobo": 370000,
     "method": "checkout",
@@ -46242,11 +46241,12 @@
     "accountNumber": "2954445177",
     "accountName": "LAJ BEST CONCEPT",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "approved",
     "statusTokenHash": "6b28cf4012ed0a2062b50f9bcdc4dab5c43475c06d8f69feba7b6e26d1763806",
     "activation": true,
     "createdAt": "2026-12-04T19:31:19.992Z",
-    "processedAt": null,
-    "activationExpiresAt": "2026-12-04T20:01:19.000Z"
+    "processedAt": "2026-12-04T19:32:58.337Z",
+    "activationExpiresAt": "2026-12-04T20:01:19.000Z",
+    "approvalSource": "movantra_checkout_status"
   }
 ]
