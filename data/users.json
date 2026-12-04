@@ -3936,5 +3936,17 @@
     "paymentId": "rc_1796406539487_8fefe3afe2e977ab",
     "createdAt": "2026-12-04T17:56:39.188Z",
     "activatedAt": "2026-12-04T17:56:39.188Z"
+  },
+  {
+    "id": "RC-USER-3A75241E9DAD561F",
+    "fullName": "Uwaechia fortune",
+    "name": "Uwaechia fortune",
+    "email": "fortuneuwaechia553@gmail.com",
+    "phone": "09015982350",
+    "passwordHash": "cdd0a156556b8063733174772ce456fb79a027993117ee13d0f31650372d6cad",
+    "status": "active",
+    "paymentId": "rc_1796407085111_da198d98547c4768",
+    "createdAt": "2026-12-04T18:00:34.440Z",
+    "activatedAt": "2026-12-04T18:00:34.440Z"
   }
 ]
