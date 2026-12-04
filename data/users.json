@@ -4008,5 +4008,17 @@
     "paymentId": "rc_1796410591939_f5dd5bcaf89acca0",
     "createdAt": "2026-12-04T18:58:45.821Z",
     "activatedAt": "2026-12-04T18:58:45.821Z"
+  },
+  {
+    "id": "RC-USER-D74BD86F71870582",
+    "fullName": "Adaobi Chisom",
+    "name": "Adaobi Chisom",
+    "email": "chinonsochisom3@gmail.com",
+    "phone": "08029426589",
+    "passwordHash": "4cf17c80cb6957cf5fd7b6bee661d1d6690c1d9f9c70232341db9e1a321b905c",
+    "status": "active",
+    "paymentId": "rc_1796410756010_0b775acbaf81b13d",
+    "createdAt": "2026-12-04T19:00:33.144Z",
+    "activatedAt": "2026-12-04T19:00:33.144Z"
   }
 ]
