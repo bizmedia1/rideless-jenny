@@ -45730,5 +45730,26 @@
     "processedAt": "2026-12-04T19:04:04.442Z",
     "activationExpiresAt": "2026-12-04T19:31:45.000Z",
     "approvalSource": "movantra_checkout_status"
+  },
+  {
+    "id": "rc_1796411128013_86b24f6d48f88c0e",
+    "reference": "MVTPGC202612042005281273f3cc",
+    "customerName": "omon divine akpamu",
+    "email": "dg121773@gmail.com",
+    "phone": "09014310687",
+    "passwordHash": "9d67d420b99cc0c64ba7259c55ca165fc1169939dab21b4243a7570008ff1cd2",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "checkout",
+    "provider": "movantra",
+    "accountNumber": "3542988553",
+    "accountName": "LAJ BEST CONCEPT",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "41e785971e3baacf4962ebaf9614fe81cda39c9633d073e570018601650ba3bd",
+    "activation": true,
+    "createdAt": "2026-12-04T19:05:29.081Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-04T19:35:28.000Z"
   }
 ]
