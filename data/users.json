@@ -4176,5 +4176,17 @@
     "paymentId": "rc_1796416025534_c3231d570a8b6fc7",
     "createdAt": "2026-12-04T20:28:33.409Z",
     "activatedAt": "2026-12-04T20:28:33.409Z"
+  },
+  {
+    "id": "RC-USER-EAD786A176957699",
+    "fullName": "Nwibo Esther Somtochukwu",
+    "name": "Nwibo Esther Somtochukwu",
+    "email": "esthersomto18@gmail.com",
+    "phone": "09048473282",
+    "passwordHash": "1fbcda276f46bb0d3424072e13a006bfe62c37f11834c875215e81cdd1c841d3",
+    "status": "active",
+    "paymentId": "rc_1796416298840_27629acaf2688bf2",
+    "createdAt": "2026-12-04T20:33:12.381Z",
+    "activatedAt": "2026-12-04T20:33:12.381Z"
   }
 ]
