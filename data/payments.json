@@ -50384,7 +50384,6 @@
     "customerName": "James rejoice ameh",
     "email": "jamesrejoice510@gmail.com",
     "phone": "08157782946",
-    "passwordHash": "4c4f2548caa1b85ec96ec4478ae9113aeffe4562688e9e7b5815d614336f2502",
     "amount": 3700,
     "amountKobo": 370000,
     "method": "checkout",
@@ -50392,11 +50391,12 @@
     "accountNumber": "0692815306",
     "accountName": "LAJ BEST CONCEPT",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "approved",
     "statusTokenHash": "e75b477790d412b901400b2d048daf63e70a1cdc291f5900287dc150f4f106a0",
     "activation": true,
     "createdAt": "2026-12-05T10:23:08.007Z",
-    "processedAt": null,
-    "activationExpiresAt": "2026-12-05T10:53:07.000Z"
+    "processedAt": "2026-12-05T10:26:57.704Z",
+    "activationExpiresAt": "2026-12-05T10:53:07.000Z",
+    "approvalSource": "movantra_checkout_status"
   }
 ]
