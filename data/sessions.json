@@ -2121,43 +2121,10 @@
     "expiresAt": 1799024881610
   },
   {
-    "id": "21a49217-d1e2-4fb9-b843-afac113f714e",
-    "tokenHash": "1d7d3b622a962892dd2b50225acd801e88ef9d157a491c75293b153032b489b7",
-    "userId": "RC-USER-D6B394F59EA36A97",
-    "paymentId": "rc_1796437456040_29b158ec7bd9766c",
-    "createdAt": "2026-12-05T02:25:27.234Z",
-    "expiresAt": "2027-01-04T02:25:27.234Z"
-  },
-  {
-    "id": "d8699685-3cf4-4b4e-a6a0-0baaaf6a8f29",
-    "tokenHash": "6752a39b7937227bb017c87c306d921f86c18ef13bd6bdefdc00520bb8a6fd12",
-    "userId": "RC-USER-E78517A9308F20C7",
-    "paymentId": "rc_1796451002762_ad5b1ea998e60663",
-    "createdAt": "2026-12-05T06:11:40.536Z",
-    "expiresAt": "2027-01-04T06:11:40.536Z"
-  },
-  {
-    "id": "33cde16e-c9c6-4381-af44-5e32420dd6ab",
-    "tokenHash": "9547ac453df3dffeefb39811305c89df81c6032e1c72eeba381aabed60da8912",
-    "userId": "RC-USER-D69D2838059DAEEF",
-    "paymentId": "rc_1796455173070_0309f2662338df8e",
-    "createdAt": "2026-12-05T07:21:04.618Z",
-    "expiresAt": "2027-01-04T07:21:04.618Z"
-  },
-  {
-    "id": "0de0443c-db3b-4cce-b0b1-acd8245143fd",
-    "tokenHash": "f5caff4f6cc752628c35ae834554d53611082d0ac82dfde37de4a6f3d11256d0",
-    "userId": "RC-USER-2EE015E290E88F18",
-    "paymentId": "rc_1796458041400_cfcac7e958c86d03",
-    "createdAt": "2026-12-05T08:10:15.773Z",
-    "expiresAt": "2027-01-04T08:10:15.773Z"
-  },
-  {
-    "id": "84859cf4-efe3-4b4a-81f9-a6dbe7d2ce74",
-    "tokenHash": "90e4ad79ef8e686fb7230e506441dc1ba9718c4183751e135e5835403c723f0c",
-    "userId": "RC-USER-4E4F49F234FC1932",
-    "paymentId": "rc_1796460898896_a59f13aef3cd3c45",
-    "createdAt": "2026-12-05T08:59:29.435Z",
-    "expiresAt": "2027-01-04T08:59:29.435Z"
+    "id": "2783e645-e664-49db-8461-2cdf3781a0ef",
+    "userId": "RC-USER-E3F07FA6B9847312",
+    "tokenHash": "8d6032c08160158079d5b257e451589541f3acf0c291461d4155687c382d7ad7",
+    "createdAt": "2026-12-05T08:59:42.554Z",
+    "expiresAt": 1799053182554
   }
 ]
