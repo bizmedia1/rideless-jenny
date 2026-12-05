@@ -4368,5 +4368,17 @@
     "paymentId": "rc_1796462197745_de89b89464bffac6",
     "createdAt": "2026-12-05T09:21:31.017Z",
     "activatedAt": "2026-12-05T09:21:31.017Z"
+  },
+  {
+    "id": "RC-USER-C94104CC2CB4110D",
+    "fullName": "James rejoice ameh",
+    "name": "James rejoice ameh",
+    "email": "jamesrejoice510@gmail.com",
+    "phone": "08157782946",
+    "passwordHash": "4c4f2548caa1b85ec96ec4478ae9113aeffe4562688e9e7b5815d614336f2502",
+    "status": "active",
+    "paymentId": "rc_1796466186716_fef6ca94258d227b",
+    "createdAt": "2026-12-05T10:26:56.543Z",
+    "activatedAt": "2026-12-05T10:26:56.543Z"
   }
 ]
