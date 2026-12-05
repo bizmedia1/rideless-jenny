@@ -4380,5 +4380,17 @@
     "paymentId": "rc_1796466186716_fef6ca94258d227b",
     "createdAt": "2026-12-05T10:26:56.543Z",
     "activatedAt": "2026-12-05T10:26:56.543Z"
+  },
+  {
+    "id": "RC-USER-F2E3A75461C8A28C",
+    "fullName": "Osita makuochukwu Maria fustina",
+    "name": "Osita makuochukwu Maria fustina",
+    "email": "makuochukwuosita@gmail.com",
+    "phone": "08141932168",
+    "passwordHash": "95a14f9503bd619099b0aabdf3e8d0b504b76d954bb35b162b2bf345f17e444c",
+    "status": "active",
+    "paymentId": "rc_1796467168647_b17296c5c40e0a8f",
+    "createdAt": "2026-12-05T10:40:59.860Z",
+    "activatedAt": "2026-12-05T10:40:59.860Z"
   }
 ]
