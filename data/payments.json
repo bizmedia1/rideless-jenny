@@ -50139,5 +50139,26 @@
     "processedAt": "2026-12-05T09:21:32.261Z",
     "activationExpiresAt": "2026-12-05T09:46:38.000Z",
     "approvalSource": "movantra_checkout_status"
+  },
+  {
+    "id": "rc_1796462530888_f5f04be1837fe805",
+    "reference": "MVTPGC202612051022118eba24b7",
+    "customerName": "Mercy",
+    "email": "chijiokechinonso32@gmail.com",
+    "phone": "07015058601",
+    "passwordHash": "d7079085fa02adfb034b3a765ffa7c02829368adb6c7597da500e0b44168cc71",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "checkout",
+    "provider": "movantra",
+    "accountNumber": "0944835229",
+    "accountName": "LAJ BEST CONCEPT",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "a52c7d2349ae8aab878e758f66f59ecd7fa799a7c123c0150c04146615d24e07",
+    "activation": true,
+    "createdAt": "2026-12-05T09:22:12.198Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-05T09:52:11.000Z"
   }
 ]
