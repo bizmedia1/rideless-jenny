@@ -50768,5 +50768,26 @@
     "createdAt": "2026-12-05T13:26:42.312Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-05T13:56:41.000Z"
+  },
+  {
+    "id": "rc_1796477845260_1e813358ccea1731",
+    "reference": "MVTPGC20261205143725d90bb699",
+    "customerName": "Idara Aniefiok",
+    "email": "idaraeffiong56@gmail.com",
+    "phone": "09116508812",
+    "passwordHash": "0149b13a716f2440e1200dbca8b77b5c951206cdf0aa4ee0fdc0590143408093",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "checkout",
+    "provider": "movantra",
+    "accountNumber": "2905302775",
+    "accountName": "LAJ BEST CONCEPT",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "3125147356f26c7c53efb3d0bc6e6b3ef738aa81bfa62eb3042c3742c37492b6",
+    "activation": true,
+    "createdAt": "2026-12-05T13:37:26.491Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-05T14:07:26.000Z"
   }
 ]
