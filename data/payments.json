@@ -51909,5 +51909,26 @@
     "createdAt": "2026-12-05T19:49:05.011Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-05T20:19:04.000Z"
+  },
+  {
+    "id": "rc_1796500262167_73e46925568ff8b8",
+    "reference": "MVTPGC202612052051028f0e7b29",
+    "customerName": "Usifo blanch",
+    "email": "usifoblanchs@gmail.com",
+    "phone": "07026476515",
+    "passwordHash": "ae5005dccd7377a2a091a4b90eaf95fc74f4a7658440487af717f8492439e25d",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "checkout",
+    "provider": "movantra",
+    "accountNumber": "1570814893",
+    "accountName": "LAJ BEST CONCEPT",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "88981e8d05fff4ae4f596ed45abd2ac2b0394c658e6693d36a84f19027617b5c",
+    "activation": true,
+    "createdAt": "2026-12-05T19:51:03.219Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-05T20:21:02.000Z"
   }
 ]
