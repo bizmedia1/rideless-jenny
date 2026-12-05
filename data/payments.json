@@ -50980,5 +50980,26 @@
     "createdAt": "2026-12-05T14:08:38.627Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-05T14:38:38.000Z"
+  },
+  {
+    "id": "rc_1796481717305_0f14fc694f2faf31",
+    "reference": "MVTPGC2026120515415708692653",
+    "customerName": "Comfort Izuka",
+    "email": "izukacomfort08@gmail.com",
+    "phone": "07063987044",
+    "passwordHash": "5ee8ad93a809fea9691eb77bf6a097c85efcb3ec693917d30576682fa194dae5",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "checkout",
+    "provider": "movantra",
+    "accountNumber": "3082261916",
+    "accountName": "LAJ BEST CONCEPT",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "8cc63d552dd8f9c69cd5b893582904da8aa484b6b2d8b078f7a38fd5d7b03f78",
+    "activation": true,
+    "createdAt": "2026-12-05T14:41:58.583Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-05T15:11:58.000Z"
   }
 ]
