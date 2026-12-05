@@ -44717,12 +44717,13 @@
     "accountNumber": "1054984753",
     "accountName": "LAJ BEST CONCEPT",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "e1a7dcefa934bcc3d6b51bd98a59d9d08655b5e58e46404a314eeb9c24958a69",
     "activation": true,
     "createdAt": "2026-12-04T18:14:10.784Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-04T18:44:10.000Z"
+    "activationExpiresAt": "2026-12-04T18:44:10.000Z",
+    "supersededAt": "2026-12-05T10:39:29.779Z"
   },
   {
     "id": "rc_1796408117408_03e61eb89f79ed74",
@@ -50442,5 +50443,26 @@
     "createdAt": "2026-12-05T10:37:11.193Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-05T11:07:10.000Z"
+  },
+  {
+    "id": "rc_1796467168647_b17296c5c40e0a8f",
+    "reference": "MVTPGC2026120511392886b2b4ec",
+    "customerName": "Osita makuochukwu Maria fustina",
+    "email": "makuochukwuosita@gmail.com",
+    "phone": "08141932168",
+    "passwordHash": "95a14f9503bd619099b0aabdf3e8d0b504b76d954bb35b162b2bf345f17e444c",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "checkout",
+    "provider": "movantra",
+    "accountNumber": "0135129720",
+    "accountName": "LAJ BEST CONCEPT",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "848ae7a9d04c46ca578fe631000d511e7c749290d9532c5790cc5b28595bea7b",
+    "activation": true,
+    "createdAt": "2026-12-05T10:39:29.779Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-05T11:09:29.000Z"
   }
 ]
