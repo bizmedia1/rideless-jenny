@@ -50204,5 +50204,26 @@
     "createdAt": "2026-12-05T09:31:31.957Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-05T10:01:31.000Z"
+  },
+  {
+    "id": "rc_1796463128542_de2b28d9f19dfe52",
+    "reference": "MVTPGC20261205103208583343d4",
+    "customerName": "Rejoice Odimba",
+    "email": "odimbarejoice71@gmail.com",
+    "phone": "2347043979654",
+    "passwordHash": "89f3e17447dcd7ef98607a18c9ae427119b9d50003c197bc1289e28e1def2968",
+    "amount": 5200,
+    "amountKobo": 520000,
+    "method": "checkout",
+    "provider": "movantra",
+    "accountNumber": "3103099791",
+    "accountName": "LAJ BEST CONCEPT",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "40b00e856cec0f3ce4c3b8347bd71a1296ea2937e8d6977974bd8f3b5e8e6e59",
+    "activation": true,
+    "createdAt": "2026-12-05T09:32:09.613Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-05T10:02:09.000Z"
   }
 ]
