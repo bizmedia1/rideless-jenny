@@ -49894,12 +49894,13 @@
     "accountNumber": "2785973542",
     "accountName": "LAJ BEST CONCEPT",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "47b77f9d459169703ec4a9d0188e5e4366ada86c91ead53d14939c0b918816fd",
     "activation": true,
     "createdAt": "2026-12-05T09:07:11.603Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-05T09:37:11.000Z"
+    "activationExpiresAt": "2026-12-05T09:37:11.000Z",
+    "supersededAt": "2026-12-05T09:08:00.359Z"
   },
   {
     "id": "rc_1796461635321_f8eadc4737b1b4b4",
@@ -49943,5 +49944,26 @@
     "createdAt": "2026-12-05T09:07:40.829Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-05T09:37:40.000Z"
+  },
+  {
+    "id": "rc_1796461679200_846bb7476dc1d13d",
+    "reference": "MVTPGC20261205100759a46ac806",
+    "customerName": "Legit queen",
+    "email": "legitqueencynthia@gmail.com",
+    "phone": "07039349978",
+    "passwordHash": "e48d9183a44196959de18af732eb165ffa12ad2d6956064266c552a250bd112b",
+    "amount": 5200,
+    "amountKobo": 520000,
+    "method": "checkout",
+    "provider": "movantra",
+    "accountNumber": "0332461922",
+    "accountName": "LAJ BEST CONCEPT",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "742e322a0bbbb57ca2536a5380a0d8b337b7d9726c69a70a174f04c872e40e7e",
+    "activation": true,
+    "createdAt": "2026-12-05T09:08:00.359Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-05T09:38:00.000Z"
   }
 ]
