@@ -50125,7 +50125,6 @@
     "customerName": "Gojo satori",
     "email": "gojosatori333522@gmail.com",
     "phone": "07071094373",
-    "passwordHash": "5e2aa9a13f837de5d5a9e1f418e2eac68ef61f8a7f12222612a5c4ed19ec0101",
     "amount": 3700,
     "amountKobo": 370000,
     "method": "checkout",
@@ -50133,11 +50132,12 @@
     "accountNumber": "2412629297",
     "accountName": "LAJ BEST CONCEPT",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "approved",
     "statusTokenHash": "0cb3e1a350fedb527349c53b4144ce3667876bdf273bb13c3b7524841df5d5fb",
     "activation": true,
     "createdAt": "2026-12-05T09:16:38.807Z",
-    "processedAt": null,
-    "activationExpiresAt": "2026-12-05T09:46:38.000Z"
+    "processedAt": "2026-12-05T09:21:32.261Z",
+    "activationExpiresAt": "2026-12-05T09:46:38.000Z",
+    "approvalSource": "movantra_checkout_status"
   }
 ]
