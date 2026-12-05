@@ -49798,7 +49798,6 @@
     "customerName": "Golden Onyekwere",
     "email": "goldenonyekwere71@gmail.com",
     "phone": "09046273929",
-    "passwordHash": "ac00cc6279986d4dfb49fe0185df2c4ff3afc24d1ddce9ff3d18e32e85fd6023",
     "amount": 3700,
     "amountKobo": 370000,
     "method": "checkout",
@@ -49806,11 +49805,12 @@
     "accountNumber": "0129640411",
     "accountName": "LAJ BEST CONCEPT",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "approved",
     "statusTokenHash": "ed73f07d1d72c291249715de26500ad15c4aaeac27e2ee8769a6be13915ce7da",
     "activation": true,
     "createdAt": "2026-12-05T08:55:01.244Z",
-    "processedAt": null,
-    "activationExpiresAt": "2026-12-05T09:25:00.000Z"
+    "processedAt": "2026-12-05T08:59:27.866Z",
+    "activationExpiresAt": "2026-12-05T09:25:00.000Z",
+    "approvalSource": "movantra_checkout_status"
   }
 ]
