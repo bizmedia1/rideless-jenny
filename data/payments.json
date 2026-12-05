@@ -49670,7 +49670,6 @@
     "customerName": "Chibundu emmanuel",
     "email": "chijindup48@gmail.com",
     "phone": "09043214336",
-    "passwordHash": "2ee7db90e0d9ef1d116d93b3a9f0e84e3be8e37d99ddb157516802802ff694bf",
     "amount": 3700,
     "amountKobo": 370000,
     "method": "checkout",
@@ -49678,11 +49677,12 @@
     "accountNumber": "0165663935",
     "accountName": "LAJ BEST CONCEPT",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "approved",
     "statusTokenHash": "32b738d3546812f0408addb69aea5da6370b5c68261edff2631a1e409ea19853",
     "activation": true,
     "createdAt": "2026-12-05T08:07:22.801Z",
-    "processedAt": null,
-    "activationExpiresAt": "2026-12-05T08:37:22.000Z"
+    "processedAt": "2026-12-05T08:10:14.182Z",
+    "activationExpiresAt": "2026-12-05T08:37:22.000Z",
+    "approvalSource": "movantra_checkout_status"
   }
 ]
