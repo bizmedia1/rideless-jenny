@@ -51959,7 +51959,6 @@
     "customerName": "Sherifat Manman",
     "email": "wizzyruth04@gmail.com",
     "phone": "09033252565",
-    "passwordHash": "c3f02f10470df502bc6630a6f09dabf907f80c768199cbfe901eb67a115132da",
     "amount": 3700,
     "amountKobo": 370000,
     "method": "checkout",
@@ -51967,11 +51966,12 @@
     "accountNumber": "0788673722",
     "accountName": "LAJ BEST CONCEPT",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "approved",
     "statusTokenHash": "d88c69fa74dde5aaf90252142881a2e1a0d3d09803ee796cc27f218ea9f173d0",
     "activation": true,
     "createdAt": "2026-12-05T21:18:45.687Z",
-    "processedAt": null,
-    "activationExpiresAt": "2026-12-05T21:48:45.000Z"
+    "processedAt": "2026-12-05T21:19:59.504Z",
+    "activationExpiresAt": "2026-12-05T21:48:45.000Z",
+    "approvalSource": "movantra_checkout_status"
   }
 ]
