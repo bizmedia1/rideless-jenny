@@ -49107,7 +49107,6 @@
     "customerName": "Prince Caleb Chukwuemeka",
     "email": "princecalebchukwuemeka@gmail.com",
     "phone": "2348055491612",
-    "passwordHash": "6e27574cac2794e46ef1ba6feb4e11beab11559b29230bd4be9ddf642c27ac10",
     "amount": 3700,
     "amountKobo": 370000,
     "method": "checkout",
@@ -49115,11 +49114,12 @@
     "accountNumber": "3585853962",
     "accountName": "LAJ BEST CONCEPT",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "approved",
     "statusTokenHash": "9e25a3f3124db1ce518af7807938e1c264502b4a6f78f7817ca5372cfc9253c8",
     "activation": true,
     "createdAt": "2026-12-05T06:10:04.417Z",
-    "processedAt": null,
-    "activationExpiresAt": "2026-12-05T06:40:03.000Z"
+    "processedAt": "2026-12-05T06:11:38.811Z",
+    "activationExpiresAt": "2026-12-05T06:40:03.000Z",
+    "approvalSource": "movantra_checkout_status"
   }
 ]
