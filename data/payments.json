@@ -50012,12 +50012,13 @@
     "accountNumber": "2460618768",
     "accountName": "LAJ BEST CONCEPT",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "8742b3b85bbf9781f8bab523fc01eb3a8d7f9300df204dca2853983fcafa6727",
     "activation": true,
     "createdAt": "2026-12-05T09:11:03.278Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-05T09:41:02.000Z"
+    "activationExpiresAt": "2026-12-05T09:41:02.000Z",
+    "supersededAt": "2026-12-05T11:20:17.650Z"
   },
   {
     "id": "rc_1796461918296_a18c1a50c06cf220",
@@ -50616,5 +50617,26 @@
     "createdAt": "2026-12-05T11:14:53.716Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-05T11:44:53.000Z"
+  },
+  {
+    "id": "rc_1796469616552_5327709e7db05307",
+    "reference": "MVTPGC20261205122016fd6fb38d",
+    "customerName": "SULEIMAN ENJO-OJO AISHAT",
+    "email": "aishatsuleiman114@gmail.com",
+    "phone": "09166780477",
+    "passwordHash": "30be2df136a39dce26d4bc2c6065f4b5d2b9e5e3d2da672b2cc5bda534e27a41",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "checkout",
+    "provider": "movantra",
+    "accountNumber": "1592269556",
+    "accountName": "LAJ BEST CONCEPT",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "eb1ff461e478c9945a422df8d3c199cf540a67d32d51b2283d8244327bd2f2e1",
+    "activation": true,
+    "createdAt": "2026-12-05T11:20:17.650Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-05T11:50:17.000Z"
   }
 ]
