@@ -4344,5 +4344,17 @@
     "paymentId": "rc_1796458041400_cfcac7e958c86d03",
     "createdAt": "2026-12-05T08:10:12.908Z",
     "activatedAt": "2026-12-05T08:10:12.908Z"
+  },
+  {
+    "id": "RC-USER-4E4F49F234FC1932",
+    "fullName": "Golden Onyekwere",
+    "name": "Golden Onyekwere",
+    "email": "goldenonyekwere71@gmail.com",
+    "phone": "09046273929",
+    "passwordHash": "ac00cc6279986d4dfb49fe0185df2c4ff3afc24d1ddce9ff3d18e32e85fd6023",
+    "status": "active",
+    "paymentId": "rc_1796460898896_a59f13aef3cd3c45",
+    "createdAt": "2026-12-05T08:59:26.353Z",
+    "activatedAt": "2026-12-05T08:59:26.354Z"
   }
 ]
