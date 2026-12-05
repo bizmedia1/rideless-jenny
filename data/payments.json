@@ -48978,7 +48978,6 @@
     "customerName": "Frank Uchenna",
     "email": "uchefranklinelvis@gmail.com",
     "phone": "07061090215",
-    "passwordHash": "4eda105b47c32608b5ecbb46a201541004b07d321008a52969ed26cea161bbff",
     "amount": 5200,
     "amountKobo": 520000,
     "method": "checkout",
@@ -48986,11 +48985,12 @@
     "accountNumber": "3706804404",
     "accountName": "LAJ BEST CONCEPT",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "approved",
     "statusTokenHash": "ed9243fa2f51615a04f710188e6a5daeaaca7a73ab2bebad4ebe69b99f50a343",
     "activation": true,
     "createdAt": "2026-12-05T02:24:17.400Z",
-    "processedAt": null,
-    "activationExpiresAt": "2026-12-05T02:54:17.000Z"
+    "processedAt": "2026-12-05T02:25:25.146Z",
+    "activationExpiresAt": "2026-12-05T02:54:17.000Z",
+    "approvalSource": "movantra_checkout_status"
   }
 ]
