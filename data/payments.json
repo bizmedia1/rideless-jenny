@@ -51385,12 +51385,13 @@
     "accountNumber": "2125553450",
     "accountName": "LAJ BEST CONCEPT",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "a2edf8a8e024a42583663768ea7ae40970ccd25102dc2c56d52448a3085ea580",
     "activation": true,
     "createdAt": "2026-12-05T16:31:49.929Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-05T17:01:49.000Z"
+    "activationExpiresAt": "2026-12-05T17:01:49.000Z",
+    "supersededAt": "2026-12-05T16:47:42.815Z"
   },
   {
     "id": "rc_1796488897219_a4a86f07f1798009",
@@ -51434,5 +51435,26 @@
     "createdAt": "2026-12-05T16:43:38.048Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-05T17:13:37.000Z"
+  },
+  {
+    "id": "rc_1796489261562_687f716c5a7ea0f6",
+    "reference": "MVTPGC20261205174741f2e4e221",
+    "customerName": "Erhirhie Helen oke",
+    "email": "46546@gmail.com",
+    "phone": "09031970420",
+    "passwordHash": "6940140c7ed4625e63c1782dba7a5dd01420441343de3a54f11475c86dc38f55",
+    "amount": 5200,
+    "amountKobo": 520000,
+    "method": "checkout",
+    "provider": "movantra",
+    "accountNumber": "1453300529",
+    "accountName": "LAJ BEST CONCEPT",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "1b360592d4639eaa0ae477ea2d6f11007e379d2696618637d6b25fddece480b2",
+    "activation": true,
+    "createdAt": "2026-12-05T16:47:42.815Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-05T17:17:42.000Z"
   }
 ]
