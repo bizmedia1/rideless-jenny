@@ -42893,12 +42893,13 @@
     "accountNumber": "1356721881",
     "accountName": "LAJ BEST CONCEPT",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "6f7c14b0f76af011b871aa76acef31a2d5fcc1d994b9ebbd6d1a01e4e52a7cd1",
     "activation": true,
     "createdAt": "2026-12-04T16:43:09.184Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-04T17:13:08.000Z"
+    "activationExpiresAt": "2026-12-04T17:13:08.000Z",
+    "supersededAt": "2026-12-05T12:02:35.401Z"
   },
   {
     "id": "rc_1796402625655_abefaf9f5fef5389",
@@ -50660,5 +50661,26 @@
     "createdAt": "2026-12-05T11:29:23.720Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-05T11:59:23.000Z"
+  },
+  {
+    "id": "rc_1796472154118_587d83ebe236bbee",
+    "reference": "MVTPGC202612051302344272a54d",
+    "customerName": "Michael RlTA OLUCHI",
+    "email": "oluchimnkwegu@gmail.com",
+    "phone": "09161723935",
+    "passwordHash": "7787c41a0d414b2dce3be949055a292c1d713aacde32355b067c912bbf659e70",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "checkout",
+    "provider": "movantra",
+    "accountNumber": "1261006103",
+    "accountName": "LAJ BEST CONCEPT",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "a52552edbd123bb809828b4f8389b93b915ccebf7ce32ec97c20a6c5b3c086cc",
+    "activation": true,
+    "createdAt": "2026-12-05T12:02:35.401Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-05T12:32:34.000Z"
   }
 ]
