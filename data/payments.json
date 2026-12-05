@@ -36154,12 +36154,13 @@
     "method": "paga",
     "provider": "movantra",
     "reference": "rc_1796220148727_f1d8163269",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "7ab774c75fa1b2a5c1d97233738e62425b46e612aa26c42ab0cf1b5f7a890d6b",
     "activation": true,
     "createdAt": "2026-12-02T14:02:29.848Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-02T14:52:29.848Z"
+    "activationExpiresAt": "2026-12-02T14:52:29.848Z",
+    "supersededAt": "2026-12-05T10:33:37.640Z"
   },
   {
     "id": "PAY-RIDELESSCHAT-5DD3ED8460F5D9CC",
@@ -50398,5 +50399,26 @@
     "processedAt": "2026-12-05T10:26:57.704Z",
     "activationExpiresAt": "2026-12-05T10:53:07.000Z",
     "approvalSource": "movantra_checkout_status"
+  },
+  {
+    "id": "rc_1796466816321_40e47bb6c7f66402",
+    "reference": "MVTPGC202612051133362a1bc12e",
+    "customerName": "Chinaza Isaac",
+    "email": "isaacchinazachinaza@gmail.com",
+    "phone": "08108640826",
+    "passwordHash": "3958aa9b57bd4b72cc6d8cac4c78873b55939ec108319b7e21cf4f3beba159e1",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "checkout",
+    "provider": "movantra",
+    "accountNumber": "2446389464",
+    "accountName": "LAJ BEST CONCEPT",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "3657c6f6fbff38001c2c04329e524274c81c098ab6f5fd463f189d5ef90d4df3",
+    "activation": true,
+    "createdAt": "2026-12-05T10:33:37.640Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-05T11:03:37.000Z"
   }
 ]
