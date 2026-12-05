@@ -38287,12 +38287,13 @@
     "method": "paga",
     "provider": "movantra",
     "reference": "rc_1796237917843_b9cda80476",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "ca19f1216436faea1c004df2d6391df18d8f6bebbfafb882fa01dd8a128d1988",
     "activation": true,
     "createdAt": "2026-12-02T18:58:39.266Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-02T19:48:39.266Z"
+    "activationExpiresAt": "2026-12-02T19:48:39.266Z",
+    "supersededAt": "2026-12-05T18:48:52.666Z"
   },
   {
     "id": "PAY-RIDELESSCHAT-97B6575592DD5BCB",
@@ -51716,5 +51717,26 @@
     "createdAt": "2026-12-05T18:45:41.690Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-05T19:15:41.000Z"
+  },
+  {
+    "id": "rc_1796496531389_745bf50d84d88d5f",
+    "reference": "MVTPGC2026120519485175ef3b53",
+    "customerName": "Emmanuel chinemerem Uzoezie",
+    "email": "uzoezieemmanuel293@gmail.com",
+    "phone": "07089259035",
+    "passwordHash": "eda26110442f102d1e9dbd8a354107a0becc6daafa9dce3cc08aa4f089d270f2",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "checkout",
+    "provider": "movantra",
+    "accountNumber": "1623248130",
+    "accountName": "LAJ BEST CONCEPT",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "7f372756c20ae1f03bf8aa61628cfa169e0f9c88603ea3a0d453616514f7af03",
+    "activation": true,
+    "createdAt": "2026-12-05T18:48:52.666Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-05T19:18:52.000Z"
   }
 ]
