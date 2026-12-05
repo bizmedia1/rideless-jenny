@@ -51796,11 +51796,33 @@
     "accountNumber": "2631729891",
     "accountName": "LAJ BEST CONCEPT",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "0befa0c7214588e5e26a51e3f3c0cbc9f7dc75c5838efbed4ecb52177fd5167d",
     "activation": true,
     "createdAt": "2026-12-05T19:14:44.659Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-05T19:44:44.000Z"
+    "activationExpiresAt": "2026-12-05T19:44:44.000Z",
+    "supersededAt": "2026-12-05T19:15:13.166Z"
+  },
+  {
+    "id": "rc_1796498111990_c610ba2c2eee0bb5",
+    "reference": "MVTPGC202612052015124f5847a4",
+    "customerName": "Nwankwoala silver Ugochi",
+    "email": "silvernwankwoala@gmail.com",
+    "phone": "09067384690",
+    "passwordHash": "20ff1dabd7fbd933130358f4018b75b6f4a711dcf7c239f25824d28ea3a09dfb",
+    "amount": 5200,
+    "amountKobo": 520000,
+    "method": "checkout",
+    "provider": "movantra",
+    "accountNumber": "3273943968",
+    "accountName": "LAJ BEST CONCEPT",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "e90d66f6a97620d91eaaa3e358973c74b948d1f70a2780eb41ed0c4c8ef14267",
+    "activation": true,
+    "createdAt": "2026-12-05T19:15:13.166Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-05T19:45:12.000Z"
   }
 ]
