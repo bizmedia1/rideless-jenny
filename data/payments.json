@@ -43212,12 +43212,13 @@
     "accountNumber": "1152548853",
     "accountName": "LAJ BEST CONCEPT",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "0bc81b86afed31886ac2e2cbd955f4abae2ea832f24a2af1c59a608fa2864c27",
     "activation": true,
     "createdAt": "2026-12-04T17:01:07.561Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-04T17:31:07.000Z"
+    "activationExpiresAt": "2026-12-04T17:31:07.000Z",
+    "supersededAt": "2026-12-05T07:40:05.723Z"
   },
   {
     "id": "rc_1796403676036_494589ad12b23338",
@@ -49469,5 +49470,26 @@
     "createdAt": "2026-12-05T07:25:12.725Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-05T07:55:12.000Z"
+  },
+  {
+    "id": "rc_1796456404242_9a2b54da388d86f9",
+    "reference": "MVTPGC20261205084004a218b6b5",
+    "customerName": "Moses blessed",
+    "email": "mosesblessedbillions2@gmail.com",
+    "phone": "09133815157",
+    "passwordHash": "d77b03ca57e21d5c3ea28872e8adb5b938d5d5973683a8e011979736c882997d",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "checkout",
+    "provider": "movantra",
+    "accountNumber": "1286730171",
+    "accountName": "LAJ BEST CONCEPT",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "fe86b5d9703f8b06168d144d04b85e9dc2e2d8da0b8d2bc75fccfa65fb72bf28",
+    "activation": true,
+    "createdAt": "2026-12-05T07:40:05.723Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-05T08:10:05.000Z"
   }
 ]
