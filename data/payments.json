@@ -31922,12 +31922,13 @@
     "method": "paga",
     "provider": "movantra",
     "reference": "rc_1796129145239_a7f1544062",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "9b5ba6feccccedd2573c571915e3f81adb43b38035852634cc46f55b49e96296",
     "activation": true,
     "createdAt": "2026-12-01T12:45:46.527Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-01T13:35:46.526Z"
+    "activationExpiresAt": "2026-12-01T13:35:46.526Z",
+    "supersededAt": "2026-12-05T06:10:04.417Z"
   },
   {
     "id": "PAY-RIDELESSCHAT-10283F5C5FA57B7B",
@@ -49099,5 +49100,26 @@
     "createdAt": "2026-12-05T05:55:21.510Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-05T06:25:21.000Z"
+  },
+  {
+    "id": "rc_1796451002762_ad5b1ea998e60663",
+    "reference": "MVTPGC20261205071003e25d3c1d",
+    "customerName": "Prince Caleb Chukwuemeka",
+    "email": "princecalebchukwuemeka@gmail.com",
+    "phone": "2348055491612",
+    "passwordHash": "6e27574cac2794e46ef1ba6feb4e11beab11559b29230bd4be9ddf642c27ac10",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "checkout",
+    "provider": "movantra",
+    "accountNumber": "3585853962",
+    "accountName": "LAJ BEST CONCEPT",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "9e25a3f3124db1ce518af7807938e1c264502b4a6f78f7817ca5372cfc9253c8",
+    "activation": true,
+    "createdAt": "2026-12-05T06:10:04.417Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-05T06:40:03.000Z"
   }
 ]
