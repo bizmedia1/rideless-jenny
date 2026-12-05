@@ -42807,12 +42807,13 @@
     "accountNumber": "3131774219",
     "accountName": "LAJ BEST CONCEPT",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "ac4021a24dfca8b59f090260eb1f1c7e8553872278448f32335c839425525634",
     "activation": true,
     "createdAt": "2026-12-04T16:39:33.755Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-04T17:09:33.000Z"
+    "activationExpiresAt": "2026-12-04T17:09:33.000Z",
+    "supersededAt": "2026-12-05T17:29:58.675Z"
   },
   {
     "id": "rc_1796402394949_2150e38b11b98ac5",
@@ -51564,5 +51565,26 @@
     "createdAt": "2026-12-05T17:12:41.768Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-05T17:42:41.000Z"
+  },
+  {
+    "id": "rc_1796491797253_969447b60efe4a2c",
+    "reference": "MVTPGC20261205182957527eefd9",
+    "customerName": "Favour Daniel",
+    "email": "favoucute@gmail.com",
+    "phone": "07087589840",
+    "passwordHash": "475ae123d59a56d0031b1df22ac8cf42441715c7dad8604ad86c99f9e25ca3e7",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "checkout",
+    "provider": "movantra",
+    "accountNumber": "0281039700",
+    "accountName": "LAJ BEST CONCEPT",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "292764e93c03a09407360ea5102b565f9b6bcbe32805aaa20b0966ae793781a0",
+    "activation": true,
+    "createdAt": "2026-12-05T17:29:58.675Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-05T17:59:58.000Z"
   }
 ]
