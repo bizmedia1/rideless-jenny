@@ -4296,5 +4296,17 @@
     "paymentId": "rc_1796420378694_93cecc8ae0ff7330",
     "createdAt": "2026-12-04T21:41:35.088Z",
     "activatedAt": "2026-12-04T21:41:35.088Z"
+  },
+  {
+    "id": "RC-USER-D6B394F59EA36A97",
+    "fullName": "Frank Uchenna",
+    "name": "Frank Uchenna",
+    "email": "uchefranklinelvis@gmail.com",
+    "phone": "07061090215",
+    "passwordHash": "4eda105b47c32608b5ecbb46a201541004b07d321008a52969ed26cea161bbff",
+    "status": "active",
+    "paymentId": "rc_1796437456040_29b158ec7bd9766c",
+    "createdAt": "2026-12-05T02:25:23.981Z",
+    "activatedAt": "2026-12-05T02:25:23.981Z"
   }
 ]
