@@ -49684,5 +49684,26 @@
     "processedAt": "2026-12-05T08:10:14.182Z",
     "activationExpiresAt": "2026-12-05T08:37:22.000Z",
     "approvalSource": "movantra_checkout_status"
+  },
+  {
+    "id": "rc_1796459946985_f85b3e65c7407789",
+    "reference": "MVTPGC20261205093907ca858891",
+    "customerName": "Blessing Odeh",
+    "email": "odehblessing752@gmail.com",
+    "phone": "2349161719107",
+    "passwordHash": "d64a6dfcc34821ba35fbba1afd31fdd9563d30c9aba7080db05bc2f595ea45a8",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "checkout",
+    "provider": "movantra",
+    "accountNumber": "3090602143",
+    "accountName": "LAJ BEST CONCEPT",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "0e9a6946eb86f89bef9fede3e1c9a877c8c6e87eed3573543237b88e4b44b44f",
+    "activation": true,
+    "createdAt": "2026-12-05T08:39:08.134Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-05T09:09:07.000Z"
   }
 ]
