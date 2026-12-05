@@ -4332,5 +4332,17 @@
     "paymentId": "rc_1796455173070_0309f2662338df8e",
     "createdAt": "2026-12-05T07:21:01.894Z",
     "activatedAt": "2026-12-05T07:21:01.894Z"
+  },
+  {
+    "id": "RC-USER-2EE015E290E88F18",
+    "fullName": "Chibundu emmanuel",
+    "name": "Chibundu emmanuel",
+    "email": "chijindup48@gmail.com",
+    "phone": "09043214336",
+    "passwordHash": "2ee7db90e0d9ef1d116d93b3a9f0e84e3be8e37d99ddb157516802802ff694bf",
+    "status": "active",
+    "paymentId": "rc_1796458041400_cfcac7e958c86d03",
+    "createdAt": "2026-12-05T08:10:12.908Z",
+    "activatedAt": "2026-12-05T08:10:12.908Z"
   }
 ]
