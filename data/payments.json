@@ -49411,7 +49411,6 @@
     "customerName": "Williams Itunu",
     "email": "williamsitunu81@gmail.com",
     "phone": "09067090042",
-    "passwordHash": "9040b8438bd512b9ca682680b5f74e860f1c86e207680f387ccdff40e2be65cf",
     "amount": 3700,
     "amountKobo": 370000,
     "method": "checkout",
@@ -49419,11 +49418,12 @@
     "accountNumber": "2295287854",
     "accountName": "LAJ BEST CONCEPT",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "approved",
     "statusTokenHash": "77cc4ea65372661aa256d4adebc8d594962a797b8644e121f735a0692ee9b112",
     "activation": true,
     "createdAt": "2026-12-05T07:19:34.107Z",
-    "processedAt": null,
-    "activationExpiresAt": "2026-12-05T07:49:33.000Z"
+    "processedAt": "2026-12-05T07:21:03.011Z",
+    "activationExpiresAt": "2026-12-05T07:49:33.000Z",
+    "approvalSource": "movantra_checkout_status"
   }
 ]
