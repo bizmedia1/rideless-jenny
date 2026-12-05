@@ -4308,5 +4308,17 @@
     "paymentId": "rc_1796437456040_29b158ec7bd9766c",
     "createdAt": "2026-12-05T02:25:23.981Z",
     "activatedAt": "2026-12-05T02:25:23.981Z"
+  },
+  {
+    "id": "RC-USER-E78517A9308F20C7",
+    "fullName": "Prince Caleb Chukwuemeka",
+    "name": "Prince Caleb Chukwuemeka",
+    "email": "princecalebchukwuemeka@gmail.com",
+    "phone": "2348055491612",
+    "passwordHash": "6e27574cac2794e46ef1ba6feb4e11beab11559b29230bd4be9ddf642c27ac10",
+    "status": "active",
+    "paymentId": "rc_1796451002762_ad5b1ea998e60663",
+    "createdAt": "2026-12-05T06:11:37.728Z",
+    "activatedAt": "2026-12-05T06:11:37.728Z"
   }
 ]
