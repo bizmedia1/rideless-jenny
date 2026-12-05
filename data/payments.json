@@ -49880,12 +49880,13 @@
     "accountNumber": "2971574232",
     "accountName": "LAJ BEST CONCEPT",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "d04a1dfe7be3917c7b331142d9b56889554064d820c0e64f83e389cbabfddf0e",
     "activation": true,
     "createdAt": "2026-12-05T09:05:20.557Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-05T09:35:20.000Z"
+    "activationExpiresAt": "2026-12-05T09:35:20.000Z",
+    "supersededAt": "2026-12-05T10:57:25.913Z"
   },
   {
     "id": "rc_1796461630387_83afa5ad7f9c6a48",
@@ -50550,5 +50551,26 @@
     "createdAt": "2026-12-05T10:56:12.108Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-05T11:26:11.000Z"
+  },
+  {
+    "id": "rc_1796468244869_71a3def65954d3c2",
+    "reference": "MVTPGC20261205115724487b4e3f",
+    "customerName": "Nweke oluchi Deborah",
+    "email": "nwekechinyere780@gmail.com",
+    "phone": "07044790030",
+    "passwordHash": "a746650d8ba8bc30f6ba50273ac3851f4869ae9c260b923bd5612e518df361cb",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "checkout",
+    "provider": "movantra",
+    "accountNumber": "2368817241",
+    "accountName": "LAJ BEST CONCEPT",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "97a1410f9e43a9457f568a1d0c39fa96b4e5884353a6ff8c09ce570a4ab6af47",
+    "activation": true,
+    "createdAt": "2026-12-05T10:57:25.913Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-05T11:27:25.000Z"
   }
 ]
