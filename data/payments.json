@@ -53289,5 +53289,26 @@
     "createdAt": "2026-12-06T14:24:04.765Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-06T14:54:04.000Z"
+  },
+  {
+    "id": "rc_1796567327012_8997eaba1ca54477",
+    "reference": "MVTPGC20261206152847771476f4",
+    "customerName": "Fortune   jonah",
+    "email": "ubongfortune4@gmail.com",
+    "phone": "07048448688",
+    "passwordHash": "24b63dfcb79391074c0601b944e0db755d9d4ddaae86109fa12eac236fa37e31",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "checkout",
+    "provider": "movantra",
+    "accountNumber": "0377215197",
+    "accountName": "LAJ BEST CONCEPT",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "2aaaaae8f4e9d5e3b30bd13f52f6b1986ba4203b6ef5fb7ab47e13fa239bd6b9",
+    "activation": true,
+    "createdAt": "2026-12-06T14:28:48.173Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-06T14:58:47.000Z"
   }
 ]
