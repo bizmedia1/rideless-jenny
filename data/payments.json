@@ -32550,12 +32550,13 @@
     "method": "paga",
     "provider": "movantra",
     "reference": "rc_1796156078528_33ac369f82",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "6a3b198865365babf851613b62c2f2c257aae55b302416ee029ad209dc759c76",
     "activation": true,
     "createdAt": "2026-12-01T20:14:39.997Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-01T21:04:39.996Z"
+    "activationExpiresAt": "2026-12-01T21:04:39.996Z",
+    "supersededAt": "2026-12-06T07:55:08.974Z"
   },
   {
     "id": "PAY-RIDELESSCHAT-024580E80E5613DF",
@@ -52316,5 +52317,26 @@
     "createdAt": "2026-12-06T06:52:19.055Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-06T07:22:18.000Z"
+  },
+  {
+    "id": "rc_1796543707682_20e1532a47318fa9",
+    "reference": "MVTPGC2026120608550716a8b731",
+    "customerName": "Ezetu patience ebimoboere",
+    "email": "ezetupatience@gmail.com",
+    "phone": "07077295984",
+    "passwordHash": "1f2d2cf7bc6589203612b73223c0c9f9e37e252edd9a9d113c46ad3509e30c01",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "checkout",
+    "provider": "movantra",
+    "accountNumber": "2766997107",
+    "accountName": "LAJ BEST CONCEPT",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "86b1ea5364cb14491a9bc56b630bfab56e85ee0e6e3d2b5a6b1ba689ec4ff55c",
+    "activation": true,
+    "createdAt": "2026-12-06T07:55:08.974Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-06T08:25:08.000Z"
   }
 ]
