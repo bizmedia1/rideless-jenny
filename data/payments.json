@@ -53736,12 +53736,13 @@
     "accountNumber": "0578151001",
     "accountName": "LAJ BEST CONCEPT",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "a6f962dd70736093b2d35caa6a12ee1f87df5678610e38fb427024950cf5e5e0",
     "activation": true,
     "createdAt": "2026-12-06T15:30:25.073Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-06T16:00:24.000Z"
+    "activationExpiresAt": "2026-12-06T16:00:24.000Z",
+    "supersededAt": "2026-12-06T15:39:40.596Z"
   },
   {
     "id": "rc_1796571206825_5268e3eba0684cda",
@@ -53763,5 +53764,26 @@
     "createdAt": "2026-12-06T15:33:28.017Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-06T16:03:27.000Z"
+  },
+  {
+    "id": "rc_1796571579253_9aaeb2d866940d09",
+    "reference": "MVTPGC20261206163939c00e1379",
+    "customerName": "Pretty Victory",
+    "email": "babyv8844@gmail.com",
+    "phone": "09163305966",
+    "passwordHash": "2e4569bff44abda6e865c96efada44fd70190c8c08dbadced142af2c3b8bfee3",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "checkout",
+    "provider": "movantra",
+    "accountNumber": "1814611444",
+    "accountName": "LAJ BEST CONCEPT",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "bc0175783782dcdedcb167f842599eaa372bd47e6b8797a8b4c58bf0e8d5c8aa",
+    "activation": true,
+    "createdAt": "2026-12-06T15:39:40.596Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-06T16:09:40.000Z"
   }
 ]
