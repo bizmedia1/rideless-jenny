@@ -52607,7 +52607,6 @@
     "customerName": "Akintolu Boluwatife",
     "email": "boluwatifeakintolu1@gmail.com",
     "phone": "09015292093",
-    "passwordHash": "cae766b08354b134443ea37e76a71bdcfc41ef9e24cdb992d0a838a3cab18ad3",
     "amount": 3700,
     "amountKobo": 370000,
     "method": "checkout",
@@ -52615,11 +52614,12 @@
     "accountNumber": "3012557210",
     "accountName": "LAJ BEST CONCEPT",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "approved",
     "statusTokenHash": "65d8e50a03fa0caee80582851844b8270a149baf303bac2887c30e968fdb7d06",
     "activation": true,
     "createdAt": "2026-12-06T10:59:32.720Z",
-    "processedAt": null,
-    "activationExpiresAt": "2026-12-06T11:29:32.000Z"
+    "processedAt": "2026-12-06T11:04:30.530Z",
+    "activationExpiresAt": "2026-12-06T11:29:32.000Z",
+    "approvalSource": "movantra_checkout_status"
   }
 ]
