@@ -52968,5 +52968,26 @@
     "createdAt": "2026-12-06T12:57:48.213Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-06T13:27:47.000Z"
+  },
+  {
+    "id": "rc_1796562035820_ec8b832d498a7a98",
+    "reference": "MVTPGC20261206140036e1e537c5",
+    "customerName": "Godwin eloghene Abigail",
+    "email": "godwinabigail326@gmail.com",
+    "phone": "09060191336",
+    "passwordHash": "7024b676ee6f102016254ab3ac9259a333330cfbff95cde856da436df81fc32f",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "checkout",
+    "provider": "movantra",
+    "accountNumber": "2776957797",
+    "accountName": "LAJ BEST CONCEPT",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "6137640f88719bb6114a4b22af9bc40ac441b7676c6b8ad17bf9f8b3c9f0dc19",
+    "activation": true,
+    "createdAt": "2026-12-06T13:00:37.117Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-06T13:30:36.000Z"
   }
 ]
