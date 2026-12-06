@@ -52853,11 +52853,33 @@
     "accountNumber": "0875303262",
     "accountName": "LAJ BEST CONCEPT",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "89acd3851d6f75366749b17471fbd3ad11b44ec44e90f245fed161b9169a462a",
     "activation": true,
     "createdAt": "2026-12-06T12:00:24.911Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-06T12:30:24.000Z"
+    "activationExpiresAt": "2026-12-06T12:30:24.000Z",
+    "supersededAt": "2026-12-06T12:05:54.938Z"
+  },
+  {
+    "id": "rc_1796558753708_0e252932bde69c09",
+    "reference": "MVTPGC202612061305533479c2a5",
+    "customerName": "Adeniyan rhizzy",
+    "email": "adeniyanrokibaolaide@gmail.com",
+    "phone": "8128697702",
+    "passwordHash": "1799b71fad014c6c47c2851856487dde14b8512aee485f69768b389c0f61248e",
+    "amount": 5200,
+    "amountKobo": 520000,
+    "method": "checkout",
+    "provider": "movantra",
+    "accountNumber": "3792480704",
+    "accountName": "LAJ BEST CONCEPT",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "a68b47ad68170753e55bc998496843858a23fde876327b1b52592614d432b77c",
+    "activation": true,
+    "createdAt": "2026-12-06T12:05:54.938Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-06T12:35:54.000Z"
   }
 ]
