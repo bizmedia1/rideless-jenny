@@ -52801,7 +52801,6 @@
     "customerName": "Samuel Kelvin",
     "email": "kelvinaliyu12@gmail.com",
     "phone": "07058520403",
-    "passwordHash": "4076007be97f0e496217f4e4c08de9122539a1456a7eb0e206471d759fb002de",
     "amount": 3700,
     "amountKobo": 370000,
     "method": "checkout",
@@ -52809,11 +52808,12 @@
     "accountNumber": "0872060366",
     "accountName": "LAJ BEST CONCEPT",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "approved",
     "statusTokenHash": "d5a6c5dadc9dc0429c84c261250e21c53901c8ad7d05e0c61467db86b0ff2f6a",
     "activation": true,
     "createdAt": "2026-12-06T11:53:36.498Z",
-    "processedAt": null,
-    "activationExpiresAt": "2026-12-06T12:23:36.000Z"
+    "processedAt": "2026-12-06T11:55:21.531Z",
+    "activationExpiresAt": "2026-12-06T12:23:36.000Z",
+    "approvalSource": "movantra_checkout_status"
   }
 ]
