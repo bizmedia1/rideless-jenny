@@ -52491,5 +52491,26 @@
     "createdAt": "2026-12-06T10:46:27.200Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-06T11:16:26.000Z"
+  },
+  {
+    "id": "rc_1796554188267_921b88062f27e9eb",
+    "reference": "MVTPGC20261206114948ed898dc6",
+    "customerName": "Faith ezema",
+    "email": "ezmafaith@icloud.com",
+    "phone": "09030283100",
+    "passwordHash": "7bacd1ce8cc11088f92ba95a807c3bf91aeb68a2a778f68bd0d1f6cb891628ae",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "checkout",
+    "provider": "movantra",
+    "accountNumber": "1820422922",
+    "accountName": "LAJ BEST CONCEPT",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "ce535589ca3c8760864dff7255930064bd217f90c2f7abad0921a95411a757ad",
+    "activation": true,
+    "createdAt": "2026-12-06T10:49:49.430Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-06T11:19:49.000Z"
   }
 ]
