@@ -52947,5 +52947,26 @@
     "createdAt": "2026-12-06T12:28:46.139Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-06T12:58:45.000Z"
+  },
+  {
+    "id": "rc_1796561866894_73424396fe06b802",
+    "reference": "MVTPGC202612061357478309c2a3",
+    "customerName": "Chibest Prince",
+    "email": "chibestp117@gmail.com",
+    "phone": "09125265162",
+    "passwordHash": "782f5e7f07c60bd38e22fd46971307cae6c361143e9f6200a1d7faefbc3ffa0b",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "checkout",
+    "provider": "movantra",
+    "accountNumber": "2961951263",
+    "accountName": "LAJ BEST CONCEPT",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "995d0cad009d2953de1d31a50784bb7c04896c8bdb48294c91ee87d5c4e3544d",
+    "activation": true,
+    "createdAt": "2026-12-06T12:57:48.213Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-06T13:27:47.000Z"
   }
 ]
