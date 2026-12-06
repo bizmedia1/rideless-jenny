@@ -4404,5 +4404,17 @@
     "paymentId": "rc_1796505524349_6ef794beb1f5bf2e",
     "createdAt": "2026-12-05T21:19:58.213Z",
     "activatedAt": "2026-12-05T21:19:58.213Z"
+  },
+  {
+    "id": "RC-USER-F6B060C043EE7A1C",
+    "fullName": "Akintolu Boluwatife",
+    "name": "Akintolu Boluwatife",
+    "email": "boluwatifeakintolu1@gmail.com",
+    "phone": "09015292093",
+    "passwordHash": "cae766b08354b134443ea37e76a71bdcfc41ef9e24cdb992d0a838a3cab18ad3",
+    "status": "active",
+    "paymentId": "rc_1796554771756_7533b2cd7669d33b",
+    "createdAt": "2026-12-06T11:04:29.291Z",
+    "activatedAt": "2026-12-06T11:04:29.291Z"
   }
 ]
