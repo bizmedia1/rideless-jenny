@@ -53635,5 +53635,26 @@
     "createdAt": "2026-12-06T15:07:48.156Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-06T15:37:47.000Z"
+  },
+  {
+    "id": "rc_1796570285929_a55a847c8cfd492e",
+    "reference": "MVTPGC202612061618064a23dca1",
+    "customerName": "Moses Favour",
+    "email": "fm3311662@gmail.com",
+    "phone": "09139996573",
+    "passwordHash": "9c1fb9b460b67df777d07eb166c5fffe59603f2fa85f4a2d6e851f81cbed9de4",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "checkout",
+    "provider": "movantra",
+    "accountNumber": "0999131842",
+    "accountName": "LAJ BEST CONCEPT",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "f79521457d5f6d50fd581c54fbd4b811c3ac1f80b1428b64b090d1551e473cd6",
+    "activation": true,
+    "createdAt": "2026-12-06T15:18:07.290Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-06T15:48:06.000Z"
   }
 ]
