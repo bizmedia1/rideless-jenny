@@ -52295,5 +52295,26 @@
     "createdAt": "2026-12-06T05:58:59.629Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-06T06:28:59.000Z"
+  },
+  {
+    "id": "rc_1796539937553_fd6208a21b0ff7ee",
+    "reference": "MVTPGC2026120607521761fafb88",
+    "customerName": "Ogbu chioma y",
+    "email": "chiomalawrencia96@gmail.com",
+    "phone": "07071574465",
+    "passwordHash": "543c828b223f9e76c4b0121b3c115ab32a0cd72511acf03657f442df901a611a",
+    "amount": 5200,
+    "amountKobo": 520000,
+    "method": "checkout",
+    "provider": "movantra",
+    "accountNumber": "2029510322",
+    "accountName": "LAJ BEST CONCEPT",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "31855095512c57efc01347b4cadf1852134b4f61025fb5ed75b61c6b02826382",
+    "activation": true,
+    "createdAt": "2026-12-06T06:52:19.055Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-06T07:22:18.000Z"
   }
 ]
