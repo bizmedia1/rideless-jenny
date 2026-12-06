@@ -52274,5 +52274,26 @@
     "createdAt": "2026-12-06T03:33:34.080Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-06T04:03:33.000Z"
+  },
+  {
+    "id": "rc_1796536738285_a6918e888691456c",
+    "reference": "MVTPGC20261206065858cd706b15",
+    "customerName": "Precious Sandy",
+    "email": "precioussandy32@gmail.com",
+    "phone": "07034213955",
+    "passwordHash": "99da15e04f9fedd77ae4f30668c39e6562d88454515f3b37419f2ded50d491df",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "checkout",
+    "provider": "movantra",
+    "accountNumber": "1247878823",
+    "accountName": "LAJ BEST CONCEPT",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "267de4f4b20a5f9ec067eab6489c1863527a3d219e2e98cb01dc8707c423d5a5",
+    "activation": true,
+    "createdAt": "2026-12-06T05:58:59.629Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-06T06:28:59.000Z"
   }
 ]
