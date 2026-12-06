@@ -53535,7 +53535,6 @@
     "customerName": "Akpaghoro oghenevwegba Divine",
     "email": "akpaghorodivine006@gmail.com",
     "phone": "07046352597",
-    "passwordHash": "47eb987389558e50cf9bb83cbf79f5262b016e69c48d3d61252f22afb36ce3c6",
     "amount": 3700,
     "amountKobo": 370000,
     "method": "checkout",
@@ -53543,12 +53542,13 @@
     "accountNumber": "1073114843",
     "accountName": "LAJ BEST CONCEPT",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "approved",
     "statusTokenHash": "c6949426dd2f59c62872ba94b3a881e620f387cb5ffee7f430ad7926d6c52e28",
     "activation": true,
     "createdAt": "2026-12-06T15:05:49.977Z",
-    "processedAt": null,
-    "activationExpiresAt": "2026-12-06T15:35:49.000Z"
+    "processedAt": "2026-12-06T15:08:51.885Z",
+    "activationExpiresAt": "2026-12-06T15:35:49.000Z",
+    "approvalSource": "movantra_checkout_status"
   },
   {
     "id": "rc_1796569564118_759fda49910b2c4b",
