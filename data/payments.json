@@ -54069,7 +54069,6 @@
     "customerName": "Blessed Benjamin",
     "email": "benjaminblessed27@gmail.com",
     "phone": "2349050172648",
-    "passwordHash": "09c00b4fc8faf57497e1914d560bb7352bb1f6d282da10a23be99a4fa2e899b9",
     "amount": 3700,
     "amountKobo": 370000,
     "method": "checkout",
@@ -54077,11 +54076,12 @@
     "accountNumber": "1523256484",
     "accountName": "LAJ BEST CONCEPT",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "approved",
     "statusTokenHash": "ded819b21778bdfe8381a42f057c31cb698a9984ba82911962ea74c10fb65498",
     "activation": true,
     "createdAt": "2026-12-06T18:07:41.693Z",
-    "processedAt": null,
-    "activationExpiresAt": "2026-12-06T18:37:41.000Z"
+    "processedAt": "2026-12-06T18:12:53.095Z",
+    "activationExpiresAt": "2026-12-06T18:37:41.000Z",
+    "approvalSource": "movantra_checkout_status"
   }
 ]
