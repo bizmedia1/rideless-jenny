@@ -54296,5 +54296,26 @@
     "createdAt": "2026-12-06T20:03:42.202Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-06T20:33:41.000Z"
+  },
+  {
+    "id": "rc_1796588033852_348ca4a14548909e",
+    "reference": "MVTPGC202612062113543f2f9b68",
+    "customerName": "Glory Stephen onyinyechi",
+    "email": "gloryonyinyechistephen@gmail.com",
+    "phone": "07078203877",
+    "passwordHash": "7285daa84289a1be5cea45fb0181fb8d8d3b3f3dfc308502943eaa062b6fbf8f",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "checkout",
+    "provider": "movantra",
+    "accountNumber": "0924370553",
+    "accountName": "LAJ BEST CONCEPT",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "d64d78ae556fd94dd6a5d863a869ed13fa92c565a9206d78a53afc2f031dedc4",
+    "activation": true,
+    "createdAt": "2026-12-06T20:13:55.169Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-06T20:43:54.000Z"
   }
 ]
