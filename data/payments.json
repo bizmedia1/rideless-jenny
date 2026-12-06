@@ -52512,5 +52512,26 @@
     "createdAt": "2026-12-06T10:49:49.430Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-06T11:19:49.000Z"
+  },
+  {
+    "id": "rc_1796554258131_f4f04b783c1a1bef",
+    "reference": "MVTPGC2026120611505803919e2f",
+    "customerName": "Afiniki Ibrahim Gabmi",
+    "email": "afigabmiibrahim@gmail.com",
+    "phone": "07069266798",
+    "passwordHash": "8f8ba16be99efd0d90c357bd1ed27d778287eb30b6c24d8f12d4233af05037d8",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "checkout",
+    "provider": "movantra",
+    "accountNumber": "3217944198",
+    "accountName": "LAJ BEST CONCEPT",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "043462230571b214e56f4dd559349c3f393355f423882e342596ce97ae2f39fd",
+    "activation": true,
+    "createdAt": "2026-12-06T10:50:59.204Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-06T11:20:58.000Z"
   }
 ]
