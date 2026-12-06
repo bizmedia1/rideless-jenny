@@ -53084,7 +53084,6 @@
     "customerName": "Nwachukwu Nonso",
     "email": "aniloveskyless2019@gmail.com",
     "phone": "08166780563",
-    "passwordHash": "0db2ef4f469605bd3dd06e477be580577e83909627ba751ddb554e8fc60d7fa8",
     "amount": 3700,
     "amountKobo": 370000,
     "method": "checkout",
@@ -53092,11 +53091,12 @@
     "accountNumber": "3053433296",
     "accountName": "LAJ BEST CONCEPT",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "approved",
     "statusTokenHash": "2948084fd3b9299dfbb5b2746efa5a5555ef6db415a6dbbd4ddaf5bfde230645",
     "activation": true,
     "createdAt": "2026-12-06T13:17:31.807Z",
-    "processedAt": null,
-    "activationExpiresAt": "2026-12-06T13:47:31.000Z"
+    "processedAt": "2026-12-06T13:19:01.444Z",
+    "activationExpiresAt": "2026-12-06T13:47:31.000Z",
+    "approvalSource": "movantra_checkout_status"
   }
 ]
