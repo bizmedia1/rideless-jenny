@@ -54513,5 +54513,26 @@
     "createdAt": "2026-12-06T21:53:14.783Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-06T22:23:14.000Z"
+  },
+  {
+    "id": "rc_1796594552781_d14ed31b25d73e14",
+    "reference": "MVTPGC202612062302336c713dd3",
+    "customerName": "Nwalieji ekene franca",
+    "email": "ekenefranca44@gmail.com",
+    "phone": "09137644502",
+    "passwordHash": "0ce89926acc132c5172982a2648c0557d2cb6d63fd0f7bda659b618db1d03dfc",
+    "amount": 5200,
+    "amountKobo": 520000,
+    "method": "checkout",
+    "provider": "movantra",
+    "accountNumber": "3712554368",
+    "accountName": "LAJ BEST CONCEPT",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "69740a622835ae1f29bde8d107e1edcc6267d04cfe4f7c4ef687c8874c5906ad",
+    "activation": true,
+    "createdAt": "2026-12-06T22:02:34.203Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-06T22:32:33.000Z"
   }
 ]
