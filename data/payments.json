@@ -35079,12 +35079,13 @@
     "method": "paga",
     "provider": "movantra",
     "reference": "rc_1796207715704_e38132951d",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "4c0887b98ece9822ea05b0149e797b1cedc15dbb1615fdae8afe24aa4696dd04",
     "activation": true,
     "createdAt": "2026-12-02T10:35:17.042Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-02T11:25:17.042Z"
+    "activationExpiresAt": "2026-12-02T11:25:17.042Z",
+    "supersededAt": "2026-12-06T00:23:20.622Z"
   },
   {
     "id": "PAY-RIDELESSCHAT-AF3585880F94A5B1",
@@ -52209,5 +52210,26 @@
     "createdAt": "2026-12-06T00:08:30.533Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-06T00:38:30.000Z"
+  },
+  {
+    "id": "rc_1796516599306_6d10e12f8a9b84b0",
+    "reference": "MVTPGC202612060123196fa91b11",
+    "customerName": "Chidiebere precious",
+    "email": "preshking158@gmail.com",
+    "phone": "08168904628",
+    "passwordHash": "dac3412e262a708d5f087e051c79871aca520bdbf0b1b2a77b7104bc84ddb452",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "checkout",
+    "provider": "movantra",
+    "accountNumber": "1635429972",
+    "accountName": "LAJ BEST CONCEPT",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "c9bd2f374499b6fb0f410ff57ba12d1d5e90416eaca9ddacdd4a425e774b1f74",
+    "activation": true,
+    "createdAt": "2026-12-06T00:23:20.622Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-06T00:53:20.000Z"
   }
 ]
