@@ -4440,5 +4440,17 @@
     "paymentId": "rc_1796559271565_808bdb1e69962de2",
     "createdAt": "2026-12-06T12:15:46.142Z",
     "activatedAt": "2026-12-06T12:15:46.142Z"
+  },
+  {
+    "id": "RC-USER-40F62EA167AB8DAC",
+    "fullName": "Nwachukwu Nonso",
+    "name": "Nwachukwu Nonso",
+    "email": "aniloveskyless2019@gmail.com",
+    "phone": "08166780563",
+    "passwordHash": "0db2ef4f469605bd3dd06e477be580577e83909627ba751ddb554e8fc60d7fa8",
+    "status": "active",
+    "paymentId": "rc_1796563050735_c20455f4b8f119eb",
+    "createdAt": "2026-12-06T13:18:59.977Z",
+    "activatedAt": "2026-12-06T13:18:59.977Z"
   }
 ]
