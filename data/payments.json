@@ -52708,5 +52708,26 @@
     "createdAt": "2026-12-06T11:35:48.970Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-06T12:05:48.000Z"
+  },
+  {
+    "id": "rc_1796557440715_205fa9cf72b55694",
+    "reference": "MVTPGC202612061244000b25fa1d",
+    "customerName": "Prevail Etsede",
+    "email": "etsedeprevail629@gmail.com",
+    "phone": "09017801438",
+    "passwordHash": "eafb3a5b40893ea6e4c23371fb2ec8601728e907e2485d7e34b98925a559fa8b",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "checkout",
+    "provider": "movantra",
+    "accountNumber": "0737042906",
+    "accountName": "LAJ BEST CONCEPT",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "755945ac073077ffada957008b3e90acdb3dfdf5a35e05a214accd385583b80d",
+    "activation": true,
+    "createdAt": "2026-12-06T11:44:02.372Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-06T12:14:01.000Z"
   }
 ]
