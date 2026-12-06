@@ -54083,5 +54083,26 @@
     "processedAt": "2026-12-06T18:12:53.095Z",
     "activationExpiresAt": "2026-12-06T18:37:41.000Z",
     "approvalSource": "movantra_checkout_status"
+  },
+  {
+    "id": "rc_1796580789261_9e7877eb5effe26f",
+    "reference": "MVTPGC20261206191309013f5f4d",
+    "customerName": "Santos shun",
+    "email": "amosjephthah0@gmail.com",
+    "phone": "09031219436",
+    "passwordHash": "b09017fa223c79a9744ebe8a99f1983b9a5980a398ecfac7df53c3b78c09db39",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "checkout",
+    "provider": "movantra",
+    "accountNumber": "2200652917",
+    "accountName": "LAJ BEST CONCEPT",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "8d8e1429136b257ac2ccb7ab34bc0f400fd997de2e03e5ceb3eb80440927fa28",
+    "activation": true,
+    "createdAt": "2026-12-06T18:13:10.597Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-06T18:43:10.000Z"
   }
 ]
