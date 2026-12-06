@@ -52911,7 +52911,6 @@
     "customerName": "Adeniyan rhizzy",
     "email": "adeniyanrokibaolaide@gmail.com",
     "phone": "08128697702",
-    "passwordHash": "1799b71fad014c6c47c2851856487dde14b8512aee485f69768b389c0f61248e",
     "amount": 3700,
     "amountKobo": 370000,
     "method": "checkout",
@@ -52919,11 +52918,12 @@
     "accountNumber": "1324713869",
     "accountName": "LAJ BEST CONCEPT",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "approved",
     "statusTokenHash": "09f5448704f008d3a9dc3773244f6fca73ee385aab460c718ccaab7a3ccace5c",
     "activation": true,
     "createdAt": "2026-12-06T12:14:32.853Z",
-    "processedAt": null,
-    "activationExpiresAt": "2026-12-06T12:44:32.000Z"
+    "processedAt": "2026-12-06T12:15:47.644Z",
+    "activationExpiresAt": "2026-12-06T12:44:32.000Z",
+    "approvalSource": "movantra_checkout_status"
   }
 ]
