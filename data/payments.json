@@ -53771,7 +53771,6 @@
     "customerName": "Pretty Victory",
     "email": "babyv8844@gmail.com",
     "phone": "09163305966",
-    "passwordHash": "2e4569bff44abda6e865c96efada44fd70190c8c08dbadced142af2c3b8bfee3",
     "amount": 3700,
     "amountKobo": 370000,
     "method": "checkout",
@@ -53779,11 +53778,12 @@
     "accountNumber": "1814611444",
     "accountName": "LAJ BEST CONCEPT",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "approved",
     "statusTokenHash": "bc0175783782dcdedcb167f842599eaa372bd47e6b8797a8b4c58bf0e8d5c8aa",
     "activation": true,
     "createdAt": "2026-12-06T15:39:40.596Z",
-    "processedAt": null,
-    "activationExpiresAt": "2026-12-06T16:09:40.000Z"
+    "processedAt": "2026-12-06T15:41:05.434Z",
+    "activationExpiresAt": "2026-12-06T16:09:40.000Z",
+    "approvalSource": "movantra_checkout_status"
   }
 ]
