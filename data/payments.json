@@ -53199,12 +53199,13 @@
     "accountNumber": "3573984728",
     "accountName": "LAJ BEST CONCEPT",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "407cab4ae41a1640566325a95364828dcfea245fc06bbbe8af0def4d6200ab15",
     "activation": true,
     "createdAt": "2026-12-06T14:06:42.697Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-06T14:36:41.000Z"
+    "activationExpiresAt": "2026-12-06T14:36:41.000Z",
+    "supersededAt": "2026-12-06T15:24:25.582Z"
   },
   {
     "id": "rc_1796566136827_c0dc909bd5104456",
@@ -53677,5 +53678,26 @@
     "createdAt": "2026-12-06T15:24:12.018Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-06T15:54:11.000Z"
+  },
+  {
+    "id": "rc_1796570664478_a424f3669a2da6cc",
+    "reference": "MVTPGC20261206162424f6c4938c",
+    "customerName": "Blessing William Emah",
+    "email": "emahblessing01@gmail.com",
+    "phone": "08109233804",
+    "passwordHash": "dec149b8baf0a5684ec6c7b7bf803514880cadafe3f08720084b3678a290876a",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "checkout",
+    "provider": "movantra",
+    "accountNumber": "2180830028",
+    "accountName": "LAJ BEST CONCEPT",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "a8a4c76d983c84a1e62cf864780b2efef99cb66c371c450609fbf56f53c1c8c2",
+    "activation": true,
+    "createdAt": "2026-12-06T15:24:25.582Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-06T15:54:25.000Z"
   }
 ]
