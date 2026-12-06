@@ -53806,5 +53806,26 @@
     "createdAt": "2026-12-06T16:14:27.683Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-06T16:44:27.000Z"
+  },
+  {
+    "id": "rc_1796574542857_306805df15563f46",
+    "reference": "MVTPGC2026120617290395ba28e7",
+    "customerName": "Sliver banks",
+    "email": "sliverbank@45gmail.com",
+    "phone": "09073551772",
+    "passwordHash": "89668ed70a66182736d6b3b19aace4c7bb4bf1953810460090f36b733998bfd9",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "checkout",
+    "provider": "movantra",
+    "accountNumber": "3010447357",
+    "accountName": "LAJ BEST CONCEPT",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "28a2f15f4e18c53422c771dea5f487afb06cd7093befc8be97ccb8bfc977388f",
+    "activation": true,
+    "createdAt": "2026-12-06T16:29:04.309Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-06T16:59:03.000Z"
   }
 ]
