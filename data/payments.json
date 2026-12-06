@@ -53161,5 +53161,26 @@
     "createdAt": "2026-12-06T13:54:59.549Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-06T14:24:59.000Z"
+  },
+  {
+    "id": "rc_1796565438169_997bccd1a18d67fe",
+    "reference": "MVTPGC2026120614571850b01b64",
+    "customerName": "PRETTY NGOZI OGBONNA",
+    "email": "asamatthew498@gmail.com",
+    "phone": "2349121346556",
+    "passwordHash": "3dd0c32ea39e0389ba8994c559d834a5c08ae8f1ab36395e2dd9ddca016377b9",
+    "amount": 5200,
+    "amountKobo": 520000,
+    "method": "checkout",
+    "provider": "movantra",
+    "accountNumber": "2554553171",
+    "accountName": "LAJ BEST CONCEPT",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "1ffff38062e4153288a8734abc1d000ac047ba64b3e81a03fcc616d718c66e44",
+    "activation": true,
+    "createdAt": "2026-12-06T13:57:19.431Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-06T14:27:19.000Z"
   }
 ]
