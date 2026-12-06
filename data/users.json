@@ -4452,5 +4452,17 @@
     "paymentId": "rc_1796563050735_c20455f4b8f119eb",
     "createdAt": "2026-12-06T13:18:59.977Z",
     "activatedAt": "2026-12-06T13:18:59.977Z"
+  },
+  {
+    "id": "RC-USER-AED36A7FE44E5FFD",
+    "fullName": "Akpaghoro oghenevwegba Divine",
+    "name": "Akpaghoro oghenevwegba Divine",
+    "email": "akpaghorodivine006@gmail.com",
+    "phone": "07046352597",
+    "passwordHash": "47eb987389558e50cf9bb83cbf79f5262b016e69c48d3d61252f22afb36ce3c6",
+    "status": "active",
+    "paymentId": "rc_1796569548750_41f111ea0ed9a637",
+    "createdAt": "2026-12-06T15:08:50.520Z",
+    "activatedAt": "2026-12-06T15:08:50.520Z"
   }
 ]
