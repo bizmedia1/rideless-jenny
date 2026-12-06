@@ -4428,5 +4428,17 @@
     "paymentId": "rc_1796558015232_581994aff950f466",
     "createdAt": "2026-12-06T11:55:20.294Z",
     "activatedAt": "2026-12-06T11:55:20.294Z"
+  },
+  {
+    "id": "RC-USER-B465F37CE7C0B6EC",
+    "fullName": "Adeniyan rhizzy",
+    "name": "Adeniyan rhizzy",
+    "email": "adeniyanrokibaolaide@gmail.com",
+    "phone": "08128697702",
+    "passwordHash": "1799b71fad014c6c47c2851856487dde14b8512aee485f69768b389c0f61248e",
+    "status": "active",
+    "paymentId": "rc_1796559271565_808bdb1e69962de2",
+    "createdAt": "2026-12-06T12:15:46.142Z",
+    "activatedAt": "2026-12-06T12:15:46.142Z"
   }
 ]
