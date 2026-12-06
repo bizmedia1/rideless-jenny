@@ -4416,5 +4416,17 @@
     "paymentId": "rc_1796554771756_7533b2cd7669d33b",
     "createdAt": "2026-12-06T11:04:29.291Z",
     "activatedAt": "2026-12-06T11:04:29.291Z"
+  },
+  {
+    "id": "RC-USER-AF6D6543478B9858",
+    "fullName": "Samuel Kelvin",
+    "name": "Samuel Kelvin",
+    "email": "kelvinaliyu12@gmail.com",
+    "phone": "07058520403",
+    "passwordHash": "4076007be97f0e496217f4e4c08de9122539a1456a7eb0e206471d759fb002de",
+    "status": "active",
+    "paymentId": "rc_1796558015232_581994aff950f466",
+    "createdAt": "2026-12-06T11:55:20.294Z",
+    "activatedAt": "2026-12-06T11:55:20.294Z"
   }
 ]
