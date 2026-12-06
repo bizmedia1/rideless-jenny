@@ -2200,5 +2200,13 @@
     "paymentId": "rc_1796563050735_c20455f4b8f119eb",
     "createdAt": "2026-12-06T13:19:03.298Z",
     "expiresAt": "2027-01-05T13:19:03.298Z"
+  },
+  {
+    "id": "01e10727-ee07-471d-a9b6-02719c03dbb4",
+    "tokenHash": "6ef20b90161b701b6280825c7ee038be8f1ae33735cf9e305bca5b9077ef62a5",
+    "userId": "RC-USER-AED36A7FE44E5FFD",
+    "paymentId": "rc_1796569548750_41f111ea0ed9a637",
+    "createdAt": "2026-12-06T15:08:54.054Z",
+    "expiresAt": "2027-01-05T15:08:54.054Z"
   }
 ]
