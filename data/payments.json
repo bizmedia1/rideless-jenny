@@ -53098,5 +53098,26 @@
     "processedAt": "2026-12-06T13:19:01.444Z",
     "activationExpiresAt": "2026-12-06T13:47:31.000Z",
     "approvalSource": "movantra_checkout_status"
+  },
+  {
+    "id": "rc_1796564252778_4a846f9580b9e291",
+    "reference": "MVTPGC20261206143732c11c4463",
+    "customerName": "John Ngozi",
+    "email": "chikaabri15@gmail.com",
+    "phone": "07080897216",
+    "passwordHash": "b3a52baeeb76a175bcbbb7aeebf9f498fb87ee750ba832e602d455b49dc91759",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "checkout",
+    "provider": "movantra",
+    "accountNumber": "0257463661",
+    "accountName": "LAJ BEST CONCEPT",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "db1433e7531faabf36620dbdc90ec9d915745fd1129d013e2b5f8843a70b454f",
+    "activation": true,
+    "createdAt": "2026-12-06T13:37:34.152Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-06T14:07:33.000Z"
   }
 ]
