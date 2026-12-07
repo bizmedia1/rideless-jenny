@@ -54860,5 +54860,26 @@
     "createdAt": "2026-12-07T12:38:38.903Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-07T13:08:38.000Z"
+  },
+  {
+    "id": "rc_1796665508595_69a8c4604fb88a85",
+    "reference": "MVTPGC20261207184508050d440a",
+    "customerName": "Mgbekei oritsematosan",
+    "email": "mgbekeioritsematosan@gmail.com",
+    "phone": "08169292639",
+    "passwordHash": "d7287d8d2532a06546361516f66304c6fb6d8c23ab16a94df3bd7ac5a1b6abd4",
+    "amount": 5200,
+    "amountKobo": 520000,
+    "method": "checkout",
+    "provider": "movantra",
+    "accountNumber": "0063830248",
+    "accountName": "SKILLEDGE DIGITAL",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "474a07a5ce140da2333d6a5a795b9eae8d5a3e2350cd11a5d33a0ab3992d1816",
+    "activation": true,
+    "createdAt": "2026-12-07T17:45:09.981Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-07T18:15:09.000Z"
   }
 ]
