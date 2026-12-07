@@ -4488,5 +4488,17 @@
     "paymentId": "rc_1796580460179_1311a1361b06aed8",
     "createdAt": "2026-12-06T18:12:51.717Z",
     "activatedAt": "2026-12-06T18:12:51.717Z"
+  },
+  {
+    "id": "RC-USER-235E0EDF95AF5DCD",
+    "fullName": "Favour John",
+    "name": "Favour John",
+    "email": "fj088867@gmail.com",
+    "phone": "09049132194",
+    "passwordHash": "c4ce7b559e97a1595d494975a5358cd4de27597a28690bc905857a042494482b",
+    "status": "active",
+    "paymentId": "rc_1796683715881_5203689e6136c8e4",
+    "createdAt": "2026-12-07T22:50:30.286Z",
+    "activatedAt": "2026-12-07T22:50:30.286Z"
   }
 ]
