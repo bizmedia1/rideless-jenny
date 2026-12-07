@@ -52948,12 +52948,13 @@
     "accountNumber": "2343046060",
     "accountName": "LAJ BEST CONCEPT",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "110314e5b09f52c18efc2d63f28a8734e53fe388241feeb2c37301e5130f6372",
     "activation": true,
     "createdAt": "2026-12-06T12:28:46.139Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-06T12:58:45.000Z"
+    "activationExpiresAt": "2026-12-06T12:58:45.000Z",
+    "supersededAt": "2026-12-07T22:48:37.220Z"
   },
   {
     "id": "rc_1796561866894_73424396fe06b802",
@@ -54902,5 +54903,26 @@
     "createdAt": "2026-12-07T20:26:25.066Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-07T20:56:24.000Z"
+  },
+  {
+    "id": "rc_1796683715881_5203689e6136c8e4",
+    "reference": "MVTPGC202612072348364ac9dea8",
+    "customerName": "Favour John",
+    "email": "fj088867@gmail.com",
+    "phone": "09049132194",
+    "passwordHash": "c4ce7b559e97a1595d494975a5358cd4de27597a28690bc905857a042494482b",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "checkout",
+    "provider": "movantra",
+    "accountNumber": "2733016631",
+    "accountName": "SKILLEDGE DIGITAL",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "14daee671ec34c8440cdc2f3849312b1f01fd0e85af14997227552a8b2507fc5",
+    "activation": true,
+    "createdAt": "2026-12-07T22:48:37.220Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-07T23:18:36.000Z"
   }
 ]
