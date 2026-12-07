@@ -8,9 +8,8 @@ const {
 
 const PAYMENTS_FILE = "data/payments.json";
 const USERS_FILE = "data/users.json";
-
 const CHECKOUT_URL =
-  "https://api.movantrapay.com/v1/checkout/90b12ff418/initiate";
+  "https://api.movantrapay.com/v1/checkout/ef27ffb798/initiate";
 
 const ACTIVATION_PRICES = {
   3700: 370000,
