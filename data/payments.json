@@ -45978,12 +45978,13 @@
     "accountNumber": "3780518222",
     "accountName": "LAJ BEST CONCEPT",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "cffdb66c57bb8369fa8c0c12bba3261473f4707b908aa2924ed56b7e35d410e5",
     "activation": true,
     "createdAt": "2026-12-04T19:16:39.238Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-04T19:46:38.000Z"
+    "activationExpiresAt": "2026-12-04T19:46:38.000Z",
+    "supersededAt": "2026-12-07T06:52:20.125Z"
   },
   {
     "id": "rc_1796411826303_cc10d48ff3755350",
@@ -54555,5 +54556,26 @@
     "createdAt": "2026-12-06T22:27:18.687Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-06T22:57:18.000Z"
+  },
+  {
+    "id": "rc_1796626338614_93d29d17390f6a72",
+    "reference": "MVTPGC20261207075218bd083249",
+    "customerName": "Adex Larry Oke money",
+    "email": "adexlarryokemoney@gmail.com",
+    "phone": "08150292768",
+    "passwordHash": "255b6dd7608613da6bacf070daa7114d3e79a08a2a4c1dbcf99e90d9aa15821a",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "checkout",
+    "provider": "movantra",
+    "accountNumber": "1589381700",
+    "accountName": "LAJ BEST CONCEPT",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "7377ace7276f8c463bac1a11effc03c7c036ef562866e75062084173d4895402",
+    "activation": true,
+    "createdAt": "2026-12-07T06:52:20.125Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-07T07:22:19.000Z"
   }
 ]
