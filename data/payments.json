@@ -54910,7 +54910,6 @@
     "customerName": "Favour John",
     "email": "fj088867@gmail.com",
     "phone": "09049132194",
-    "passwordHash": "c4ce7b559e97a1595d494975a5358cd4de27597a28690bc905857a042494482b",
     "amount": 3700,
     "amountKobo": 370000,
     "method": "checkout",
@@ -54918,11 +54917,12 @@
     "accountNumber": "2733016631",
     "accountName": "SKILLEDGE DIGITAL",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "approved",
     "statusTokenHash": "14daee671ec34c8440cdc2f3849312b1f01fd0e85af14997227552a8b2507fc5",
     "activation": true,
     "createdAt": "2026-12-07T22:48:37.220Z",
-    "processedAt": null,
-    "activationExpiresAt": "2026-12-07T23:18:36.000Z"
+    "processedAt": "2026-12-07T22:50:31.609Z",
+    "activationExpiresAt": "2026-12-07T23:18:36.000Z",
+    "approvalSource": "movantra_checkout_status"
   }
 ]
