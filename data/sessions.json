@@ -2182,5 +2182,13 @@
     "tokenHash": "bbe77267134c5dfb37f1c93d60946298795c296601e9eebc8ca0526514156945",
     "createdAt": "2026-12-07T17:41:08.012Z",
     "expiresAt": 1799257268012
+  },
+  {
+    "id": "ac3d3494-02fe-41cb-a03d-b23a9586e22b",
+    "tokenHash": "24f4f221f7b218de1bc4eb49cb07f1cb93679ac33847fd1784eaa12429a014bd",
+    "userId": "RC-USER-235E0EDF95AF5DCD",
+    "paymentId": "rc_1796683715881_5203689e6136c8e4",
+    "createdAt": "2026-12-07T22:50:33.629Z",
+    "expiresAt": "2027-01-06T22:50:33.629Z"
   }
 ]
