@@ -13,7 +13,7 @@ const PAGA_URL =
   "https://api.movantrapay.com/v1/paga/dynamic-accounts";
 
 const ACTIVATION_PRICES = {
-  100: 10000,
+  3700: 370000,
   5200: 520000
 };
 
