@@ -55052,5 +55052,26 @@
     "createdAt": "2026-12-08T09:26:59.442Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-08T09:56:58.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-15EA752351711087",
+    "reference": "rc_1796723102538_c747a67d08dd",
+    "customerName": "Kakajs isnsnsK",
+    "email": "ksjsjsjs@gmail.com",
+    "phone": "09154648448",
+    "passwordHash": "scrypt$521ae16ae3f595f68821e5932f0f3d33$d6e5a60dc7f4600402e98590aba1f9dc27b65dca56b59ed9dc8e4633f21a3b0731d5285fca7466a4caef76ec09bf8d649b6da839dad20de33af731352fd1e87d",
+    "amount": 5200,
+    "amountKobo": 520000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "2146467996",
+    "accountName": "LAJ BEST CONCEPT",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "6a7703ec5b8480d52bc74f90bce4390e38c3c43d90a6ebc5ab787215eac593eb",
+    "activation": true,
+    "createdAt": "2026-12-08T09:45:03.858Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-08T10:15:03.000Z"
   }
 ]
