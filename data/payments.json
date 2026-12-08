@@ -55369,5 +55369,26 @@
     "createdAt": "2026-12-08T16:59:48.497Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-08T17:29:48.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-135B632568E60D04",
+    "reference": "rc_1796754379771_a3c7157e930a",
+    "customerName": "Princess",
+    "email": "ck1769685@gmail.com",
+    "phone": "08081440345",
+    "passwordHash": "scrypt$2ac2a4eaae90e76a5789a8c0a4f0e5aa$f9973df2056a4e847b176ff9db90b048facdf26c809102a6de7d09289e97fb6758ed5aa6a50f41c4a53c6a2d14786835de9f2b934809db0942e7d4fb9a5cc74d",
+    "amount": 5200,
+    "amountKobo": 520000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "2627933804",
+    "accountName": "SKILLEDGE DIGITAL",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "58bcdd668629d5698c9c4f8a9f8642dad85d2bd677a6a8e9df6656043002410f",
+    "activation": true,
+    "createdAt": "2026-12-08T18:26:20.846Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-08T18:56:20.000Z"
   }
 ]
