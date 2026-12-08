@@ -11,7 +11,7 @@ const USERS_FILE = "data/users.json";
 const SESSIONS_FILE = "data/sessions.json";
 
 const ACTIVATION_PRICES_KOBO = [
-  10000,
+  370000,
   520000
 ];
 
