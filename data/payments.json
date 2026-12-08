@@ -55306,5 +55306,26 @@
     "createdAt": "2026-12-08T16:13:16.554Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-08T16:43:16.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-ECB89F62D3AC770B",
+    "reference": "rc_1796746649256_fd6e70e0fde5",
+    "customerName": "Muonekeotika Osinachi",
+    "email": "muonekeotika29@gmail.com",
+    "phone": "09054787063",
+    "passwordHash": "scrypt$fb3f42aac18375738718a134247650b0$d9f41fac1395321c9c4e14a960eaca9676f22c88a751c76433f12446a08874468cfa4238da985e3da7e2402aba2ed5a9d864d4de9042ec426a27cefac38aa09c",
+    "amount": 5200,
+    "amountKobo": 520000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "1385678611",
+    "accountName": "SKILLEDGE DIGITAL",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "06ff546a143a06f12abd6f917c570836f98d55f55517fc7735195615d89c3d1a",
+    "activation": true,
+    "createdAt": "2026-12-08T16:17:30.214Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-08T16:47:30.000Z"
   }
 ]
