@@ -55496,5 +55496,26 @@
     "createdAt": "2026-12-08T19:55:46.449Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-08T20:25:46.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-2C800AEFB59D00C7",
+    "reference": "rc_1796761463260_25de56a077fe",
+    "customerName": "Divine chidubem",
+    "email": "chidubemdivine29@gmail.com",
+    "phone": "2349074315634",
+    "passwordHash": "scrypt$d4cb2a9aaff7d2df2666d79e1878866b$1adda8aee5619c525e0edcc764ab7aeee6c432047e2a4a39e0821f136c44d6238c93378b41a8a5e498966f71e35c6bca7b72d720e35b0777f9c0b767c1c1c911",
+    "amount": 5200,
+    "amountKobo": 520000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "2603259443",
+    "accountName": "SKILLEDGE DIGITAL",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "bc5fe84bda7f2c3146c63be9d71939e3797f51fbb29a79349a96243812e10c2b",
+    "activation": true,
+    "createdAt": "2026-12-08T20:24:25.858Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-08T20:54:25.000Z"
   }
 ]
