@@ -55241,5 +55241,26 @@
     "createdAt": "2026-12-08T14:16:23.168Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-08T14:46:23.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-CE2C1672D1FB300C",
+    "reference": "rc_1796744200046_30b1369da133",
+    "customerName": "Clara",
+    "email": "claramatthew485@gmail.com",
+    "phone": "07075086855",
+    "passwordHash": "scrypt$e8a2a0a097b2c41b8a434a1388b73254$cc3dd66ec740dbe44dc47aacaa89f47047347fc60c3e21f9048d35b6d7786554bc8e013e19d6e722314130a27e6de06384c7143555cac395d42a7b27eda66055",
+    "amount": 5200,
+    "amountKobo": 520000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "3685918305",
+    "accountName": "SKILLEDGE DIGITAL",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "3349d049657368650c52ddb41729fd0d073022eae4479d0fb8c0cf136a74aa1a",
+    "activation": true,
+    "createdAt": "2026-12-08T15:36:41.309Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-08T16:06:41.000Z"
   }
 ]
