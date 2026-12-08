@@ -55454,5 +55454,26 @@
     "createdAt": "2026-12-08T18:48:38.958Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-08T19:18:38.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-952B1BCED1D3DD9F",
+    "reference": "rc_1796756189158_c3a94cbbe9de",
+    "customerName": "emmyawards",
+    "email": "echukwuma022@gmail.com",
+    "phone": "08067645587",
+    "passwordHash": "scrypt$dbf5fec6850f7970a6f2509da7970334$805650066f1577f62e74f2613cf502204bb64c9d54bfcf323ec81c946e45d1efd8b2722ac39c788eccf5154748f67800e9fc5c702561e6b0badff88c09dfd5f7",
+    "amount": 5200,
+    "amountKobo": 520000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "0182072538",
+    "accountName": "SKILLEDGE DIGITAL",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "5a1dfc8ded6948d1e343470bd65f41a9dc29b06e8f5837642ca920c9022592dc",
+    "activation": true,
+    "createdAt": "2026-12-08T18:56:30.521Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-08T19:26:30.000Z"
   }
 ]
