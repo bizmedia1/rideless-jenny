@@ -50501,12 +50501,13 @@
     "accountNumber": "0058930672",
     "accountName": "LAJ BEST CONCEPT",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "e749bd4f3e18b8d52b4b7706fffb85980a028a592d565e5743e3268f6f50faad",
     "activation": true,
     "createdAt": "2026-12-05T10:48:02.603Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-05T11:18:02.000Z"
+    "activationExpiresAt": "2026-12-05T11:18:02.000Z",
+    "supersededAt": "2026-12-08T16:10:33.395Z"
   },
   {
     "id": "rc_1796467982604_58a65713f6a5636d",
@@ -55262,5 +55263,26 @@
     "createdAt": "2026-12-08T15:36:41.309Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-08T16:06:41.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-2F15A5203D7AD8A7",
+    "reference": "rc_1796746232231_eecccca17fd1",
+    "customerName": "Oke Gift",
+    "email": "okeg9240@gmail.com",
+    "phone": "08089688112",
+    "passwordHash": "scrypt$a6de0ffea61356d7a069a01bd36bd42b$b5f0878fa4f33db66e98de848528697015b3a3435a425aa43cc87997238dd60fd3613481a2b9acd5ebb61e1b38b2fb2c51d456b6c79a93577daa09d20130e77d",
+    "amount": 5200,
+    "amountKobo": 520000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "0786295793",
+    "accountName": "SKILLEDGE DIGITAL",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "d2d32c1a4f36af01ffc8c6934366dd2987fbc6c09910b472679e0d5e4af4b1cb",
+    "activation": true,
+    "createdAt": "2026-12-08T16:10:33.395Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-08T16:40:33.000Z"
   }
 ]
