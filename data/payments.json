@@ -55475,5 +55475,26 @@
     "createdAt": "2026-12-08T18:56:30.521Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-08T19:26:30.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-B10FFA528103A596",
+    "reference": "rc_1796759745441_cba8ff7fd5dd",
+    "customerName": "Eziaha Victoria",
+    "email": "eziahavictoria2@gmail.com",
+    "phone": "08025318558",
+    "passwordHash": "scrypt$e70c3552386111077b69d0ae3c45b5c0$36d9911394cc7698f644130e94993cdeed044130fafaf4e81784333929cf2fff4834eaaa2ca46859f21f46da5a751ce90c8a9095072f1a1a311406eac2e87ddf",
+    "amount": 5200,
+    "amountKobo": 520000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "1442622481",
+    "accountName": "SKILLEDGE DIGITAL",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "904fd32dbb81329be158d683707baf97f7e123b8ac57de38d98ddb244523a304",
+    "activation": true,
+    "createdAt": "2026-12-08T19:55:46.449Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-08T20:25:46.000Z"
   }
 ]
