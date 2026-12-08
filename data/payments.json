@@ -55517,5 +55517,26 @@
     "createdAt": "2026-12-08T20:24:25.858Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-08T20:54:25.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-2930D6CCE03077FC",
+    "reference": "rc_1796766882340_731a90e2db80",
+    "customerName": "Happiness okagbulem",
+    "email": "gifto223344@gmail.com",
+    "phone": "2348102410518",
+    "passwordHash": "scrypt$9d1216de19ae42de011ba6cb0408ed75$412ffb31ec3196d268440bbff0eeead2bdf8f4a94ff1b3d89540a3dd65c54525c15f8b88552579e59c9abda818b2e45a7f18fe5bc4bdddd54b3a4932719e8757",
+    "amount": 5200,
+    "amountKobo": 520000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "2934962999",
+    "accountName": "SKILLEDGE DIGITAL",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "34a55f20bf9b455af0045396c1e6252bfd2ad6cacc9f9586916948b4843ba268",
+    "activation": true,
+    "createdAt": "2026-12-08T21:54:43.768Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-08T22:24:43.000Z"
   }
 ]
