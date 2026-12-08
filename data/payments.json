@@ -11820,12 +11820,13 @@
     "method": "paga",
     "provider": "movantra",
     "reference": "rc_1795426445225_4e2dc51ed5",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "e4b72dcada6115ec481232893dad258422a95ed916a3b2c57951a8194cbf9701",
     "activation": true,
     "createdAt": "2026-11-23T09:34:06.462Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-11-23T10:24:06.461Z"
+    "activationExpiresAt": "2026-11-23T10:24:06.461Z",
+    "supersededAt": "2026-12-08T08:28:21.185Z"
   },
   {
     "id": "PAY-RIDELESSCHAT-0B2E22D6026D680B",
@@ -55009,5 +55010,26 @@
     "createdAt": "2026-12-08T08:25:21.718Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-08T08:55:21.000Z"
+  },
+  {
+    "id": "rc_1796718499282_a50c6c6aa5d3a7ea",
+    "reference": "MVTPGC20261208092819aea3287c",
+    "customerName": "Julius Adedeji",
+    "email": "roseveltdavis80@gmail.com",
+    "phone": "08167100744",
+    "passwordHash": "ec329ade189c22dc3f7c2b1ddc11a0e662d6d18a86278c16881f13a5d74b778d",
+    "amount": 5200,
+    "amountKobo": 520000,
+    "method": "checkout",
+    "provider": "movantra",
+    "accountNumber": "3430135047",
+    "accountName": "SKILLEDGE DIGITAL",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "2bb9462e40c31acb0ee18ae3852496544545e3e0021ab533d10c7a90afbe227c",
+    "activation": true,
+    "createdAt": "2026-12-08T08:28:21.185Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-08T08:58:20.000Z"
   }
 ]
