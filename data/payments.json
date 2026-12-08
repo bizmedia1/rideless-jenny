@@ -55199,5 +55199,26 @@
     "createdAt": "2026-12-08T12:53:13.083Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-08T13:23:12.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-481D7F0A2318BCB4",
+    "reference": "rc_1796735800469_dbd8300125a9",
+    "customerName": "Daniel lucky Ernest",
+    "email": "danielluckyernest@gmail.com",
+    "phone": "09164789163",
+    "passwordHash": "scrypt$e44e343e00f41bd5c846e4d57483936f$77af4a82e5e501fe4ca1523c58768338751eb3e100966eaf8e89ce068673fac4d23e7e55bca8d916ec10f64c335207cc5f1a058f1218c290fdbf36953788f2ab",
+    "amount": 5200,
+    "amountKobo": 520000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "0236045448",
+    "accountName": "SKILLEDGE DIGITAL",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "ca67b5bf1de38cf95ffed49e9c5a746194d9b57a259abc909259b7d141e46b4b",
+    "activation": true,
+    "createdAt": "2026-12-08T13:16:41.911Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-08T13:46:41.000Z"
   }
 ]
