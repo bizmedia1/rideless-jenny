@@ -6,7 +6,7 @@ const PAYMENTS_FILE = "data/payments.json";
 const USERS_FILE = "data/users.json";
 
 const ACTIVATION_PRICES_KOBO = [
-  10000,
+  370000,
   520000
 ];
 
