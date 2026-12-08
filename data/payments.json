@@ -55136,5 +55136,26 @@
     "createdAt": "2026-12-08T09:56:27.465Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-08T10:26:27.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-BDA536FB6F8D1A41",
+    "reference": "rc_1796728808558_9a019f010e3e",
+    "customerName": "Kekej. Ksjs",
+    "email": "oaos@gmail.com",
+    "phone": "08121518184",
+    "passwordHash": "scrypt$6275616cf63bba6a66a6fa6ed49a3208$45341848fcd7e7ed3c9e1229efa9a86d8800e4fcb312320abee01b438d459825bd0b1f3db9b1188f4a20c99fee6d0509222050e00b42ecd591835cff8fb08455",
+    "amount": 5200,
+    "amountKobo": 520000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "1252272375",
+    "accountName": "EDGEGROVE GLOBAL HUB CONNECT",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "e0c87bc4bb08b8522e55fbaddf1f8cc4854a05d667b54b1c8977b0af6d47619e",
+    "activation": true,
+    "createdAt": "2026-12-08T11:20:09.728Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-08T11:50:09.000Z"
   }
 ]
