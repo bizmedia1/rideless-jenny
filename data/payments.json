@@ -55278,11 +55278,33 @@
     "accountNumber": "0786295793",
     "accountName": "SKILLEDGE DIGITAL",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "d2d32c1a4f36af01ffc8c6934366dd2987fbc6c09910b472679e0d5e4af4b1cb",
     "activation": true,
     "createdAt": "2026-12-08T16:10:33.395Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-08T16:40:33.000Z"
+    "activationExpiresAt": "2026-12-08T16:40:33.000Z",
+    "supersededAt": "2026-12-08T16:13:16.554Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-31C1F4F2D4ACB0B6",
+    "reference": "rc_1796746395662_156875840165",
+    "customerName": "Oke Gift",
+    "email": "okeg9240@gmail.com",
+    "phone": "08089688112",
+    "passwordHash": "scrypt$efb5039604c0c92100ef9679822c4566$b24d48280178a35bc7ecae7cc8ed0d38df07532ffc8492be5c82f8cee95e1af349f79e517432ae4006b2bd039f1711c930191e8cfdf02038168e060c24e67319",
+    "amount": 5200,
+    "amountKobo": 520000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "3488105717",
+    "accountName": "SKILLEDGE DIGITAL",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "7d0c28efc567380a6818aec2e9fd1de210b4fa89cf71e05b87b7ac8305421eb4",
+    "activation": true,
+    "createdAt": "2026-12-08T16:13:16.554Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-08T16:43:16.000Z"
   }
 ]
