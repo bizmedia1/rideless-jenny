@@ -6,7 +6,7 @@ const PAYMENTS_FILE = "data/payments.json";
 const USERS_FILE = "data/users.json";
 
 const ACTIVATION_PRICES_KOBO = [
-  370000,
+  10000,
   520000
 ];
 
@@ -193,8 +193,6 @@ module.exports = async function handler(req, res) {
       });
     }
 
-    /* ALREADY APPROVED */
-
     if (payment.status === "approved") {
       return send(res, 200, {
         status: true,
@@ -202,8 +200,6 @@ module.exports = async function handler(req, res) {
         message: "Payment was already processed."
       });
     }
-
-    /* REJECT REPLACED PAYMENT ATTEMPTS */
 
     if (payment.status === "superseded") {
       return send(res, 409, {
@@ -219,12 +215,6 @@ module.exports = async function handler(req, res) {
         message: "This payment is not awaiting confirmation."
       });
     }
-
-    /*
-     * EXTRA PROTECTION:
-     * A newer payment for the same registration
-     * takes priority over this payment.
-     */
 
     const paymentEmail = normalizeEmail(payment.email);
     const paymentPhone = normalizePhone(payment.phone);
@@ -276,8 +266,6 @@ module.exports = async function handler(req, res) {
         message: "This payment has been replaced by a newer selection."
       });
     }
-
-    /* EXPIRY */
 
     if (
       !payment.activationExpiresAt ||
@@ -378,4 +366,3 @@ module.exports.config = {
     bodyParser: false
   }
 };
-          
