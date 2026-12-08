@@ -55433,5 +55433,26 @@
     "createdAt": "2026-12-08T18:36:48.960Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-08T19:06:48.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-F9B96244E61979C7",
+    "reference": "rc_1796755717746_fe4d956d4ba0",
+    "customerName": "Omeike blessing",
+    "email": "bestblessing971@gmail.com",
+    "phone": "08072515337",
+    "passwordHash": "scrypt$5fbe949e462e1f4195b0e74f5f51640d$778197440a93963dee08490cafc57eb7afffdc108bafcb5045ca8e27dc804e0c52b38dec0e729fb1b6857adb4551c27ee9d31c62df946818f9acd0453b6cbbd0",
+    "amount": 5200,
+    "amountKobo": 520000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "2154317496",
+    "accountName": "SKILLEDGE DIGITAL",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "e38056777cc072e54dc4476f720e666498c316789cb74ed0c97a9c9fb49e49d5",
+    "activation": true,
+    "createdAt": "2026-12-08T18:48:38.958Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-08T19:18:38.000Z"
   }
 ]
