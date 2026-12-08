@@ -55390,5 +55390,26 @@
     "createdAt": "2026-12-08T18:26:20.846Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-08T18:56:20.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-65B808EDC1654D92",
+    "reference": "rc_1796754913197_fda834b35c35",
+    "customerName": "Aladin Vivian",
+    "email": "aladinvivian3@gmail.com",
+    "phone": "08149424445",
+    "passwordHash": "scrypt$a02f82f88bd57dcb1afb4a4fe8361468$cfb12ee1e293b70932744715669300c0f82a994e41284648acc27dd2b2f116d3a4ef24034f41bb2413fc58e666f9f551529f07dc5d0ee017f908bd379ab9f2bb",
+    "amount": 5200,
+    "amountKobo": 520000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "1232383529",
+    "accountName": "SKILLEDGE DIGITAL",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "86dec2513bf0e16832d2ebf20bc8759eaf5e2f7bff8339fe83732829cfc1fe05",
+    "activation": true,
+    "createdAt": "2026-12-08T18:35:14.261Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-08T19:05:14.000Z"
   }
 ]
