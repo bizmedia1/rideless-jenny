@@ -55348,5 +55348,26 @@
     "createdAt": "2026-12-08T16:58:05.683Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-08T17:28:05.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-31DD2CAE2F364FA5",
+    "reference": "rc_1796749187270_0bf37a0b3f39",
+    "customerName": "Peter Rejoice",
+    "email": "peterrejoice320@gmail.com",
+    "phone": "07087524262",
+    "passwordHash": "scrypt$ee62bd5ba4281d7da756a76bd5039826$656241a5928100325564699c30e1ded7c3906f69f41b5997694797c53182e65c2207eeec627c06082fd601c20c21d1a259e111d405f22dd5108e5fdea07af799",
+    "amount": 5200,
+    "amountKobo": 520000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "0803795505",
+    "accountName": "SKILLEDGE DIGITAL",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "e7411e3155f513d3b86433fff4797ff5d4c075936d274c2dae409e34d4702d2b",
+    "activation": true,
+    "createdAt": "2026-12-08T16:59:48.497Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-08T17:29:48.000Z"
   }
 ]
