@@ -11,7 +11,7 @@ const USERS_FILE = "data/users.json";
 const SESSIONS_FILE = "data/sessions.json";
 
 const ACTIVATION_PRICES_KOBO = [
-  370000,
+  10000,
   520000
 ];
 
@@ -44,14 +44,6 @@ function safeCompare(a, b) {
   );
 }
 
-function normalizeEmail(value) {
-  return String(value || "").trim().toLowerCase();
-}
-
-function normalizePhone(value) {
-  return String(value || "").replace(/\D/g, "");
-}
-
 function createSession(user) {
   const token = crypto.randomBytes(32).toString("hex");
   const now = Date.now();
@@ -71,11 +63,6 @@ function createSession(user) {
       expiresAt
     }
   };
-}
-
-function makeUserId() {
-  return "RC-USER-" +
-    crypto.randomBytes(8).toString("hex").toUpperCase();
 }
 
 module.exports = async function handler(req, res) {
@@ -135,7 +122,7 @@ module.exports = async function handler(req, res) {
     const payment = payments.find(item =>
       item.id === paymentId &&
       item.provider === "movantra" &&
-      item.method === "checkout" &&
+      item.method === "paga" &&
       item.activation === true &&
       ACTIVATION_PRICES_KOBO.includes(
         Number(item.amountKobo)
@@ -155,8 +142,6 @@ module.exports = async function handler(req, res) {
       });
     }
 
-    /* SUPERSEDED */
-
     if (payment.status === "superseded") {
       return send(res, 200, {
         status: true,
@@ -164,30 +149,6 @@ module.exports = async function handler(req, res) {
         activated: false,
         message: "This payment has been replaced by a newly selected amount."
       });
-    }
-
-    /* EXISTING APPROVED PAYMENT */
-
-    if (payment.status === "approved") {
-      const activeUser = users.find(user =>
-        user.paymentId === payment.id &&
-        user.status === "active"
-      );
-
-      if (!activeUser || !activeUser.id) {
-        return send(res, 200, {
-          status: true,
-          paymentStatus: "pending",
-          activated: false
-        });
-      }
-
-      return await issueSession(
-        res,
-        activeUser,
-        sessions,
-        sessionsResult.sha
-      );
     }
 
     if (payment.status === "expired") {
@@ -198,56 +159,7 @@ module.exports = async function handler(req, res) {
       });
     }
 
-    /* VERIFY PAYMENT DIRECTLY WITH MOVANTRA */
-
-    if (!payment.reference) {
-      return send(res, 500, {
-        status: false,
-        message: "Missing checkout reference."
-      });
-    }
-
-    const verifyResponse = await fetch(
-      "https://api.movantrapay.com/v1/checkout/status/" +
-      encodeURIComponent(payment.reference),
-      {
-        method: "GET",
-        headers: {
-          "Accept": "application/json"
-        }
-      }
-    );
-
-    let verifyResult;
-
-    try {
-      verifyResult = await verifyResponse.json();
-    } catch {
-      verifyResult = {};
-    }
-
-    if (!verifyResponse.ok) {
-      console.error(
-        "[RIDELESSCHAT MOVANTRA VERIFY ERROR]",
-        verifyResult
-      );
-
-      return send(res, 200, {
-        status: true,
-        paymentStatus: "pending",
-        activated: false
-      });
-    }
-
-    const paid =
-      verifyResult.paid === true ||
-      (
-        String(verifyResult.state || "").toLowerCase() === "paid"
-      );
-
-    /* STILL PENDING */
-
-    if (!paid) {
+    if (payment.status !== "approved") {
       const expiry = payment.activationExpiresAt
         ? new Date(payment.activationExpiresAt).getTime()
         : 0;
@@ -280,75 +192,52 @@ module.exports = async function handler(req, res) {
       });
     }
 
-    /* PAYMENT CONFIRMED */
-
-    const paymentEmail = normalizeEmail(payment.email);
-    const paymentPhone = normalizePhone(payment.phone);
-
-    let activeUser = users.find(user =>
+    const activeUser = users.find(user =>
       user.paymentId === payment.id &&
       user.status === "active"
     );
 
-    if (!activeUser) {
-      const duplicateUser = users.find(user =>
-        user.status === "active" &&
-        (
-          normalizeEmail(user.email) === paymentEmail ||
-          normalizePhone(user.phone) === paymentPhone
-        )
-      );
-
-      if (duplicateUser) {
-        return send(res, 409, {
-          status: false,
-          paymentStatus: "pending",
-          activated: false,
-          message: "An account already exists with these details. Please contact support."
-        });
-      }
-
-      activeUser = {
-        id: makeUserId(),
-        fullName: payment.customerName,
-        name: payment.customerName,
-        email: paymentEmail,
-        phone: payment.phone,
-        passwordHash: payment.passwordHash,
-        status: "active",
-        paymentId: payment.id,
-        createdAt: new Date().toISOString(),
-        activatedAt: new Date().toISOString()
-      };
-
-      users.push(activeUser);
-
-      await writeJSON(
-        USERS_FILE,
-        users,
-        usersResult.sha
-      );
+    if (!activeUser || !activeUser.id) {
+      return send(res, 200, {
+        status: true,
+        paymentStatus: "pending",
+        activated: false
+      });
     }
 
-    payment.status = "approved";
-    payment.processedAt = new Date().toISOString();
-    payment.approvalSource = "movantra_checkout_status";
+    const now = Date.now();
 
-    // Do not retain the registration password hash in the payment record.
-    delete payment.passwordHash;
+    sessions = sessions.filter(session => {
+      const expiry = new Date(
+        session.expiresAt
+      ).getTime();
+
+      return Number.isFinite(expiry) && expiry > now;
+    });
+
+    const newSession = createSession(activeUser);
+
+    sessions.push(newSession.session);
 
     await writeJSON(
-      PAYMENTS_FILE,
-      payments,
-      paymentsResult.sha
-    );
-
-    return await issueSession(
-      res,
-      activeUser,
+      SESSIONS_FILE,
       sessions,
       sessionsResult.sha
     );
+
+    return send(res, 200, {
+      status: true,
+      paymentStatus: "approved",
+      activated: true,
+      token: newSession.token,
+      expiresAt: newSession.session.expiresAt,
+      user: {
+        id: activeUser.id,
+        name: activeUser.name || activeUser.fullName || "",
+        email: activeUser.email || "",
+        phone: activeUser.phone || ""
+      }
+    });
 
   } catch (error) {
     console.error(
@@ -362,44 +251,3 @@ module.exports = async function handler(req, res) {
     });
   }
 };
-
-async function issueSession(
-  res,
-  activeUser,
-  sessions,
-  sessionsSha
-) {
-  const now = Date.now();
-
-  sessions = sessions.filter(session => {
-    const expiry = new Date(
-      session.expiresAt
-    ).getTime();
-
-    return Number.isFinite(expiry) && expiry > now;
-  });
-
-  const newSession = createSession(activeUser);
-
-  sessions.push(newSession.session);
-
-  await writeJSON(
-    SESSIONS_FILE,
-    sessions,
-    sessionsSha
-  );
-
-  return send(res, 200, {
-    status: true,
-    paymentStatus: "approved",
-    activated: true,
-    token: newSession.token,
-    expiresAt: newSession.session.expiresAt,
-    user: {
-      id: activeUser.id,
-      name: activeUser.name || activeUser.fullName || "",
-      email: activeUser.email || "",
-      phone: activeUser.phone || ""
-    }
-  });
-}
