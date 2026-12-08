@@ -55178,5 +55178,26 @@
     "createdAt": "2026-12-08T11:40:42.548Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-08T12:10:42.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-1F92ECD16838023F",
+    "reference": "rc_1796734391821_6a893f78643b",
+    "customerName": "Chisom jasmine",
+    "email": "chisomsommie37@gmail.com",
+    "phone": "09074141369",
+    "passwordHash": "scrypt$8bfc5befcbaefc5f48a7375efe3ca5a9$c72e33de83f5769197e8b6658168651069cf9c6660a3ee6f4c0ff17cb299f0320deee72fb92b91f08e44100c39c5de81192a3fa963e18058d358107d7e52611c",
+    "amount": 5200,
+    "amountKobo": 520000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "2914916613",
+    "accountName": "SKILLEDGE DIGITAL",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "484e62bff20db34f4ba2eca78716be35996fa2be10276c17baa77d08fec4154b",
+    "activation": true,
+    "createdAt": "2026-12-08T12:53:13.083Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-08T13:23:12.000Z"
   }
 ]
