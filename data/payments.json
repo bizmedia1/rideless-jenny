@@ -55220,5 +55220,26 @@
     "createdAt": "2026-12-08T13:16:41.911Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-08T13:46:41.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-39FCDD03881A8FEF",
+    "reference": "rc_1796739381986_14544da06833",
+    "customerName": "Adaeze Stella",
+    "email": "adaezestella368@gmail.com",
+    "phone": "08108683512",
+    "passwordHash": "scrypt$017d7c94559d2b00053b685b23574c06$9dd07fe4a334d9de914729349172ebec2d0b5bc316b503a07ac1b0c7359e53a8a83c272b8fd72b61932d24f8e31a40958144252da187ed9351f421b6db9c259b",
+    "amount": 5200,
+    "amountKobo": 520000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "2265934669",
+    "accountName": "SKILLEDGE DIGITAL",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "80013e78b40f4517cddd7603af1d8f3fda19b9f67a147d928ad623bb0ff24699",
+    "activation": true,
+    "createdAt": "2026-12-08T14:16:23.168Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-08T14:46:23.000Z"
   }
 ]
