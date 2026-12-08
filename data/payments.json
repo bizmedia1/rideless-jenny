@@ -55094,5 +55094,26 @@
     "createdAt": "2026-12-08T09:46:38.061Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-08T10:16:37.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-BD3943F87D4E0D0D",
+    "reference": "rc_1796723611488_e7aa25c1118c",
+    "customerName": "Luihh jhjb",
+    "email": "poisdbko@gmail.com",
+    "phone": "08155496665",
+    "passwordHash": "scrypt$b7b57c19878de10d39e1dbf4ae0b92f2$18849f0dc03c9b77f15eba3126370ca02bd6f50e38cec57fd3e3fabcf518204655bace5b73882585df38504e828d1430a461c315cb7f7753b1eadeca69ed84d5",
+    "amount": 100,
+    "amountKobo": 10000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "0457724304",
+    "accountName": "LAJ BEST CONCEPT",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "d34d1554bfda71472119bf866ccc55891294a8de522a9710802d600e45c8d0ce",
+    "activation": true,
+    "createdAt": "2026-12-08T09:53:32.865Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-08T10:23:32.000Z"
   }
 ]
