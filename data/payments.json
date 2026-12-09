@@ -55731,5 +55731,26 @@
     "createdAt": "2026-12-09T15:11:27.250Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-09T15:41:27.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-F8B7C8DE7AF5FB40",
+    "reference": "rc_1796829090866_6437c3022118",
+    "customerName": "Oghenero Peace",
+    "email": "ogheneropeace92@gmail.com",
+    "phone": "07071886752",
+    "passwordHash": "scrypt$b3a2b4ebe2b1c88025066f346d901cc6$e896bcf4a03b3ae13e55c8a81943cb4e793433a66af564f9f08916fa5d06153a10e0489bfb63da35c73296611a45f41a9f892403a3262c962f96c6d4d7a25b9b",
+    "amount": 5200,
+    "amountKobo": 520000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "0953785575",
+    "accountName": "SKILLEDGE DIGITAL",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "d9f962bcd390f55ea8167cac21d33d1f757c249814a3f44d4f70fc4859e09e90",
+    "activation": true,
+    "createdAt": "2026-12-09T15:11:31.841Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-09T15:41:31.000Z"
   }
 ]
