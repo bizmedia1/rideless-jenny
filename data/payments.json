@@ -55705,12 +55705,13 @@
     "accountNumber": "0833317564",
     "accountName": "SKILLEDGE DIGITAL",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "0ddde5bafb1adfa66df280a8c88b04a74d162b4c946628ee12677332ef6f9629",
     "activation": true,
     "createdAt": "2026-12-09T14:58:12.363Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-09T15:28:12.000Z"
+    "activationExpiresAt": "2026-12-09T15:28:12.000Z",
+    "supersededAt": "2026-12-09T22:32:15.764Z"
   },
   {
     "id": "PAY-RIDELESSCHAT-9D1BCB5C9B0CBBD9",
@@ -55966,5 +55967,26 @@
     "createdAt": "2026-12-09T21:16:12.464Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-09T21:46:12.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-CD4E093D6295506D",
+    "reference": "rc_1796855534700_8cf75504f4bd",
+    "customerName": "Ogochukwu Obiagwu",
+    "email": "ogochukwuobiagwu1@gmail.com",
+    "phone": "07035095720",
+    "passwordHash": "scrypt$497795ceb69c4d2146321aac353b4632$c2b50ea1cc6c7e79c6ec803a1ca4097f375b7d1d95c4f337522d794d00981b327768aa8669ae1bcd71243c917261f23ced08bd70596edb6e547a341bae9abcf3",
+    "amount": 5200,
+    "amountKobo": 520000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "3005346300",
+    "accountName": "SKILLEDGE DIGITAL",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "3679930681eb353438907e7c954636c967f49392c10a57f8aeccb16b21c73ba2",
+    "activation": true,
+    "createdAt": "2026-12-09T22:32:15.764Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-09T23:02:15.000Z"
   }
 ]
