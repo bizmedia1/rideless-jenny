@@ -55774,5 +55774,26 @@
     "createdAt": "2026-12-09T15:13:18.014Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-09T15:43:17.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-4D54F16BE47D9CC5",
+    "reference": "rc_1796830006605_f963318133cd",
+    "customerName": "Okenike Janet Fifameh",
+    "email": "janetokenike@gmail.com",
+    "phone": "08141987494",
+    "passwordHash": "scrypt$c6440d4df154f75d5cc762e349819774$d3a3255980dbe3a0fca99f8f1f39fa50fb96f4748e17def704798ed2a4d5006fc25ba715bce5f1e1cd3d53187e19ead9d9ee7a1cfaa034a235a501c673c180f0",
+    "amount": 5200,
+    "amountKobo": 520000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "2554955287",
+    "accountName": "SKILLEDGE DIGITAL",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "a6b930b128c8c2d168bb42c025d1f72e7597871b10d9c42215c6a7c1ed4f4bab",
+    "activation": true,
+    "createdAt": "2026-12-09T15:26:47.621Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-09T15:56:47.000Z"
   }
 ]
