@@ -55581,5 +55581,26 @@
     "createdAt": "2026-12-09T02:56:14.104Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-09T03:26:13.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-91C885B9D67D59F5",
+    "reference": "rc_1796805846165_00c91c5e0288",
+    "customerName": "Deborah",
+    "email": "seyishina108@gmail.com",
+    "phone": "07054153239",
+    "passwordHash": "scrypt$e76d5624e73a00cfc88ae91d75921ab9$0327c887ebbf15a53de944a692bfd2ae6269189bedd525043283bc7fe60761d0065fd3d4d5c9cfefdf272d547226d6205a9f973cb0428e746153a57fb56f941b",
+    "amount": 5200,
+    "amountKobo": 520000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "2273941785",
+    "accountName": "SKILLEDGE DIGITAL",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "4d1520d1b3dc8bce63633cc3c7096634930c01218e4788fffc42e831ddc8e12f",
+    "activation": true,
+    "createdAt": "2026-12-09T08:44:07.621Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-09T09:14:07.000Z"
   }
 ]
