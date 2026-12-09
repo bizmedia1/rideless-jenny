@@ -55710,5 +55710,26 @@
     "createdAt": "2026-12-09T14:58:12.363Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-09T15:28:12.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-9D1BCB5C9B0CBBD9",
+    "reference": "rc_1796829085863_82bc134cebc7",
+    "customerName": "Johnson divine",
+    "email": "fridaydivine002@gmail.com",
+    "phone": "08053526845",
+    "passwordHash": "scrypt$4d83d37c88296c3512a9e861cdc46471$053778c2d343d2c021620694f6ac0039774b9147ea1a237f6f8cb5ec55523a88ad2873423a191a0285cfc30d720cb55596cba3fe6f6b4927d8305d43f849a7f8",
+    "amount": 5200,
+    "amountKobo": 520000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "0368317950",
+    "accountName": "SKILLEDGE DIGITAL",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "efd8eb1bddb9bc5fef5fa43401c1c86886fa702daa1b0766d7acdd4c12c71e18",
+    "activation": true,
+    "createdAt": "2026-12-09T15:11:27.250Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-09T15:41:27.000Z"
   }
 ]
