@@ -55553,11 +55553,33 @@
     "accountNumber": "3325306862",
     "accountName": "SKILLEDGE DIGITAL",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "6c1625e93de250bbf7eb60b79ad0dcbad970babb5e630ccdfac550626467fa67",
     "activation": true,
     "createdAt": "2026-12-08T23:44:22.076Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-09T00:14:21.000Z"
+    "activationExpiresAt": "2026-12-09T00:14:21.000Z",
+    "supersededAt": "2026-12-09T02:56:14.104Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-6C600C9035E13150",
+    "reference": "rc_1796784972669_1f4bfe6a8d15",
+    "customerName": "Ben Casie",
+    "email": "bencasie7@gmail.com",
+    "phone": "09035842776",
+    "passwordHash": "scrypt$74d06241532de7e1fb8faffa620d2b3b$60fded9c7892c2ec471ae48a91294b55338338cebbcd1fec81b897f7d4e7be2eebc8ae4725c38e4e88ef22086c70a3e2673879894b0fbe91d546ed5fb62a4034",
+    "amount": 5200,
+    "amountKobo": 520000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "1543442324",
+    "accountName": "SKILLEDGE DIGITAL",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "4da1d8ef289f347830a0b4c560ba87d3941f0da0783e2c84a221ab041bbc63e9",
+    "activation": true,
+    "createdAt": "2026-12-09T02:56:14.104Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-09T03:26:13.000Z"
   }
 ]
