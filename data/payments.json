@@ -55988,5 +55988,26 @@
     "createdAt": "2026-12-09T22:32:15.764Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-09T23:02:15.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-F4769B02FA8F2D24",
+    "reference": "rc_1796857186214_9cd8b79595f8",
+    "customerName": "Matthew Samuel",
+    "email": "midematthew442@gmail.com",
+    "phone": "08079674553",
+    "passwordHash": "scrypt$dfa6697a29fad61b1ebb07f886856d2a$39d499cfb01f08b03bbe0ce38d4c3a16c52cd7f62c2a11b630e76474305ce00eda4ac1cf39e4fec97a93bad49236cc4026ffb8ee0fd07670b099aaa812447e6f",
+    "amount": 5200,
+    "amountKobo": 520000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "2821774388",
+    "accountName": "SKILLEDGE DIGITAL",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "a1009df3e63ac6b76289107ac1636ea73e708eaa8e068e11f82de5839d68c007",
+    "activation": true,
+    "createdAt": "2026-12-09T22:59:47.440Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-09T23:29:47.000Z"
   }
 ]
