@@ -55602,5 +55602,26 @@
     "createdAt": "2026-12-09T08:44:07.621Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-09T09:14:07.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-9061B75BDC813C06",
+    "reference": "rc_1796805985069_9b138e706221",
+    "customerName": "Fatimoh gbemisola ogunde",
+    "email": "ogundekafayat@gmail.com",
+    "phone": "09128397555",
+    "passwordHash": "scrypt$fa0b0ed646dbcb2a67599756d0bb55ae$82dd0b0e695569586bd29e0a604f336c6fc19512b51256fc73f84a17c50981819f8915c4bf362fcff3f9205336d4e61015bf157625e2c6cbfe24c56d28f83c6b",
+    "amount": 5200,
+    "amountKobo": 520000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "1117254025",
+    "accountName": "SKILLEDGE DIGITAL",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "9f14dcecdfb6e1acc8e50ef98603ecea1bd69b90567f73f7b69090599a05c56e",
+    "activation": true,
+    "createdAt": "2026-12-09T08:46:27.068Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-09T09:16:26.000Z"
   }
 ]
