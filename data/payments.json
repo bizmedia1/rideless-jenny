@@ -55746,11 +55746,33 @@
     "accountNumber": "0953785575",
     "accountName": "SKILLEDGE DIGITAL",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "d9f962bcd390f55ea8167cac21d33d1f757c249814a3f44d4f70fc4859e09e90",
     "activation": true,
     "createdAt": "2026-12-09T15:11:31.841Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-09T15:41:31.000Z"
+    "activationExpiresAt": "2026-12-09T15:41:31.000Z",
+    "supersededAt": "2026-12-09T15:13:18.014Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-7744C6BEAA910026",
+    "reference": "rc_1796829196622_16a146931013",
+    "customerName": "Oghenero Peace",
+    "email": "ogheneropeace92@gmail.com",
+    "phone": "07071886752",
+    "passwordHash": "scrypt$bc1ab6ee91700b5fc7e6c193620d78e8$5657123b809c20bad327602adb68a2e056b5337e63d1430bd7c59e0a56051b35717db6af93945635c2eff936cd9bcb54f4fdae1ba85765c266420b395b6583f1",
+    "amount": 5200,
+    "amountKobo": 520000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "1224057548",
+    "accountName": "SKILLEDGE DIGITAL",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "64b7da41c4571de56d0d50885c4c4bcce9a1f442cca202adb1403d306e963a9c",
+    "activation": true,
+    "createdAt": "2026-12-09T15:13:18.014Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-09T15:43:17.000Z"
   }
 ]
