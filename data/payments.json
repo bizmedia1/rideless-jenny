@@ -55837,5 +55837,26 @@
     "createdAt": "2026-12-09T18:35:17.570Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-09T19:05:17.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-35A92F7A23DCCAE6",
+    "reference": "rc_1796841353085_ef08dfaf7cfd",
+    "customerName": "Ambrose Manger",
+    "email": "ambrosemanger01@gmail.com",
+    "phone": "09067366889",
+    "passwordHash": "scrypt$f5891dcb565d348be7ebe7b8b92ae5a1$efc90194cfcad03535362b1ee4d0c058d670ef35c1b6d6901f3ccdff864e8da6f63243c3ddae11c694f4891c22bf4cae035badecfbcc5c35bdf47c4b4ea996f2",
+    "amount": 5200,
+    "amountKobo": 520000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "0637883988",
+    "accountName": "SKILLEDGE DIGITAL",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "66c6483b4491a5caf19e199a5ab15e36368cf4485f219bacc71bcf88975548e0",
+    "activation": true,
+    "createdAt": "2026-12-09T18:35:54.392Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-09T19:05:54.000Z"
   }
 ]
