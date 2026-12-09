@@ -54450,12 +54450,13 @@
     "accountNumber": "2077984676",
     "accountName": "LAJ BEST CONCEPT",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "eb4490c5d24e2c8aa068198a1e83ad72a49db262fb06ec17af11c4fead3222fe",
     "activation": true,
     "createdAt": "2026-12-06T21:01:30.123Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-06T21:31:29.000Z"
+    "activationExpiresAt": "2026-12-06T21:31:29.000Z",
+    "supersededAt": "2026-12-09T14:58:12.363Z"
   },
   {
     "id": "rc_1796593758785_8c70f4e60737cd8a",
@@ -55688,5 +55689,26 @@
     "createdAt": "2026-12-09T13:35:48.531Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-09T14:05:48.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-F7A61C81E0D40236",
+    "reference": "rc_1796828291085_911815892023",
+    "customerName": "Obiagwu ogochukwu Agatha",
+    "email": "ogochukwuobiagwu1@gmail.com",
+    "phone": "07035095720",
+    "passwordHash": "scrypt$756a885da115d068d43ee2d0bb2b9ad5$02112d46375af7c8208b0652491975c13d2d51afc51548bfc4922ab403d3c728d590cec3cc2da869fecc66cc5e56d9a67c6997b60bf01eb805f4ce6c353e1dea",
+    "amount": 5200,
+    "amountKobo": 520000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "0833317564",
+    "accountName": "SKILLEDGE DIGITAL",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "0ddde5bafb1adfa66df280a8c88b04a74d162b4c946628ee12677332ef6f9629",
+    "activation": true,
+    "createdAt": "2026-12-09T14:58:12.363Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-09T15:28:12.000Z"
   }
 ]
