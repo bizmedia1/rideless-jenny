@@ -55831,12 +55831,13 @@
     "accountNumber": "2097470663",
     "accountName": "SKILLEDGE DIGITAL",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "6e081134cb09e1bd9e87591c2e6d3ed0045b5ee5734810f46bc608666547b29a",
     "activation": true,
     "createdAt": "2026-12-09T18:35:17.570Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-09T19:05:17.000Z"
+    "activationExpiresAt": "2026-12-09T19:05:17.000Z",
+    "supersededAt": "2026-12-09T20:49:18.362Z"
   },
   {
     "id": "PAY-RIDELESSCHAT-35A92F7A23DCCAE6",
@@ -55901,5 +55902,26 @@
     "createdAt": "2026-12-09T18:56:15.990Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-09T19:26:15.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-8BF0994EAE78649B",
+    "reference": "rc_1796849357374_c8913c25c09f",
+    "customerName": "Ivy otiono",
+    "email": "ivy.otiono1@gmail.com",
+    "phone": "09031249634",
+    "passwordHash": "scrypt$2e4189af0fe5e3d3ef922512e508f9e3$76a739d5778ad070964c286cd679073ee6f24bc3511860bb161cbe16876752bc7720ab2f43b326db40358749ccfb23db9c97eeb9c0b75394d388a1ef64d301cf",
+    "amount": 5200,
+    "amountKobo": 520000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "1582413675",
+    "accountName": "SKILLEDGE DIGITAL",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "3151dc903e35bcbff01611d7593e6bb2bd4fa8bbb474dde198f80cd0bc51a0ec",
+    "activation": true,
+    "createdAt": "2026-12-09T20:49:18.362Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-09T21:19:18.000Z"
   }
 ]
