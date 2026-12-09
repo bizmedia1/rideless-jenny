@@ -55623,5 +55623,26 @@
     "createdAt": "2026-12-09T08:46:27.068Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-09T09:16:26.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-4B36766F6AEA6B6F",
+    "reference": "rc_1796809626984_f7b058751dc5",
+    "customerName": "Mark Mary",
+    "email": "mary2007mark@gmail.com",
+    "phone": "08104692286",
+    "passwordHash": "scrypt$aee4023afac99b56201cc6b0c88cff81$59b1e987cea500f3cffb905636cdfb96487aa5d2c44b6b2bfbf1c54a90ac9c0df621d082d8a8528d441172e73d493aeb3d0245ae519f53c1f64f6454fed42244",
+    "amount": 5200,
+    "amountKobo": 520000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "1653816828",
+    "accountName": "SKILLEDGE DIGITAL",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "3f887cdc2e05f02485da028b61315971130ecf5d7ce1c828beab145373e04de7",
+    "activation": true,
+    "createdAt": "2026-12-09T09:47:08.139Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-09T10:17:07.000Z"
   }
 ]
