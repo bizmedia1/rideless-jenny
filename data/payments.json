@@ -55795,5 +55795,26 @@
     "createdAt": "2026-12-09T15:26:47.621Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-09T15:56:47.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-31C7CFC1D31809C9",
+    "reference": "rc_1796837375641_8e93d1bcb53e",
+    "customerName": "OLAOYE MUTIU ALABI",
+    "email": "olaoyem86@gmail.com",
+    "phone": "2348054492103",
+    "passwordHash": "scrypt$5f214f0a8f49bb73f48f29678d77c9a6$a0ac3155e7dfed06040b50d83eb50db9b35692990fa77c700146f3bd1e1cee93afad4559eb89e436c598da62b9c0919df40d2b62ae2979828a95f213b745b8c0",
+    "amount": 5200,
+    "amountKobo": 520000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "0850073971",
+    "accountName": "SKILLEDGE DIGITAL",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "f9c1091c35c48a329050ab8ca85c55885a0a3ce244f412f662969de6f8ee23d4",
+    "activation": true,
+    "createdAt": "2026-12-09T17:29:36.636Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-09T17:59:36.000Z"
   }
 ]
