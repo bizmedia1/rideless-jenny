@@ -55880,5 +55880,26 @@
     "createdAt": "2026-12-09T18:37:04.668Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-09T19:07:04.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-3443F0005A24A949",
+    "reference": "rc_1796842574907_447e555329fb",
+    "customerName": "Veronica Monday",
+    "email": "veronicamonday26@gmail.com",
+    "phone": "07089002822",
+    "passwordHash": "scrypt$2e8c8cdb96c41321320f8129be86e654$139b6cab5f16c55652d912ae6243d9baf5059e86d5f4ce56dbbcde6dfe49f6a4c97b7fbc024647eb0ca2eb4db868a463620794013067019227a56ac392ca2742",
+    "amount": 5200,
+    "amountKobo": 520000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "1301704369",
+    "accountName": "SKILLEDGE DIGITAL",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "875b18305e9652a4ba4b0087c3e7af42d5e1a6901722f886db8aed7363cbaeac",
+    "activation": true,
+    "createdAt": "2026-12-09T18:56:15.990Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-09T19:26:15.000Z"
   }
 ]
