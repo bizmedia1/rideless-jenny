@@ -55945,5 +55945,26 @@
     "createdAt": "2026-12-09T21:02:46.145Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-09T21:32:45.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-FF9BDDF576E55095",
+    "reference": "rc_1796850971136_76b12b989ef8",
+    "customerName": "Stanley Asuquo",
+    "email": "stanleys71670823@gmail.com",
+    "phone": "08133647862",
+    "passwordHash": "scrypt$e13a0a1e2c24b6e788e803f08e1715aa$e8ee003521e1d6869bce44effb54791fe6cedc7f71e7ac858628287c5a08cf6eb3bc82fe08a68e289cbfb4600157555c65b820d202b01c23c464451c962870d0",
+    "amount": 5200,
+    "amountKobo": 520000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "1863938279",
+    "accountName": "SKILLEDGE DIGITAL",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "94284f6047b92939835d679461a5bfe216aa4663b0a000764be4b07a3696c7b2",
+    "activation": true,
+    "createdAt": "2026-12-09T21:16:12.464Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-09T21:46:12.000Z"
   }
 ]
