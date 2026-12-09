@@ -55816,5 +55816,26 @@
     "createdAt": "2026-12-09T17:29:36.636Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-09T17:59:36.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-F92E7921D53E460A",
+    "reference": "rc_1796841316350_4cd22cffd8a5",
+    "customerName": "Ivy Otiono",
+    "email": "ivy.otiono1@gmail.com",
+    "phone": "09031249634",
+    "passwordHash": "scrypt$fbded994e5b8468298a2e084c229e5c8$d2c5612755b12a3d8a2588fbb08afad501287a53f5dedaca0184abcf793fab7cffff8a18a647e764fc04a9f099a832b243287ddddaa69bf2040b13946214f6f6",
+    "amount": 5200,
+    "amountKobo": 520000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "2097470663",
+    "accountName": "SKILLEDGE DIGITAL",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "6e081134cb09e1bd9e87591c2e6d3ed0045b5ee5734810f46bc608666547b29a",
+    "activation": true,
+    "createdAt": "2026-12-09T18:35:17.570Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-09T19:05:17.000Z"
   }
 ]
