@@ -67386,7 +67386,7 @@
     "customerName": "Abosede",
     "email": "victoriaadekanbi905@gmail.com",
     "phone": "09164175543",
-    "passwordHash": "scrypt$041d4cad9dc7df80a8766e51496c518e$8ac38afe0b4402aa64fbdf4f2ba3fdf6a909f9c1cdb0a920f2be7b8de6dae847a96057e23211b1de03b2f1bf6580af1c84aff959fe32fab4fa3f773df7ec642a",
+    "passwordHash": null,
     "amount": 3700,
     "amountKobo": 370000,
     "method": "paga",
@@ -67394,12 +67394,13 @@
     "accountNumber": "0455859512",
     "accountName": "TIME STONE PLC",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "approved",
     "statusTokenHash": "9fd3ce2d6ac1e01815b231e0dd834117673e699c36c0bcb1495b54f7aacd254c",
     "activation": true,
     "createdAt": "2026-12-10T21:13:44.540Z",
-    "processedAt": null,
-    "activationExpiresAt": "2026-12-10T21:43:44.000Z"
+    "processedAt": "2026-12-10T21:17:09.919Z",
+    "activationExpiresAt": "2026-12-10T21:43:44.000Z",
+    "approvalSource": "movantra_webhook"
   },
   {
     "id": "PAY-RIDELESSCHAT-0A9922CA5D6F613E",
