@@ -35889,12 +35889,13 @@
     "method": "paga",
     "provider": "movantra",
     "reference": "rc_1796216744363_7cc45e78e3",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "c9d2088154e10e5f5cabc06ffc73f57c6e8d06d97656b5f30d90007bc7476590",
     "activation": true,
     "createdAt": "2026-12-02T13:05:45.641Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-02T13:55:45.641Z"
+    "activationExpiresAt": "2026-12-02T13:55:45.641Z",
+    "supersededAt": "2026-12-10T20:39:20.467Z"
   },
   {
     "id": "PAY-RIDELESSCHAT-717532E46B3CA9EF",
@@ -65873,5 +65874,26 @@
     "createdAt": "2026-12-10T20:39:12.197Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-10T21:09:12.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-54FAFE4579C3FBC7",
+    "reference": "rc_1796935159393_088fcdc5787e",
+    "customerName": "Kindness",
+    "email": "okparakindness4@gmail.com",
+    "phone": "09154540815",
+    "passwordHash": "scrypt$31dd755ec1dc44bc84af201e5e4479ec$c01c8ecd647fef42487c77fa0783c8716cfecdf8e3aaabc275e42d0b1f0bb50b1a22d0a2777908dfd950fd8e3e497dac79ded384b87de1070a89dd97d426a268",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "2269733781",
+    "accountName": "TIME STONE PLC",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "f4479a0c034276182f7e25fdfd1ff8221090ffdb67140e163a99ff765b5683c1",
+    "activation": true,
+    "createdAt": "2026-12-10T20:39:20.467Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-10T21:09:20.000Z"
   }
 ]
