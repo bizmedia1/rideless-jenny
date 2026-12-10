@@ -64634,7 +64634,7 @@
     "customerName": "Chukwunyere Glory",
     "email": "chukwunyereglory13@gmail.com",
     "phone": "08106770141",
-    "passwordHash": "scrypt$3978ed316462a8cedb198d608f92ad4a$f385bc0791aa7ca710afb394bcafde67b750b6708aa2c51d70fdbb22c927edd2d08d038cdcf8da1831f4b5c74610b43a7e899bd3ba59ee76a397952cb721257c",
+    "passwordHash": null,
     "amount": 3700,
     "amountKobo": 370000,
     "method": "paga",
@@ -64642,12 +64642,13 @@
     "accountNumber": "1090260224",
     "accountName": "TIME STONE PLC",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "approved",
     "statusTokenHash": "565fe33dbe12f9478b4417dcc6bed0680bae78cd355f1b9016cca9c857162254",
     "activation": true,
     "createdAt": "2026-12-10T20:24:21.553Z",
-    "processedAt": null,
-    "activationExpiresAt": "2026-12-10T20:54:20.000Z"
+    "processedAt": "2026-12-10T20:25:48.520Z",
+    "activationExpiresAt": "2026-12-10T20:54:20.000Z",
+    "approvalSource": "movantra_webhook"
   },
   {
     "id": "PAY-RIDELESSCHAT-81DB359B75DF919E",
