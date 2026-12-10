@@ -60971,11 +60971,33 @@
     "accountNumber": "1112615894",
     "accountName": "TIME STONE PLC",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "a0ffb5dbdad6278e809626e00831a9552bbbb6f15225c91fb7036606f85b3611",
     "activation": true,
     "createdAt": "2026-12-10T18:00:56.981Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-10T18:30:56.000Z"
+    "activationExpiresAt": "2026-12-10T18:30:56.000Z",
+    "supersededAt": "2026-12-10T18:01:02.388Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-68C3B9C8B718119A",
+    "reference": "rc_1796925661363_b9ebab3d8ace",
+    "customerName": "Gift Monday Egede",
+    "email": "egedegift4@gmail.com",
+    "phone": "09066085135",
+    "passwordHash": "scrypt$0529a3211e847179b6e4e6f549b70da8$7016265de53ba8e9c50b4bd7e63a95757339a1b2bd43c6d8b2e9cc4db0892a09850da567e194f4fe23d5b1635798792c35c6adb4677dfddce78f0def338b733a",
+    "amount": 5200,
+    "amountKobo": 520000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "1891619115",
+    "accountName": "TIME STONE PLC",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "a08b993d2d61faf79391ce61bbce77fbc88db55ab92ade27a9f825d49c3e42a8",
+    "activation": true,
+    "createdAt": "2026-12-10T18:01:02.388Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-10T18:31:02.000Z"
   }
 ]
