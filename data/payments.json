@@ -51846,12 +51846,13 @@
     "accountNumber": "3273943968",
     "accountName": "LAJ BEST CONCEPT",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "e90d66f6a97620d91eaaa3e358973c74b948d1f70a2780eb41ed0c4c8ef14267",
     "activation": true,
     "createdAt": "2026-12-05T19:15:13.166Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-05T19:45:12.000Z"
+    "activationExpiresAt": "2026-12-05T19:45:12.000Z",
+    "supersededAt": "2026-12-10T17:31:34.484Z"
   },
   {
     "id": "rc_1796498605683_8245fc7ce7f9afa1",
@@ -57803,5 +57804,26 @@
     "createdAt": "2026-12-10T17:31:29.138Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-10T18:01:28.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-F35762CAC7A86B42",
+    "reference": "rc_1796923893513_cb88fc6420ac",
+    "customerName": "Nwankwoala silver Ugochi",
+    "email": "silvernwankwoala@gmail.com",
+    "phone": "09067384690",
+    "passwordHash": "scrypt$3683722f785a4f2a4305956ecb81f500$17ea28b0da2d0c1f1a0ef343af4cc337ae966d2ebd9b7171e6efc9d1623ba1e27e5db0a956c87476bcfc3d11d976ab927c9339d6e9e6720e1928a25967160304",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "1987818820",
+    "accountName": "TIME STONE PLC",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "757d4d99297b4f347be3ba9fa21aad425189798b0cda6b39fb69991d57f8d310",
+    "activation": true,
+    "createdAt": "2026-12-10T17:31:34.484Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-10T18:01:34.000Z"
   }
 ]
