@@ -60324,12 +60324,13 @@
     "accountNumber": "3696631518",
     "accountName": "TIME STONE PLC",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "09f09272e8350c12cf3ee28fc3eb45ce56e5b22e557979ccb1b41987bb8b705e",
     "activation": true,
     "createdAt": "2026-12-10T17:55:59.288Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-10T18:25:58.000Z"
+    "activationExpiresAt": "2026-12-10T18:25:58.000Z",
+    "supersededAt": "2026-12-10T17:56:21.768Z"
   },
   {
     "id": "PAY-RIDELESSCHAT-444B016641918241",
@@ -60351,5 +60352,26 @@
     "createdAt": "2026-12-10T17:56:04.697Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-10T18:26:04.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-18780EB11D597375",
+    "reference": "rc_1796925379948_ba5006c57e82",
+    "customerName": "Araba Akomah Quaye -Essilfie",
+    "email": "essilfiearaba393@gmail.com",
+    "phone": "2330503549073",
+    "passwordHash": "scrypt$3319c104e5521187b48f0f6bef2dde70$8ce6f9b89c80637f2fad4d09827538719c3422b36f1a56195c3573c65a7f98bc586459b8ed3c0639e8fc71d814846b3cf13754fa51843222256db184eb252cee",
+    "amount": 5200,
+    "amountKobo": 520000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "0559346668",
+    "accountName": "TIME STONE PLC",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "082ac29b25f8e64eca892382c1866a8b7eba0040307bc7c39a94237798cfe022",
+    "activation": true,
+    "createdAt": "2026-12-10T17:56:21.768Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-10T18:26:21.000Z"
   }
 ]
