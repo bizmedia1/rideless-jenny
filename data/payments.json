@@ -55201,12 +55201,13 @@
     "accountNumber": "2914916613",
     "accountName": "SKILLEDGE DIGITAL",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "484e62bff20db34f4ba2eca78716be35996fa2be10276c17baa77d08fec4154b",
     "activation": true,
     "createdAt": "2026-12-08T12:53:13.083Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-08T13:23:12.000Z"
+    "activationExpiresAt": "2026-12-08T13:23:12.000Z",
+    "supersededAt": "2026-12-10T17:20:33.416Z"
   },
   {
     "id": "PAY-RIDELESSCHAT-481D7F0A2318BCB4",
@@ -56604,5 +56605,26 @@
     "createdAt": "2026-12-10T17:20:25.616Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-10T17:50:25.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-C0E56B4A09AFEB0E",
+    "reference": "rc_1796923230956_344238bddbb1",
+    "customerName": "Odii chisom jasmine",
+    "email": "chisomsommie37@gmail.com",
+    "phone": "09074141369",
+    "passwordHash": "scrypt$a39f6db1637ee7141a46ac3dfb33d2cb$d355381886d2450f7f2dcbef4db7f5199164093ad35891dd68bea6b9f99b77124f978c0dae6c68dca9a7dd2a6602485eaf3c54421cd8cbb74c8f5a724c54447d",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "1458230072",
+    "accountName": "TIME STONE PLC",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "4e5026cd159dae8ede1a5801a9dfe84a42cccdb45c90a0e8c660027eec705841",
+    "activation": true,
+    "createdAt": "2026-12-10T17:20:33.416Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-10T17:50:32.000Z"
   }
 ]
