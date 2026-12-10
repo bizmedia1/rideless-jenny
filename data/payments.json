@@ -66296,12 +66296,13 @@
     "accountNumber": "2106783955",
     "accountName": "TIME STONE PLC",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "b946d098ca1b0737bd88aaf95deb211e50f9008f6d65f1556c1449acce93d7d4",
     "activation": true,
     "createdAt": "2026-12-10T20:46:37.676Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-10T21:16:37.000Z"
+    "activationExpiresAt": "2026-12-10T21:16:37.000Z",
+    "supersededAt": "2026-12-10T21:18:06.211Z"
   },
   {
     "id": "PAY-RIDELESSCHAT-DD4144A6F28DEB9C",
@@ -67465,5 +67466,26 @@
     "createdAt": "2026-12-10T21:17:46.766Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-10T21:47:46.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-FA6D7B5BAFBF574D",
+    "reference": "rc_1796937485051_a43c5ed909ac",
+    "customerName": "Kaannanshi samuel Kingston",
+    "email": "jamesmamnenge@gmail.com",
+    "phone": "07064288100",
+    "passwordHash": "scrypt$bbe0886023468acfd45f3bc5f99ee50c$ee0a4070d9f637d8362368baaf346c9bf284341b406a48e6d1d58441dce750fc113f77e670bef4a3cd984d7a9bd6084cfacc337ec7a255620831807c9b1ba43e",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "2096423071",
+    "accountName": "TIME STONE PLC",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "1d5209fa9f3ab73d438a3e32e6a6f89fe9a2eee5b1afb56af03b0ad0cefa51e6",
+    "activation": true,
+    "createdAt": "2026-12-10T21:18:06.211Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-10T21:48:06.000Z"
   }
 ]
