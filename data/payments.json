@@ -66537,7 +66537,7 @@
     "customerName": "Margaret Peter",
     "email": "margaretaugustuspeter2000@gmail.com",
     "phone": "09160650833",
-    "passwordHash": "scrypt$ea1285a4ac024a1ed32c33753bd65ca9$4f6b8c68455f4cb2b39addb4d0fa9aaaad5359cfcfd0ac8aea3fe51eefe47a14b9933d5675503b97b030f4cb5a3956f8a977a4c204e44434751a6a04155e58a0",
+    "passwordHash": null,
     "amount": 3700,
     "amountKobo": 370000,
     "method": "paga",
@@ -66545,12 +66545,13 @@
     "accountNumber": "2262705486",
     "accountName": "TIME STONE PLC",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "approved",
     "statusTokenHash": "551576ed3b5f3a463ccec16254971c4fad9cb0d0230e6b69af5ed174ea0e46d2",
     "activation": true,
     "createdAt": "2026-12-10T20:49:02.526Z",
-    "processedAt": null,
-    "activationExpiresAt": "2026-12-10T21:19:02.000Z"
+    "processedAt": "2026-12-10T20:50:47.053Z",
+    "activationExpiresAt": "2026-12-10T21:19:02.000Z",
+    "approvalSource": "movantra_webhook"
   },
   {
     "id": "PAY-RIDELESSCHAT-FF7CAB83DCCDF06F",
