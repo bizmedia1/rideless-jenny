@@ -2296,19 +2296,10 @@
     "expiresAt": 1799524693650
   },
   {
-    "id": "ddfba1a1-d7c8-454f-bc96-c689aa6bd882",
-    "tokenHash": "f9baef409a24b524de447f7eacaeb0b5c8edf21a0d781a620685ac79f04e743b",
-    "userId": "RC-USER-59098233BC49F605",
-    "paymentId": "PAY-RIDELESSCHAT-C229BE88DC2C49ED",
-    "createdAt": "2026-12-10T20:11:54.908Z",
-    "expiresAt": "2027-01-09T20:11:54.908Z"
-  },
-  {
-    "id": "3494acfe-6393-413f-8935-df555ff94a30",
-    "tokenHash": "7f0d0656a0b8756b2eb9bfdbacd742a1671f9afe748d0808a867fd2f9ee7f249",
-    "userId": "RC-USER-66AE88FBC9B02B2F",
-    "paymentId": "PAY-RIDELESSCHAT-1F490BC8A2C647BA",
-    "createdAt": "2026-12-10T20:18:35.643Z",
-    "expiresAt": "2027-01-09T20:18:35.643Z"
+    "id": "d265d8b0-5f90-42d6-88fe-1c40fa1529b9",
+    "userId": "RC-USER-0C4DCC27B5B3CFA4",
+    "tokenHash": "1476278f2aeba57eec02d73921933158735e4f9f6216d75f20482047e0a365eb",
+    "createdAt": "2026-12-10T20:20:25.574Z",
+    "expiresAt": 1799526025574
   }
 ]
