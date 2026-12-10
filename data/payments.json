@@ -41287,12 +41287,13 @@
     "method": "paga",
     "provider": "movantra",
     "reference": "rc_1796331977801_4fda75f78b",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "b2919d58b787b42c5262f448f29dddce655effa8986f36e06a87b3c5cd05907b",
     "activation": true,
     "createdAt": "2026-12-03T21:06:18.930Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-03T21:56:18.929Z"
+    "activationExpiresAt": "2026-12-03T21:56:18.929Z",
+    "supersededAt": "2026-12-10T19:43:38.898Z"
   },
   {
     "id": "PAY-RIDELESSCHAT-1C81054AD6D6ED52",
@@ -62844,5 +62845,26 @@
     "createdAt": "2026-12-10T18:55:23.921Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-10T19:25:23.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-83BDB9EF12C3C517",
+    "reference": "rc_1796931817163_63033a84093e",
+    "customerName": "Ccc slsksn",
+    "email": "laksks@gmail.com",
+    "phone": "08106665249",
+    "passwordHash": "scrypt$01efe5bb41f03586f853b29566491eb1$0e4be3b62e8a482c4eabee8bfeb6a325705ac619475754475aff3a7c1e3010091a7cca0d2af2527d9cc8a42f8599af53062bd89797cbfc28626fc35e434f61ba",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "3119381992",
+    "accountName": "TIME STONE PLC",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "2436243d5cb4f994d97537ba8f5ec00196835ac5cceb1b23a9fbe9dacb5509b2",
+    "activation": true,
+    "createdAt": "2026-12-10T19:43:38.898Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-10T20:13:38.000Z"
   }
 ]
