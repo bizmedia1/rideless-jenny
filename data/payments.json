@@ -60962,12 +60962,13 @@
     "accountNumber": "1301571158",
     "accountName": "TIME STONE PLC",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "3fe8a253b3d09077c84c6eb6a2f283a2fbb70b92ace4959e880e0ee0b966e5fd",
     "activation": true,
     "createdAt": "2026-12-10T18:00:46.580Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-10T18:30:46.000Z"
+    "activationExpiresAt": "2026-12-10T18:30:46.000Z",
+    "supersededAt": "2026-12-10T18:05:06.212Z"
   },
   {
     "id": "PAY-RIDELESSCHAT-AE1DC61E371F28E6",
@@ -61498,5 +61499,26 @@
     "createdAt": "2026-12-10T18:05:02.664Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-10T18:35:02.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-B51AB16A5F198E94",
+    "reference": "rc_1796925905200_449a7c869659",
+    "customerName": "Ezeh oluchi",
+    "email": "oluchiezeh49@gmail.com",
+    "phone": "08166605230",
+    "passwordHash": "scrypt$c278a01ab86aadc7df110852d874e7ff$0a007c1fa0f318011de0d68c33ef1b7f64dc11096680b39c7af8c1fc1e402d39dc50f2bf4cebb3753f102075083c5955ace8aa7f70b3c7b1eba95e95100e74cb",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "1425703233",
+    "accountName": "TIME STONE PLC",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "5ce0508f1ceced0cb29612afd778e9714ba630c5eb4ca5ea76a65faabc605d87",
+    "activation": true,
+    "createdAt": "2026-12-10T18:05:06.212Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-10T18:35:06.000Z"
   }
 ]
