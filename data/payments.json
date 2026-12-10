@@ -65003,7 +65003,7 @@
     "customerName": "Nworie benedicta nkechi",
     "email": "bennygoodluck422@gmail.com",
     "phone": "09044781669",
-    "passwordHash": "scrypt$d687c4037253e8661a9538fc0a61fab9$e7c68e0e0533570b609c11699975fde7111fdad4328587f202837cdc051ecc6cb61546c61dfe0569c23a83bf44642d750b47639e0ce3ca07713236e4bb02002e",
+    "passwordHash": null,
     "amount": 5200,
     "amountKobo": 520000,
     "method": "paga",
@@ -65011,12 +65011,13 @@
     "accountNumber": "1520110868",
     "accountName": "TIME STONE PLC",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "approved",
     "statusTokenHash": "9bdc9bd3f3bef8b20987c068422187b9742a24cb2d9a5655c60fc81986a05aed",
     "activation": true,
     "createdAt": "2026-12-10T20:27:21.971Z",
-    "processedAt": null,
-    "activationExpiresAt": "2026-12-10T20:57:21.000Z"
+    "processedAt": "2026-12-10T20:28:22.832Z",
+    "activationExpiresAt": "2026-12-10T20:57:21.000Z",
+    "approvalSource": "movantra_webhook"
   },
   {
     "id": "PAY-RIDELESSCHAT-DC54C4F473AEA79C",
