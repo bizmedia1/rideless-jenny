@@ -35549,12 +35549,13 @@
     "method": "paga",
     "provider": "movantra",
     "reference": "rc_1796213925638_7cc9520044",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "786006e9840c8a6144cfda663653e6942708af8995febba941b5e1d4a29387c9",
     "activation": true,
     "createdAt": "2026-12-02T12:18:47.146Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-02T13:08:47.145Z"
+    "activationExpiresAt": "2026-12-02T13:08:47.145Z",
+    "supersededAt": "2026-12-10T20:22:18.456Z"
   },
   {
     "id": "PAY-RIDELESSCHAT-0F6BB267CD454856",
@@ -64380,5 +64381,26 @@
     "createdAt": "2026-12-10T20:22:12.332Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-10T20:52:12.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-287F1125E16AF43C",
+    "reference": "rc_1796934137103_f3ed3ee0c2e6",
+    "customerName": "Uchechukwu Miracle",
+    "email": "umiracle519@gmail.com",
+    "phone": "07083535253",
+    "passwordHash": "scrypt$aede632ee23449d2bacedd0dba5cb8fb$2d47c04dfe1d4cb22b979d6945b0fe7c21ecaeec454ec7a16681a61a868865462b686424add2e974717098bfadb562f17b0f5e39be07aeac31b7e45ad344c8fd",
+    "amount": 5200,
+    "amountKobo": 520000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "3022068254",
+    "accountName": "TIME STONE PLC",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "d1178da985b784dbc168c575ea646698f736c4574424c23af7be560690615483",
+    "activation": true,
+    "createdAt": "2026-12-10T20:22:18.456Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-10T20:52:17.000Z"
   }
 ]
