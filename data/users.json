@@ -4995,5 +4995,16 @@
     "paymentId": "PAY-RIDELESSCHAT-DC62BD73E434DD7A",
     "createdAt": "2026-12-10T21:12:41.627Z",
     "activatedAt": "2026-12-10T21:12:41.627Z"
+  },
+  {
+    "id": "RC-USER-B57DD2765395A8FA",
+    "fullName": "Abosede",
+    "email": "victoriaadekanbi905@gmail.com",
+    "phone": "09164175543",
+    "passwordHash": "scrypt$041d4cad9dc7df80a8766e51496c518e$8ac38afe0b4402aa64fbdf4f2ba3fdf6a909f9c1cdb0a920f2be7b8de6dae847a96057e23211b1de03b2f1bf6580af1c84aff959fe32fab4fa3f773df7ec642a",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-F094D287926F22F9",
+    "createdAt": "2026-12-10T21:17:08.077Z",
+    "activatedAt": "2026-12-10T21:17:08.077Z"
   }
 ]
