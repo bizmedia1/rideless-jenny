@@ -68429,7 +68429,7 @@
     "customerName": "Sule Peace Sophia",
     "email": "sulepeacesophia30@gmail.com",
     "phone": "09134923440",
-    "passwordHash": "scrypt$c756ee166f3d3cd84b2b501c05a94a4c$074754cff4441d358d71e9116f9910593bcc1830f8e7c25afa42f26a1e307c09c5613aaaa246f4b5b10f5a9a7db82b9bac8a53d5a68746ea41896fc3ba9f1ac3",
+    "passwordHash": null,
     "amount": 3700,
     "amountKobo": 370000,
     "method": "paga",
@@ -68437,12 +68437,13 @@
     "accountNumber": "0504589821",
     "accountName": "TIME STONE PLC",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "approved",
     "statusTokenHash": "d411a78d1922d865e6e6e1cb8cefaccdc024d0e88dfb266c9cf344566b554b7d",
     "activation": true,
     "createdAt": "2026-12-10T21:53:09.924Z",
-    "processedAt": null,
-    "activationExpiresAt": "2026-12-10T22:23:09.000Z"
+    "processedAt": "2026-12-10T21:54:16.207Z",
+    "activationExpiresAt": "2026-12-10T22:23:09.000Z",
+    "approvalSource": "movantra_webhook"
   },
   {
     "id": "PAY-RIDELESSCHAT-EB81E31CE8AC9A74",
