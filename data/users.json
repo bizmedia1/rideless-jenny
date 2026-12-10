@@ -4588,5 +4588,16 @@
     "paymentId": "PAY-RIDELESSCHAT-6489F348CD547032",
     "createdAt": "2026-12-10T20:22:39.809Z",
     "activatedAt": "2026-12-10T20:22:39.809Z"
+  },
+  {
+    "id": "RC-USER-6AF64A0850FB0D9B",
+    "fullName": "Festus marvelous chikodi",
+    "email": "chikodimarvelousfestus@gmail.com",
+    "phone": "08101656283",
+    "passwordHash": "scrypt$62e9adf5b26a6bb71747242a995a765a$5b211d0d400e3e54cf26707422e5943a23e126badef6c428ebed36aa8eeef2cf1778280f1f67f245980d7bf83bf521c45c0795a54c3c3f07ef31373d90a2fac5",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-2199C7F208E72F36",
+    "createdAt": "2026-12-10T20:23:40.540Z",
+    "activatedAt": "2026-12-10T20:23:40.540Z"
   }
 ]
