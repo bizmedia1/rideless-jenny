@@ -4786,5 +4786,16 @@
     "paymentId": "PAY-RIDELESSCHAT-25B86ED90F17D5A3",
     "createdAt": "2026-12-10T20:40:32.591Z",
     "activatedAt": "2026-12-10T20:40:32.591Z"
+  },
+  {
+    "id": "RC-USER-137E3293559594D6",
+    "fullName": "Kindness",
+    "email": "okparakindness4@gmail.com",
+    "phone": "09154540815",
+    "passwordHash": "scrypt$31dd755ec1dc44bc84af201e5e4479ec$c01c8ecd647fef42487c77fa0783c8716cfecdf8e3aaabc275e42d0b1f0bb50b1a22d0a2777908dfd950fd8e3e497dac79ded384b87de1070a89dd97d426a268",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-54FAFE4579C3FBC7",
+    "createdAt": "2026-12-10T20:43:38.354Z",
+    "activatedAt": "2026-12-10T20:43:38.354Z"
   }
 ]
