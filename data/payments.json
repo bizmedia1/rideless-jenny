@@ -64267,7 +64267,7 @@
     "customerName": "Festus marvelous chikodi",
     "email": "chikodimarvelousfestus@gmail.com",
     "phone": "08101656283",
-    "passwordHash": "scrypt$62e9adf5b26a6bb71747242a995a765a$5b211d0d400e3e54cf26707422e5943a23e126badef6c428ebed36aa8eeef2cf1778280f1f67f245980d7bf83bf521c45c0795a54c3c3f07ef31373d90a2fac5",
+    "passwordHash": null,
     "amount": 5200,
     "amountKobo": 520000,
     "method": "paga",
@@ -64275,12 +64275,13 @@
     "accountNumber": "2240398026",
     "accountName": "TIME STONE PLC",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "approved",
     "statusTokenHash": "c6f05c3329dcb244a8f8ec0692e10eee67b0d614d555423029a0d77b30edb691",
     "activation": true,
     "createdAt": "2026-12-10T20:21:17.251Z",
-    "processedAt": null,
-    "activationExpiresAt": "2026-12-10T20:51:17.000Z"
+    "processedAt": "2026-12-10T20:23:41.971Z",
+    "activationExpiresAt": "2026-12-10T20:51:17.000Z",
+    "approvalSource": "movantra_webhook"
   },
   {
     "id": "PAY-RIDELESSCHAT-ECDA858541C38FCF",
