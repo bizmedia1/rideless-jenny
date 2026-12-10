@@ -4511,5 +4511,16 @@
     "paymentId": "PAY-RIDELESSCHAT-C229BE88DC2C49ED",
     "createdAt": "2026-12-10T20:11:31.810Z",
     "activatedAt": "2026-12-10T20:11:31.810Z"
+  },
+  {
+    "id": "RC-USER-0C4DCC27B5B3CFA4",
+    "fullName": "Miracle Junney",
+    "email": "junneymiracle@gmail.com",
+    "phone": "07079466861",
+    "passwordHash": "scrypt$959db6ccada29674c2cf69b22e3dfc74$2f3efca55948efa000b4362f4c91d5c5adc34ccb6ab313d2fb66859c8ea70625954296b36b4bb403e05513dcfbeabb219c5c984a536ff63f3c22361febb6ca19",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-FB4938035C8421A1",
+    "createdAt": "2026-12-10T20:18:04.696Z",
+    "activatedAt": "2026-12-10T20:18:04.696Z"
   }
 ]
