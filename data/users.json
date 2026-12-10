@@ -4599,5 +4599,16 @@
     "paymentId": "PAY-RIDELESSCHAT-2199C7F208E72F36",
     "createdAt": "2026-12-10T20:23:40.540Z",
     "activatedAt": "2026-12-10T20:23:40.540Z"
+  },
+  {
+    "id": "RC-USER-B8B62C1C3314FB14",
+    "fullName": "Promise Joseph Effiong",
+    "email": "josephwealthy7@gmail.com",
+    "phone": "08024568916",
+    "passwordHash": "scrypt$d1ba9294c19c67e76d17d2ed1da6851b$9565669439c27eeb70a1f0b82237cb56938294abb02e95c5c6f2ee4f14452e23aea16d1c22fc50d378dec4e9d910b0e54c6aa1ff9edddcc576a9eb2c52e1ac90",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-34E8ACC1AC95BC87",
+    "createdAt": "2026-12-10T20:24:08.313Z",
+    "activatedAt": "2026-12-10T20:24:08.313Z"
   }
 ]
