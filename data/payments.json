@@ -36202,12 +36202,13 @@
     "method": "paga",
     "provider": "movantra",
     "reference": "rc_1796220764355_a14d09852c",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "16728b325b5503870cd4a4a36bc16019dbaa133f0865bd10441d0fddcbe65a91",
     "activation": true,
     "createdAt": "2026-12-02T14:12:45.324Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-02T15:02:45.324Z"
+    "activationExpiresAt": "2026-12-02T15:02:45.324Z",
+    "supersededAt": "2026-12-10T17:39:13.338Z"
   },
   {
     "id": "PAY-RIDELESSCHAT-A8B4F2DB7830D125",
@@ -58535,5 +58536,26 @@
     "createdAt": "2026-12-10T17:38:59.073Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-10T18:08:58.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-45B5591530CF8422",
+    "reference": "rc_1796924352378_d85fc7def29b",
+    "customerName": "Aloha onyinyechi",
+    "email": "pj0653235@gmail.com",
+    "phone": "08051922082",
+    "passwordHash": "scrypt$2c782a963f80458b6c90800fa1055d69$9bd1e2b4e40ebe873e8177b76c8db050a491ff1a81d17f8707b40ef02ad1509816863cbd8c6da3fdf7652ca3e2d3debc9ffd2f6829ffeda8aa12fa1f2add7d7c",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "3773198787",
+    "accountName": "TIME STONE PLC",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "96699bfcd4e768c9b1290242e99675e11337306eab39a77c5e175d5afe053f64",
+    "activation": true,
+    "createdAt": "2026-12-10T17:39:13.338Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-10T18:09:13.000Z"
   }
 ]
