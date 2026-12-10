@@ -4687,5 +4687,16 @@
     "paymentId": "PAY-RIDELESSCHAT-970815D395823C31",
     "createdAt": "2026-12-10T20:30:10.293Z",
     "activatedAt": "2026-12-10T20:30:10.293Z"
+  },
+  {
+    "id": "RC-USER-54709F28678E34F6",
+    "fullName": "Ekpe Nsing Agbor",
+    "email": "cypriann550@gmail.com",
+    "phone": "08103181359",
+    "passwordHash": "scrypt$a901cf590c883f350c2610d3263dfe12$9daa8c56fa679267312eefe96ee8df9cb8b9a41fd5846c4f43caa6d09291b3057b4b4807bf4102426fb354f5e7f6ffead637404a32ec16b61c46444bd4dfbcac",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-462DD0EC12B02BD0",
+    "createdAt": "2026-12-10T20:32:51.008Z",
+    "activatedAt": "2026-12-10T20:32:51.008Z"
   }
 ]
