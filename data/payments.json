@@ -60032,12 +60032,13 @@
     "accountNumber": "0570234995",
     "accountName": "TIME STONE PLC",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "8985337b9afe9b6d725d2850fbdd55e430493ec84acea9e1a560e171ab39136e",
     "activation": true,
     "createdAt": "2026-12-10T17:52:50.737Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-10T18:22:50.000Z"
+    "activationExpiresAt": "2026-12-10T18:22:50.000Z",
+    "supersededAt": "2026-12-10T17:57:20.476Z"
   },
   {
     "id": "PAY-RIDELESSCHAT-2A7C9F2EF0085E4A",
@@ -60482,5 +60483,26 @@
     "createdAt": "2026-12-10T17:57:16.911Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-10T18:27:16.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-202BCEB995A1513C",
+    "reference": "rc_1796925438242_7a1f0ea551f2",
+    "customerName": "Afanwi Minet",
+    "email": "afanwiminet@gmail.com",
+    "phone": "237673478328",
+    "passwordHash": "scrypt$aa65361fb2851cbe22280602519ad87a$580e440433bd52d30a2f1aa5dc425c1055d8f8535f813441ac72cd12b70e9328fcc47f6a12273d2ae7a44f5326ffc288b62dce7406a28e7ebe8d9bed48a9a025",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "1380698270",
+    "accountName": "TIME STONE PLC",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "bae065fc6f55c8b1bebe5f84dc4057f42518c3390499e2423d161d03647401eb",
+    "activation": true,
+    "createdAt": "2026-12-10T17:57:20.476Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-10T18:27:20.000Z"
   }
 ]
