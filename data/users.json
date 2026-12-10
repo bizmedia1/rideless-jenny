@@ -4764,5 +4764,16 @@
     "paymentId": "PAY-RIDELESSCHAT-4858E3768EC847CB",
     "createdAt": "2026-12-10T20:38:05.323Z",
     "activatedAt": "2026-12-10T20:38:05.323Z"
+  },
+  {
+    "id": "RC-USER-D5F2C95C78DB96EE",
+    "fullName": "Solomon",
+    "email": "solomonsdike34@gmail.com",
+    "phone": "7041273984",
+    "passwordHash": "scrypt$d9773f919d9afec21ab6cb192decd671$36640208f5cf8e21725df3f4755cbe2171432010947fca87d82ea4c64c16ca3462ab68e618aa3621be9e34df049191f2e7951d01f8788161cb7b2ac23875cadf",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-B1FB0C7C34C51B40",
+    "createdAt": "2026-12-10T20:39:53.602Z",
+    "activatedAt": "2026-12-10T20:39:53.602Z"
   }
 ]
