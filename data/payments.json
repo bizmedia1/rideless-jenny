@@ -65363,12 +65363,13 @@
     "accountNumber": "3503934274",
     "accountName": "TIME STONE PLC",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "cb78c56ba460d034bcfea975955f2dab03dc8280ae012b1b3eadd871f4f315cc",
     "activation": true,
     "createdAt": "2026-12-10T20:32:03.288Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-10T21:02:03.000Z"
+    "activationExpiresAt": "2026-12-10T21:02:03.000Z",
+    "supersededAt": "2026-12-10T20:33:30.552Z"
   },
   {
     "id": "PAY-RIDELESSCHAT-4F2384482A121432",
@@ -65474,5 +65475,26 @@
     "createdAt": "2026-12-10T20:33:15.747Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-10T21:03:15.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-5C9A6CA8F3568C45",
+    "reference": "rc_1796934809427_9bbd27302d43",
+    "customerName": "John Glory",
+    "email": "johngloryglory06@gmail.com",
+    "phone": "07072974697",
+    "passwordHash": "scrypt$59eeffda5f9e0a087f3f37524c45fa33$d035f776cb63efbd522c3e7a6fa8fde8a8cdd12c886553f96ff43abdfcfb13dd3ae31df8d99da5e6938887b74b52c3d8cc2f43499af0417e6ecbb45676bcc92c",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "0598228680",
+    "accountName": "TIME STONE PLC",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "024fd35353e9b10fb0332f7eaff29d54ee6fc6dc429226380c6e99fde25b41aa",
+    "activation": true,
+    "createdAt": "2026-12-10T20:33:30.552Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-10T21:03:30.000Z"
   }
 ]
