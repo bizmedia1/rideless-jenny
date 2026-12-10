@@ -5017,5 +5017,16 @@
     "paymentId": "PAY-RIDELESSCHAT-06FDF64AE4CEF7AC",
     "createdAt": "2026-12-10T21:25:09.721Z",
     "activatedAt": "2026-12-10T21:25:09.721Z"
+  },
+  {
+    "id": "RC-USER-81F7394354DAD28A",
+    "fullName": "Kaannanshi samuel Kingston",
+    "email": "jamesmamnenge@gmail.com",
+    "phone": "07064288100",
+    "passwordHash": "scrypt$bbe0886023468acfd45f3bc5f99ee50c$ee0a4070d9f637d8362368baaf346c9bf284341b406a48e6d1d58441dce750fc113f77e670bef4a3cd984d7a9bd6084cfacc337ec7a255620831807c9b1ba43e",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-FA6D7B5BAFBF574D",
+    "createdAt": "2026-12-10T21:30:14.599Z",
+    "activatedAt": "2026-12-10T21:30:14.599Z"
   }
 ]
