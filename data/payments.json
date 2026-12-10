@@ -59874,12 +59874,13 @@
     "accountNumber": "1122069683",
     "accountName": "TIME STONE PLC",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "18b3a42416b535a4c34a5a5d0eeadcfa0b94e6031badb8fcc5b5c6199ea9fa2e",
     "activation": true,
     "createdAt": "2026-12-10T17:51:36.710Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-10T18:21:36.000Z"
+    "activationExpiresAt": "2026-12-10T18:21:36.000Z",
+    "supersededAt": "2026-12-10T17:54:48.767Z"
   },
   {
     "id": "PAY-RIDELESSCHAT-336D4F23E29CFC27",
@@ -60177,5 +60178,26 @@
     "createdAt": "2026-12-10T17:54:35.326Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-10T18:24:35.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-3F94CFFB87254A58",
+    "reference": "rc_1796925287485_fef8e5f26a05",
+    "customerName": "Akintomowo iyanuoluwa comfort",
+    "email": "tobiakintomowo@gmail.com",
+    "phone": "08108494528",
+    "passwordHash": "scrypt$d4058fb785540f029e687d9b42bee1c1$1e767312a848d42794c5c306007a06341e00dc0b294beb991abb38d5dd69fbb3f2b68b5acc523f535a92dadd8a503d7178dd3a06661aeed6f12fd1f76a3893ef",
+    "amount": 5200,
+    "amountKobo": 520000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "3576533550",
+    "accountName": "TIME STONE PLC",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "2be4a545a91b21187a9e796dadd8c08ca57125ef9ec297507938632fe3e01772",
+    "activation": true,
+    "createdAt": "2026-12-10T17:54:48.767Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-10T18:24:48.000Z"
   }
 ]
