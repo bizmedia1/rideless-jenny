@@ -66680,12 +66680,13 @@
     "accountNumber": "1235538801",
     "accountName": "TIME STONE PLC",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "f1dfd6146dee589128c879729c09b7dcfafd64b28fc93a6280dae3cccc9e5cd0",
     "activation": true,
     "createdAt": "2026-12-10T20:54:12.442Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-10T21:24:12.000Z"
+    "activationExpiresAt": "2026-12-10T21:24:12.000Z",
+    "supersededAt": "2026-12-10T21:00:43.401Z"
   },
   {
     "id": "PAY-RIDELESSCHAT-AAD607B69932F8A6",
@@ -66943,5 +66944,26 @@
     "createdAt": "2026-12-10T21:00:21.319Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-10T21:30:21.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-7DF41EBCFFEEB6B9",
+    "reference": "rc_1796936442042_3713a1f0641c",
+    "customerName": "Chinasa precious",
+    "email": "preshking158@gmail.com",
+    "phone": "08168904628",
+    "passwordHash": "scrypt$3a6df6187137a45d85591a95ce1b6add$fad915821847d73880ad595ab5700da999b73fe33d7e0f2a1be66b33652887ff715b9b708217c66ac3e6c431ca33697b43138018b54580f0d4a3b9d5b9fe0c64",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "3859612280",
+    "accountName": "TIME STONE PLC",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "3a6bbfb2341e5a17819ac5708e6dd6eb2472fa796210b9dc1f68f7c114a568e7",
+    "activation": true,
+    "createdAt": "2026-12-10T21:00:43.401Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-10T21:30:42.000Z"
   }
 ]
