@@ -4918,5 +4918,16 @@
     "paymentId": "PAY-RIDELESSCHAT-3C8782B8389F35D4",
     "createdAt": "2026-12-10T20:59:10.545Z",
     "activatedAt": "2026-12-10T20:59:10.545Z"
+  },
+  {
+    "id": "RC-USER-9CD92C1C5241AA91",
+    "fullName": "Israel okon Robin",
+    "email": "etinefioclinton@gmail.com",
+    "phone": "08130883827",
+    "passwordHash": "scrypt$ded2f7bbf951251820524fdc0d14fedc$6c2e9689381dd01ee3252bb355dcf1e0650e3bd822601e43ce276f4ad04751df45b2181907354bad1fe8fb132f158c5f2b2e539d06430dd5dc0aa67da0a17c1d",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-02EFEFAF15263A64",
+    "createdAt": "2026-12-10T21:00:03.359Z",
+    "activatedAt": "2026-12-10T21:00:03.359Z"
   }
 ]
