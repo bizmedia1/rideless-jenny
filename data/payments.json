@@ -66302,12 +66302,13 @@
     "accountNumber": "2197320149",
     "accountName": "TIME STONE PLC",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "2e142805cb217207e3f4ef0eb0649d536715376a30b80e7b5c92062453dbc7f6",
     "activation": true,
     "createdAt": "2026-12-10T20:46:47.648Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-10T21:16:47.000Z"
+    "activationExpiresAt": "2026-12-10T21:16:47.000Z",
+    "supersededAt": "2026-12-10T20:47:08.475Z"
   },
   {
     "id": "PAY-RIDELESSCHAT-9A1B40B1394B6350",
@@ -66329,5 +66330,26 @@
     "createdAt": "2026-12-10T20:46:52.449Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-10T21:16:52.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-A60B94D6FD96E15C",
+    "reference": "rc_1796935627195_e495ac0763a4",
+    "customerName": "Patience Likita",
+    "email": "patiencelikita2@gmail.com",
+    "phone": "07072509467",
+    "passwordHash": "scrypt$9e5d2e337fef15da6baa3e166b4da385$3ab4fec24d1f6ee1f5571341ce758829bb9a6cccdc6b36e90976fe8aed6b56375e18fa38724dd2d757ec2e5f5f895310238009f28cba53d4fa23617d9fa0e398",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "1340223465",
+    "accountName": "TIME STONE PLC",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "2e6e0c078c76a055113dd5ac6083941a6e10a22d4f16e30623e0ee37ddada76d",
+    "activation": true,
+    "createdAt": "2026-12-10T20:47:08.475Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-10T21:17:07.000Z"
   }
 ]
