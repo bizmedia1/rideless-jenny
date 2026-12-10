@@ -57097,12 +57097,13 @@
     "accountNumber": "1742110051",
     "accountName": "TIME STONE PLC",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "e41369d09acb3e29deff40a6c8f73373c55f4f44e6de5f370c3edacf614c0bff",
     "activation": true,
     "createdAt": "2026-12-10T17:25:01.788Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-10T17:55:01.000Z"
+    "activationExpiresAt": "2026-12-10T17:55:01.000Z",
+    "supersededAt": "2026-12-10T17:30:49.564Z"
   },
   {
     "id": "PAY-RIDELESSCHAT-AC3E05F04AF9DC2F",
@@ -57695,5 +57696,26 @@
     "createdAt": "2026-12-10T17:30:38.927Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-10T18:00:38.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-1AB5698124C63137",
+    "reference": "rc_1796923848448_5143dfe8d9db",
+    "customerName": "Miracle Ebubechi Ezeali",
+    "email": "miracleebubechi27@mail.com",
+    "phone": "09045860196",
+    "passwordHash": "scrypt$bd499d448731a4fe807f8802906f441d$dfba076f1db80d174a71ba574ec52aef2212b4615967f64615b8ce5a066a36e5d5c7cdd7f58582d42a85b19beae0fea19fe7af8dca9bf4632e9a63847430bd7b",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "1129047464",
+    "accountName": "TIME STONE PLC",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "9baa2567bda6f00c2829eadcb5a58a8ea862b8a465da33699d9426eefbae687f",
+    "activation": true,
+    "createdAt": "2026-12-10T17:30:49.564Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-10T18:00:49.000Z"
   }
 ]
