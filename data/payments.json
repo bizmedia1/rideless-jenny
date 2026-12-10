@@ -66092,12 +66092,13 @@
     "accountNumber": "1490188759",
     "accountName": "TIME STONE PLC",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "465304f93722db14292e03605eb45b51eaa4fae7a62e55aefe3aff8d4ed05706",
     "activation": true,
     "createdAt": "2026-12-10T20:42:14.145Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-10T21:12:13.000Z"
+    "activationExpiresAt": "2026-12-10T21:12:13.000Z",
+    "supersededAt": "2026-12-10T20:48:12.471Z"
   },
   {
     "id": "PAY-RIDELESSCHAT-E5C8B7B789C4A45E",
@@ -66439,5 +66440,26 @@
     "createdAt": "2026-12-10T20:48:08.499Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-10T21:18:08.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-E62766C70C628891",
+    "reference": "rc_1796935690780_1d2d1745fdff",
+    "customerName": "Jenneh sowah",
+    "email": "jennehsow13@gmail.com",
+    "phone": "23235015549",
+    "passwordHash": "scrypt$e92f7df60bfeaf0597ba04ae1c494d4e$3105f37bdba0c941c6ff4fe3b2c88453c0cb2d022c85d351703085d0a7da7dd9e4c3ad49f428337102f54cc0483ea498b7b8884ead69a35800a1a447a4a8d584",
+    "amount": 5200,
+    "amountKobo": 520000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "3023266545",
+    "accountName": "TIME STONE PLC",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "fd421d89405580ab2ee243c5de89a93835eb269af40fd933d27b68ba69798fcf",
+    "activation": true,
+    "createdAt": "2026-12-10T20:48:12.471Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-10T21:18:11.000Z"
   }
 ]
