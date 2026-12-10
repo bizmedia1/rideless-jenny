@@ -4654,5 +4654,16 @@
     "paymentId": "PAY-RIDELESSCHAT-8F51DDBA8E2DB734",
     "createdAt": "2026-12-10T20:28:21.319Z",
     "activatedAt": "2026-12-10T20:28:21.319Z"
+  },
+  {
+    "id": "RC-USER-039D0B36C8692000",
+    "fullName": "Grace",
+    "email": "gracelke082@gmail.com",
+    "phone": "08139068071",
+    "passwordHash": "scrypt$92eed5a281ae2bc09cad9473aabaed71$c078a387dbae237f32e88a9bf9e0224aff50d6363b7782881e2b8baae140487f6ebc3cd6675290c9a74cdc08d455e151dea6fff88f62d228636de910b840dca2",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-C89BAA789EF7EC4F",
+    "createdAt": "2026-12-10T20:28:47.534Z",
+    "activatedAt": "2026-12-10T20:28:47.534Z"
   }
 ]
