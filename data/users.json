@@ -5050,5 +5050,16 @@
     "paymentId": "PAY-RIDELESSCHAT-EB81E31CE8AC9A74",
     "createdAt": "2026-12-10T21:56:51.342Z",
     "activatedAt": "2026-12-10T21:56:51.342Z"
+  },
+  {
+    "id": "RC-USER-07934EB032581DFB",
+    "fullName": "ayodele",
+    "email": "johnayodele468@gmail.com",
+    "phone": "07063286812",
+    "passwordHash": "scrypt$7afca66ab48318371cc395d439169a1d$6b268dbaa1ddba7dbaab6e44cc40bb29c1c3d6ddaf86baee51e5067ce53c3d56706203f6cc5cfb71b5bde6b17765f9811cb8bb53247cd47c03a4a419d5f2dbbb",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-8B5B2C4A01C8B059",
+    "createdAt": "2026-12-10T22:08:40.890Z",
+    "activatedAt": "2026-12-10T22:08:40.890Z"
   }
 ]
