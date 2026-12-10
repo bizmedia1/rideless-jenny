@@ -60420,12 +60420,13 @@
     "accountNumber": "0937118793",
     "accountName": "TIME STONE PLC",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "fcf758eb9b89afe62b4fd6af73043217b6b221c2a50086bdef4b27394569fc59",
     "activation": true,
     "createdAt": "2026-12-10T17:56:26.120Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-10T18:26:25.000Z"
+    "activationExpiresAt": "2026-12-10T18:26:25.000Z",
+    "supersededAt": "2026-12-10T18:54:09.483Z"
   },
   {
     "id": "PAY-RIDELESSCHAT-CF1AD0D094A5A905",
@@ -62756,5 +62757,26 @@
     "createdAt": "2026-12-10T18:54:06.481Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-10T19:24:06.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-A3E64A4A03BC0FBE",
+    "reference": "rc_1796928848039_5edb884aa4f5",
+    "customerName": "Morin Simon",
+    "email": "nmaliza898@gmail.com",
+    "phone": "09128906463",
+    "passwordHash": "scrypt$92818f1e77b7d5fee00f06c80bf3adde$d694d19e192194c0d01d8010f6ce0ead119936ccdf0249a618b51b6e289b42844d00045b7368492c6c9a05f0af0eb4491efae2bdbee409f461117487121a3842",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "2283241372",
+    "accountName": "TIME STONE PLC",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "738247fb8180ee4760ffbf413fc4fee82be7e66264e16d65000ddcba92358d3d",
+    "activation": true,
+    "createdAt": "2026-12-10T18:54:09.483Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-10T19:24:09.000Z"
   }
 ]
