@@ -4632,5 +4632,16 @@
     "paymentId": "PAY-RIDELESSCHAT-FE8A43903DB10718",
     "createdAt": "2026-12-10T20:25:46.546Z",
     "activatedAt": "2026-12-10T20:25:46.546Z"
+  },
+  {
+    "id": "RC-USER-A08FDD3348566143",
+    "fullName": "Christabel Madubuchi",
+    "email": "christabelmadubuchi@gmail.com",
+    "phone": "08112324425",
+    "passwordHash": "scrypt$68c944557930366f9da08b3a371d7fa6$41e7c2b97cf5e345fb41758cda72a3facf0b76c48c25db820902127bd15926225bf28ec57ac9a458f4f43ee1c4ecc9a7bd7ed65a2c69deaf83b7c3e236a4fc03",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-0B9D18BB65C05896",
+    "createdAt": "2026-12-10T20:27:08.490Z",
+    "activatedAt": "2026-12-10T20:27:08.490Z"
   }
 ]
