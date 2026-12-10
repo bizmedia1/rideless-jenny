@@ -41675,12 +41675,13 @@
     "accountNumber": "3511967695",
     "accountName": "LAJ BEST CONCEPT",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "f544976d0f91b75c275b849f186fb4170a871639691ba5719d2bf9e0738cf364",
     "activation": true,
     "createdAt": "2026-12-04T09:02:01.766Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-04T09:32:01.000Z"
+    "activationExpiresAt": "2026-12-04T09:32:01.000Z",
+    "supersededAt": "2026-12-10T20:38:51.793Z"
   },
   {
     "id": "rc_1796375317391_002e5816d543abbb",
@@ -65807,5 +65808,26 @@
     "createdAt": "2026-12-10T20:38:09.567Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-10T21:08:09.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-25B86ED90F17D5A3",
+    "reference": "rc_1796935130613_2495f662037c",
+    "customerName": "Khadija Garba",
+    "email": "khadijagarba4697@gmail.com",
+    "phone": "09010904697",
+    "passwordHash": "scrypt$49679b9da695261339f041d0fdfc00d1$1c78b648cd196902d53a85326a6e3eede3cb4897c56fe2c868b22e960684c11f6da82c3bc50c1337fa6ada15f15367f69d680d880f18d2af77616bea07024417",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "0316177407",
+    "accountName": "TIME STONE PLC",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "3f51f9604318e9d3f2d07a010d8c9dfce774ba96ccade8a11745643354aa6cb9",
+    "activation": true,
+    "createdAt": "2026-12-10T20:38:51.793Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-10T21:08:51.000Z"
   }
 ]
