@@ -60182,12 +60182,13 @@
     "accountNumber": "3341265509",
     "accountName": "TIME STONE PLC",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "96b0e9da008285b3a6dd64653110de652d42abc203e8e5aa297ca2f80455ecac",
     "activation": true,
     "createdAt": "2026-12-10T17:54:07.649Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-10T18:24:07.000Z"
+    "activationExpiresAt": "2026-12-10T18:24:07.000Z",
+    "supersededAt": "2026-12-10T20:48:08.499Z"
   },
   {
     "id": "PAY-RIDELESSCHAT-09ED051424388D93",
@@ -66417,5 +66418,26 @@
     "createdAt": "2026-12-10T20:47:42.207Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-10T21:17:42.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-562B0A43A0D9982E",
+    "reference": "rc_1796935686959_03a2dfc2926e",
+    "customerName": "Naomi Anthony",
+    "email": "samsondoris00551@gmail.com",
+    "phone": "09037939353",
+    "passwordHash": "scrypt$2bf8a0358e1546eb5eff848adf4d8af1$db836b90dd7fc9d90ad9e9906bb9c6ab6acfbd153be713c9010296466b4f1ccb8ea9b17f178739b21dbc468c9184b9ad0bd8278416b91f33c90a2376f309b824",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "1936661347",
+    "accountName": "TIME STONE PLC",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "77fd3221801e9b295fec9d74a6bd671b0a49776d84aa0d92e2236931996768e4",
+    "activation": true,
+    "createdAt": "2026-12-10T20:48:08.499Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-10T21:18:08.000Z"
   }
 ]
