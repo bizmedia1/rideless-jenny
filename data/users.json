@@ -4720,5 +4720,16 @@
     "paymentId": "PAY-RIDELESSCHAT-AA64CEE8CCF83263",
     "createdAt": "2026-12-10T20:35:44.187Z",
     "activatedAt": "2026-12-10T20:35:44.187Z"
+  },
+  {
+    "id": "RC-USER-4CABA9F932342E03",
+    "fullName": "Pretty Victory",
+    "email": "victorypretty80@gmail.com",
+    "phone": "07047421713",
+    "passwordHash": "scrypt$29bf367c72d7e380cd496273c981ef99$85181cee838c25d3c848b2e755aec0b0796d2259ed00308b0444ed20c1369f6ce1c8c204faf7cd5e79c039a26c4dea382ed0304debc70a066c21de6893bf8f5b",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-B74A576A8892B939",
+    "createdAt": "2026-12-10T20:37:00.984Z",
+    "activatedAt": "2026-12-10T20:37:00.984Z"
   }
 ]
