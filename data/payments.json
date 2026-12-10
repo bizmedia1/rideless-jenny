@@ -57610,5 +57610,26 @@
     "createdAt": "2026-12-10T17:30:20.749Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-10T18:00:20.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-C951740CD14D4DAE",
+    "reference": "rc_1796923821528_1cc4bc1664cd",
+    "customerName": "Samuel chinagorom precious",
+    "email": "ebukangozi222@gmail.com",
+    "phone": "08132870718",
+    "passwordHash": "scrypt$a6a3af4c1fda9425f9d60c858d7fb67e$9adc9085ab5c94e07f5a12f64f5000ef06d33baf9b7512519cef06ab1e4effc042b4464937483a2688809710b83f8182d236021ac12b7a073ad023622f83f7e2",
+    "amount": 5200,
+    "amountKobo": 520000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "3399789813",
+    "accountName": "TIME STONE PLC",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "5c3266994f833793dc982581eada4861dc310f737b182afb3a2ef7b13f96916d",
+    "activation": true,
+    "createdAt": "2026-12-10T17:30:23.574Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-10T18:00:22.000Z"
   }
 ]
