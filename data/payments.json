@@ -52264,12 +52264,13 @@
     "accountNumber": "1635429972",
     "accountName": "LAJ BEST CONCEPT",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "c9bd2f374499b6fb0f410ff57ba12d1d5e90416eaca9ddacdd4a425e774b1f74",
     "activation": true,
     "createdAt": "2026-12-06T00:23:20.622Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-06T00:53:20.000Z"
+    "activationExpiresAt": "2026-12-06T00:53:20.000Z",
+    "supersededAt": "2026-12-10T20:54:12.442Z"
   },
   {
     "id": "rc_1796519355940_81f31bb78578622d",
@@ -66661,5 +66662,26 @@
     "createdAt": "2026-12-10T20:54:06.579Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-10T21:24:06.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-0964FEB01ACE51A4",
+    "reference": "rc_1796936051100_320e8b01aa24",
+    "customerName": "Chinasa precious",
+    "email": "preshking158@gmail.com",
+    "phone": "08168904628",
+    "passwordHash": "scrypt$d34ecde3e8d84378e23f715713f0d6ea$87d28d9f7e205c0ad775f49b628056a732cb748a1555789148f1cb5500acd5080034f6bc00219b526890c640a3c464268b8374b5d6f6bed143736be6b4641695",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "1235538801",
+    "accountName": "TIME STONE PLC",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "f1dfd6146dee589128c879729c09b7dcfafd64b28fc93a6280dae3cccc9e5cd0",
+    "activation": true,
+    "createdAt": "2026-12-10T20:54:12.442Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-10T21:24:12.000Z"
   }
 ]
