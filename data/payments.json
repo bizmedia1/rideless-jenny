@@ -57066,12 +57066,13 @@
     "accountNumber": "0975577873",
     "accountName": "TIME STONE PLC",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "5599dd7338bb5f3aba9d4831e0e91c8aaf93981ef9cd0d197a70672454c53c17",
     "activation": true,
     "createdAt": "2026-12-10T17:24:37.523Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-10T17:54:37.000Z"
+    "activationExpiresAt": "2026-12-10T17:54:37.000Z",
+    "supersededAt": "2026-12-10T18:07:36.866Z"
   },
   {
     "id": "PAY-RIDELESSCHAT-398AF10614EF9AE2",
@@ -61912,5 +61913,26 @@
     "createdAt": "2026-12-10T18:07:27.823Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-10T18:37:27.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-CC554520F8DD7DFA",
+    "reference": "rc_1796926054249_43cc91ddc2e8",
+    "customerName": "Chinaza Gold",
+    "email": "goldchinaza631@gmail.com",
+    "phone": "07045473407",
+    "passwordHash": "scrypt$059b8de012758d9abfd82b22c3acdab2$c8eb9fb6fe8044c0b5e674a7d7909ba6b57b1e8243a572348df72c5d676ff6ded6299953d887325a09ec2862ab573ebe2e98cc5c6235c01c7994210cbc2e16c3",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "2780330375",
+    "accountName": "TIME STONE PLC",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "0bb960b1ebe2f36f0ea6593a9b5dc5e00a919168645c721a5dcb86651a79556a",
+    "activation": true,
+    "createdAt": "2026-12-10T18:07:36.866Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-10T18:37:35.000Z"
   }
 ]
