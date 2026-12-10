@@ -4973,5 +4973,16 @@
     "paymentId": "PAY-RIDELESSCHAT-7DF41EBCFFEEB6B9",
     "createdAt": "2026-12-10T21:07:32.609Z",
     "activatedAt": "2026-12-10T21:07:32.609Z"
+  },
+  {
+    "id": "RC-USER-6688B954C1BDFBF0",
+    "fullName": "Divine chima",
+    "email": "devylove053@gmail.com",
+    "phone": "07013429320",
+    "passwordHash": "scrypt$07ea8b9c206ca691d7fce2828697cd9f$e5a8ab60c7cd8a4b0c7da4876328693f480308250064ceff4053d988425b4c454864172f18c55bf567b1829fdeb8574377e5d9536ebb941a857348a264be1d8a",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-E4BBE313A0653BE6",
+    "createdAt": "2026-12-10T21:10:58.737Z",
+    "activatedAt": "2026-12-10T21:10:58.737Z"
   }
 ]
