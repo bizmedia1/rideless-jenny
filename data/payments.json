@@ -57534,12 +57534,13 @@
     "accountNumber": "2398336127",
     "accountName": "TIME STONE PLC",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "573537163c007e442a4fc2b48fc03a95b1d7bcf4dbdc8b69a12f86800dbeacda",
     "activation": true,
     "createdAt": "2026-12-10T17:29:42.798Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-10T17:59:42.000Z"
+    "activationExpiresAt": "2026-12-10T17:59:42.000Z",
+    "supersededAt": "2026-12-10T17:45:15.408Z"
   },
   {
     "id": "PAY-RIDELESSCHAT-C0064A6060FEF67C",
@@ -59119,5 +59120,26 @@
     "createdAt": "2026-12-10T17:45:07.852Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-10T18:15:07.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-523604B43966F29B",
+    "reference": "rc_1796924714404_79b69085b13c",
+    "customerName": "Nweke peace",
+    "email": "nwekeogoochukwu@gmail.com",
+    "phone": "09132218882",
+    "passwordHash": "scrypt$536733d8690aeb0cb11e5f21cad8b379$1997742b7883b5597eeb1e90b20dbcac58c6d60599733cbe4b1f04a9e7ce8b089784ef1464f78b3a3a70d7286b3329fa9c754e6038b9187dc465cc261830f2e3",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "2475495910",
+    "accountName": "TIME STONE PLC",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "8a895f1c3e21f36466da6f96f45f314978d5a3df44e217f55132ec5050785253",
+    "activation": true,
+    "createdAt": "2026-12-10T17:45:15.408Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-10T18:15:15.000Z"
   }
 ]
