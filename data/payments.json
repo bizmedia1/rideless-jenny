@@ -58258,12 +58258,13 @@
     "accountNumber": "1101285787",
     "accountName": "TIME STONE PLC",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "5795cde4b19ab04ac1240f46118f44c1db940e7d3fd009c30cbe8205373f5310",
     "activation": true,
     "createdAt": "2026-12-10T17:35:43.567Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-10T18:05:42.000Z"
+    "activationExpiresAt": "2026-12-10T18:05:42.000Z",
+    "supersededAt": "2026-12-10T18:46:38.633Z"
   },
   {
     "id": "PAY-RIDELESSCHAT-16D4648589671DB0",
@@ -62496,5 +62497,26 @@
     "createdAt": "2026-12-10T18:45:54.271Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-10T19:15:53.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-0D35D12A5C8F954B",
+    "reference": "rc_1796928397595_8f89215d31fc",
+    "customerName": "Onuigbo Lilian",
+    "email": "lilianonuigbo30@gmail.com",
+    "phone": "08169754908",
+    "passwordHash": "scrypt$4a5fbd3931a29d1f6fa18b958efb6ed5$63af5459d7617e706805bce397c721c8dc3eeaaf87bd3812890bfd4b79cb5a0df75aa762dea6b410cfe0f55fd2652b6570a64958575e2893d2e0ea93ec81d9e8",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "1343910287",
+    "accountName": "TIME STONE PLC",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "056944350f4a22fb695386bd857ba10774e6950268d16a6c9dea9d827cdf89fa",
+    "activation": true,
+    "createdAt": "2026-12-10T18:46:38.633Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-10T19:16:38.000Z"
   }
 ]
