@@ -61738,5 +61738,26 @@
     "createdAt": "2026-12-10T18:06:10.182Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-10T18:36:09.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-DCD8744547D8E5B3",
+    "reference": "rc_1796925973312_12189b8dadf2",
+    "customerName": "Ushie  joy beshina",
+    "email": "joyu90824@gmail.com",
+    "phone": "09125288942",
+    "passwordHash": "scrypt$9b84d39a0bc8ba87c41de194ca1c6a5f$0c6dfbc424b397351cec4b0e9bca965dd8ad3143d575aa98e5361e9ac722d37fde3bbfa05042cabfa8c8f5f9af2e7b0c4243f1bd90b1d8abb01daf1c6153ae3f",
+    "amount": 5200,
+    "amountKobo": 520000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "3554988664",
+    "accountName": "TIME STONE PLC",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "c7e31ab3ca903989ebe0d694a901de68d42faea2dd10c0cebe5ccca45170f9bf",
+    "activation": true,
+    "createdAt": "2026-12-10T18:06:15.363Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-10T18:36:14.000Z"
   }
 ]
