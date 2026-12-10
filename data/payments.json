@@ -68465,5 +68465,26 @@
     "createdAt": "2026-12-10T21:53:31.908Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-10T22:23:31.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-DACCB63740AA1707",
+    "reference": "rc_1796939708999_5cbcf4767baa",
+    "customerName": "Unuakhe Naomi",
+    "email": "unuakhenelson@gmail.com",
+    "phone": "08149377231",
+    "passwordHash": "scrypt$f9cfc738588b4a0eb9051ecf0895f086$5bcdbab75b0fb854da531512d5a545f359b8bb266888920f0efe536501d087fe86ebec9b452cb025cc00c7c15faee3c3593416e7149a4aa4b617a203bbe12167",
+    "amount": 5200,
+    "amountKobo": 520000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "3123316467",
+    "accountName": "TIME STONE PLC",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "999ed077f57fb7af9ed501cea3ee4bd88bf34f35f2d1b1b34510a67417df7b6e",
+    "activation": true,
+    "createdAt": "2026-12-10T21:55:10.391Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-10T22:25:10.000Z"
   }
 ]
