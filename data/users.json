@@ -4940,5 +4940,16 @@
     "paymentId": "PAY-RIDELESSCHAT-CA5451D08C58FD56",
     "createdAt": "2026-12-10T21:02:19.150Z",
     "activatedAt": "2026-12-10T21:02:19.150Z"
+  },
+  {
+    "id": "RC-USER-A0AE6114BF1E83EC",
+    "fullName": "Jacob Joseph Jonathan",
+    "email": "jayjoejonah07070@gmail.com",
+    "phone": "07070495677",
+    "passwordHash": "scrypt$32d0de61549b999f34bddf46cb4cfb6c$12a25e485ddff532e8fbf4136b40e51b819b3ca311f00fa548a9cd39381b23b39fda0cab8b7e2bb9c5dae79c40cd6c524996c123b62c7b438de3d4a484033f1c",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-B89CD5882708F7A5",
+    "createdAt": "2026-12-10T21:03:14.420Z",
+    "activatedAt": "2026-12-10T21:03:14.420Z"
   }
 ]
