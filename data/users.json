@@ -4566,5 +4566,16 @@
     "paymentId": "PAY-RIDELESSCHAT-961CE69D708381C0",
     "createdAt": "2026-12-10T20:20:19.415Z",
     "activatedAt": "2026-12-10T20:20:19.415Z"
+  },
+  {
+    "id": "RC-USER-05F0E50A29D1E096",
+    "fullName": "oluchi miracle",
+    "email": "oluchimiracle2027@gmail.com",
+    "phone": "09011033901",
+    "passwordHash": "scrypt$d825038d2b1dd284c0988328be539030$c378938453e2ed148cfe66f6e83fda61750372712e80ad85aeb8d0c1f384522245f116707a13bfc9d81442b7d90eb77983a30b913813b2264d84524c4572bbbe",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-4C319FBD6775485E",
+    "createdAt": "2026-12-10T20:21:59.003Z",
+    "activatedAt": "2026-12-10T20:21:59.003Z"
   }
 ]
