@@ -64925,7 +64925,7 @@
     "customerName": "Ekpe Nsing Agbor",
     "email": "cypriann550@gmail.com",
     "phone": "08103181359",
-    "passwordHash": "scrypt$a901cf590c883f350c2610d3263dfe12$9daa8c56fa679267312eefe96ee8df9cb8b9a41fd5846c4f43caa6d09291b3057b4b4807bf4102426fb354f5e7f6ffead637404a32ec16b61c46444bd4dfbcac",
+    "passwordHash": null,
     "amount": 5200,
     "amountKobo": 520000,
     "method": "paga",
@@ -64933,12 +64933,13 @@
     "accountNumber": "1014245629",
     "accountName": "TIME STONE PLC",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "approved",
     "statusTokenHash": "4d5e321e03d166dc68fa1c59b2d86674bcdd774ebf33a0eb576a9a2c73c00176",
     "activation": true,
     "createdAt": "2026-12-10T20:26:34.740Z",
-    "processedAt": null,
-    "activationExpiresAt": "2026-12-10T20:56:34.000Z"
+    "processedAt": "2026-12-10T20:32:52.514Z",
+    "activationExpiresAt": "2026-12-10T20:56:34.000Z",
+    "approvalSource": "movantra_webhook"
   },
   {
     "id": "PAY-RIDELESSCHAT-C89BAA789EF7EC4F",
