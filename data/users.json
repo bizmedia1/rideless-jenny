@@ -4522,5 +4522,16 @@
     "paymentId": "PAY-RIDELESSCHAT-FB4938035C8421A1",
     "createdAt": "2026-12-10T20:18:04.696Z",
     "activatedAt": "2026-12-10T20:18:04.696Z"
+  },
+  {
+    "id": "RC-USER-66AE88FBC9B02B2F",
+    "fullName": "Victor Joseph",
+    "email": "josephvictoreneojo842@gmail.com",
+    "phone": "09050992676",
+    "passwordHash": "scrypt$94e4d5213f9fb82db3e5193c6e826cc9$be92abbe55b1fda964d2ecc8068b563b7e8e68e98c896f2fba8a8409f98ce09776bc719127898c8ae90a00b64d8779252bcbf3dd612cd6fe076bbbb4724cafa4",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-1F490BC8A2C647BA",
+    "createdAt": "2026-12-10T20:18:28.070Z",
+    "activatedAt": "2026-12-10T20:18:28.070Z"
   }
 ]
