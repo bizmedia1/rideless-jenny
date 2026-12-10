@@ -4907,5 +4907,16 @@
     "paymentId": "PAY-RIDELESSCHAT-409C4A104C403B33",
     "createdAt": "2026-12-10T20:58:54.755Z",
     "activatedAt": "2026-12-10T20:58:54.755Z"
+  },
+  {
+    "id": "RC-USER-C71CF2BB795B001C",
+    "fullName": "Ekpereamaka perpetual",
+    "email": "ekpereamakaperpetual@gmail.com",
+    "phone": "08023548289",
+    "passwordHash": "scrypt$9e257681bdc1658ea73d0ffe3ba7e093$fa2045bae0c2af7bb1439b31d99b25278a74916442c84eebdc039fda68b1b1250a69b5c95c1db046cea93cc0afcd1299ee24628ddd3ec0f283dd872b5cae8262",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-3C8782B8389F35D4",
+    "createdAt": "2026-12-10T20:59:10.545Z",
+    "activatedAt": "2026-12-10T20:59:10.545Z"
   }
 ]
