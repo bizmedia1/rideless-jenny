@@ -41655,12 +41655,13 @@
     "accountNumber": "3765931976",
     "accountName": "LAJ BEST CONCEPT",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "e73ee3d335253556aa0b069d4cdc54750d5639c920ac8d49459b72040ae2f71c",
     "activation": true,
     "createdAt": "2026-12-04T08:33:44.420Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-04T09:03:44.000Z"
+    "activationExpiresAt": "2026-12-04T09:03:44.000Z",
+    "supersededAt": "2026-12-10T21:02:14.692Z"
   },
   {
     "id": "rc_1796374920357_8d33a7625b51e76e",
@@ -67029,5 +67030,26 @@
     "createdAt": "2026-12-10T21:01:23.791Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-10T21:31:23.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-5B1476D848D2123D",
+    "reference": "rc_1796936533582_d34bef8e54d9",
+    "customerName": "Osiga success",
+    "email": "osigasuccess73@gmail.com",
+    "phone": "07043403973",
+    "passwordHash": "scrypt$7150927fcae425df6b58e370c263bee3$72ffb4769984cde0eb52c81907b6fee1e7d645b22a0a4cf53567d6ce3645e9edc35f69a4e00156bfaf4cff2d912f5936ededa5aceb5bae093dbf9c34f68365cf",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "3554194975",
+    "accountName": "TIME STONE PLC",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "0345b3b796b9fe99b7be04fe6444af720cc34c8c782de5c3002ee481e5a26f9e",
+    "activation": true,
+    "createdAt": "2026-12-10T21:02:14.692Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-10T21:32:14.000Z"
   }
 ]
