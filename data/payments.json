@@ -65864,12 +65864,13 @@
     "accountNumber": "0968315552",
     "accountName": "TIME STONE PLC",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "517859552721fdc451bea55a5190055fde5aa5183bfed7ae78a0ee3dba867db1",
     "activation": true,
     "createdAt": "2026-12-10T20:39:03.279Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-10T21:09:02.000Z"
+    "activationExpiresAt": "2026-12-10T21:09:02.000Z",
+    "supersededAt": "2026-12-10T21:13:04.594Z"
   },
   {
     "id": "PAY-RIDELESSCHAT-DBE69695752773DB",
@@ -67357,5 +67358,26 @@
     "createdAt": "2026-12-10T21:12:56.673Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-10T21:42:56.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-65BEE1B1217932E6",
+    "reference": "rc_1796937183350_c96d3602cd44",
+    "customerName": "Godwin rejoice chimereucheya",
+    "email": "steadylove305@gmail.com",
+    "phone": "09160652606",
+    "passwordHash": "scrypt$f63d463b78c5364ab859803b0cc821d5$67ecc0cb912ebab34554395537d6b8368b01d73c96a266aeb9d1d2b6fc35c1a961f6b0a2b62a5bb11e6b5c0742b41c9ecd2879688e350a2db564e7cc9087dd55",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "2843471032",
+    "accountName": "TIME STONE PLC",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "e0badd3ea9b29d62f8a68c5e82882ac38e3e4c5a9a40038072274a29dc3ce6a2",
+    "activation": true,
+    "createdAt": "2026-12-10T21:13:04.594Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-10T21:43:04.000Z"
   }
 ]
