@@ -52559,12 +52559,13 @@
     "accountNumber": "3217944198",
     "accountName": "LAJ BEST CONCEPT",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "043462230571b214e56f4dd559349c3f393355f423882e342596ce97ae2f39fd",
     "activation": true,
     "createdAt": "2026-12-06T10:50:59.204Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-06T11:20:58.000Z"
+    "activationExpiresAt": "2026-12-06T11:20:58.000Z",
+    "supersededAt": "2026-12-10T20:22:02.694Z"
   },
   {
     "id": "rc_1796554602811_2ecf728200d5b6c6",
@@ -64314,5 +64315,26 @@
     "createdAt": "2026-12-10T20:21:49.329Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-10T20:51:49.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-D55C9FF244C69358",
+    "reference": "rc_1796934121402_6048a848037b",
+    "customerName": "AFINIKI IBRAHIM GABMI",
+    "email": "afigabmiibrahim@gmail.com",
+    "phone": "07069266798",
+    "passwordHash": "scrypt$baa9f9eee1b258a8c397bc1f6787110c$52926fb9d52a879490a354661af4e0daf7e7db258ddb19b1d25cfc8394a46e7914c89bff9947d69741876f3c81ab47b0c3a901183740432e1fd574830efb9194",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "2711124828",
+    "accountName": "TIME STONE PLC",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "61a36dc81979f9fb1faa677534e7c212972e2e8b414198bc8444ba7d6e377fca",
+    "activation": true,
+    "createdAt": "2026-12-10T20:22:02.694Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-10T20:52:02.000Z"
   }
 ]
