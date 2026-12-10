@@ -58293,12 +58293,13 @@
     "accountNumber": "1694274311",
     "accountName": "TIME STONE PLC",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "c4ab528c4a5eb7b6246dc9a5782b24c3fe4b15a285602f0f0cefc41ffda263db",
     "activation": true,
     "createdAt": "2026-12-10T17:35:51.354Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-10T18:05:51.000Z"
+    "activationExpiresAt": "2026-12-10T18:05:51.000Z",
+    "supersededAt": "2026-12-10T17:56:04.697Z"
   },
   {
     "id": "PAY-RIDELESSCHAT-DD488C653F1AD54B",
@@ -60329,5 +60330,26 @@
     "createdAt": "2026-12-10T17:55:59.288Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-10T18:25:58.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-444B016641918241",
+    "reference": "rc_1796925363424_b357b98cf972",
+    "customerName": "Rejoice cletus",
+    "email": "levilukadanger19@gmail.com",
+    "phone": "07034121218",
+    "passwordHash": "scrypt$3900afefde9b00debe2f295ad89b03ae$89431abaedbe2ea522e0c45920fe3e4fdecbc626797215e576aa2051089faf865299b9c8522949adf3f80f1ecd153fb648657faaf979a2839d6e326d78b0555b",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "1551251345",
+    "accountName": "TIME STONE PLC",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "8e6d78f8c6a5c7365fb084e972cd0757ec68ede310b84db1b8ba647136b93264",
+    "activation": true,
+    "createdAt": "2026-12-10T17:56:04.697Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-10T18:26:04.000Z"
   }
 ]
