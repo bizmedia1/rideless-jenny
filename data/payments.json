@@ -64940,7 +64940,7 @@
     "customerName": "Grace",
     "email": "gracelke082@gmail.com",
     "phone": "08139068071",
-    "passwordHash": "scrypt$92eed5a281ae2bc09cad9473aabaed71$c078a387dbae237f32e88a9bf9e0224aff50d6363b7782881e2b8baae140487f6ebc3cd6675290c9a74cdc08d455e151dea6fff88f62d228636de910b840dca2",
+    "passwordHash": null,
     "amount": 3700,
     "amountKobo": 370000,
     "method": "paga",
@@ -64948,12 +64948,13 @@
     "accountNumber": "2769450780",
     "accountName": "TIME STONE PLC",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "approved",
     "statusTokenHash": "9a5640c8f3de22de7358c215e6b8f9321af8d977423ee06ff8884aa7b6bfba1e",
     "activation": true,
     "createdAt": "2026-12-10T20:26:45.406Z",
-    "processedAt": null,
-    "activationExpiresAt": "2026-12-10T20:56:45.000Z"
+    "processedAt": "2026-12-10T20:28:49.199Z",
+    "activationExpiresAt": "2026-12-10T20:56:45.000Z",
+    "approvalSource": "movantra_webhook"
   },
   {
     "id": "PAY-RIDELESSCHAT-970815D395823C31",
