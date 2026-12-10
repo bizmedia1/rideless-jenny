@@ -36349,12 +36349,13 @@
     "method": "paga",
     "provider": "movantra",
     "reference": "rc_1796225250242_cfb3a12b7f",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "7fb04293186c91e31a7022b8225a17cfa04e679b03aff326accf96808f644404",
     "activation": true,
     "createdAt": "2026-12-02T15:27:31.388Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-02T16:17:31.387Z"
+    "activationExpiresAt": "2026-12-02T16:17:31.387Z",
+    "supersededAt": "2026-12-10T18:07:43.863Z"
   },
   {
     "id": "PAY-RIDELESSCHAT-B2EC499C3C2FFF95",
@@ -61934,5 +61935,26 @@
     "createdAt": "2026-12-10T18:07:36.866Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-10T18:37:35.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-BDDA6557BE218B97",
+    "reference": "rc_1796926062146_55ebd0a8f54c",
+    "customerName": "peace Solomon",
+    "email": "peacesmongie@gmail.com",
+    "phone": "08100348764",
+    "passwordHash": "scrypt$cd03a1c7e2731a1b15db0737f8f96edf$b08d43991fc6d21f2f74ce5ccc10e6618a979a44ffbef0955ea1d6d8223c6f371414ac7a6a74c7c14a1c179b0cd336df9c69618182aa25285295082d49bceea7",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "1016669854",
+    "accountName": "TIME STONE PLC",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "8ba127849dd56702f80e60ef5b885a58b3893551bfd3c4315ab449071e989bd9",
+    "activation": true,
+    "createdAt": "2026-12-10T18:07:43.863Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-10T18:37:42.000Z"
   }
 ]
