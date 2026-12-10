@@ -64517,12 +64517,13 @@
     "accountNumber": "1938401367",
     "accountName": "TIME STONE PLC",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "920cdf4b2a20ee67c7afa58f55c577d6c1d765f3c81620f3156b20cd572f155f",
     "activation": true,
     "createdAt": "2026-12-10T20:22:49.125Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-10T20:52:48.000Z"
+    "activationExpiresAt": "2026-12-10T20:52:48.000Z",
+    "supersededAt": "2026-12-10T20:26:13.644Z"
   },
   {
     "id": "PAY-RIDELESSCHAT-2674997BD2C403AA",
@@ -64862,5 +64863,26 @@
     "createdAt": "2026-12-10T20:26:11.518Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-10T20:56:10.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-830A0CB970E2FE50",
+    "reference": "rc_1796934372767_22ece54382ed",
+    "customerName": "Oghenevwegba unity",
+    "email": "unityoghenevwegba@gmail.com",
+    "phone": "09112435876",
+    "passwordHash": "scrypt$854a8693f533d2aff73804b454e7668b$adad3a9561b9deb9c40b4b62352f7beed593e186073bd10b0e06446ae686bd10bebf84ad96283fa1cab5618b5e658160fada1923899c184d9e4abd6a33c5fe79",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "3483923266",
+    "accountName": "TIME STONE PLC",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "e37b11700ef4a2934eb057ae9f34b61c86cd153e09029df0abe1d212a138b217",
+    "activation": true,
+    "createdAt": "2026-12-10T20:26:13.644Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-10T20:56:13.000Z"
   }
 ]
