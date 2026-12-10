@@ -61688,11 +61688,33 @@
     "accountNumber": "3281780766",
     "accountName": "TIME STONE PLC",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "3bcfb234ac68f5d91e6985dcce3bee394bb9950a4ba387770de13aa77ccd71aa",
     "activation": true,
     "createdAt": "2026-12-10T18:06:01.564Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-10T18:36:01.000Z"
+    "activationExpiresAt": "2026-12-10T18:36:01.000Z",
+    "supersededAt": "2026-12-10T18:06:07.248Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-8FB67B6884B04DBE",
+    "reference": "rc_1796925966097_de16c43c5edb",
+    "customerName": "Pretty Victory",
+    "email": "victorypretty80@gmail.com",
+    "phone": "09037551117",
+    "passwordHash": "scrypt$7ce4332b5565777efd20c17cf31aab9f$ba647276a6edc29224742c3db6eda8c1686255e39e04337aeadf8bd58751fe4bd26914abddc4383d01ae48cb6ef282feec5fd94f113969bdb2c4f85d814a9ebf",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "1433731996",
+    "accountName": "TIME STONE PLC",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "f6d4a73961e0f1f32a2088414a2c44f23d885fa3b7376191ec828e115d6e3416",
+    "activation": true,
+    "createdAt": "2026-12-10T18:06:07.248Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-10T18:36:07.000Z"
   }
 ]
