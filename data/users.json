@@ -4753,5 +4753,16 @@
     "paymentId": "PAY-RIDELESSCHAT-696987596B45D4EC",
     "createdAt": "2026-12-10T20:37:54.143Z",
     "activatedAt": "2026-12-10T20:37:54.143Z"
+  },
+  {
+    "id": "RC-USER-B98DC3A1F544D7AA",
+    "fullName": "John chidera Glory",
+    "email": "johngloryglory06@gmail.com",
+    "phone": "07072974697",
+    "passwordHash": "scrypt$fca12f3c76e202f52b279ebfa4d2a439$0f4420c60a8c067476fa2091eafb50adf6bae7b49383f2432a9ab32dbce5b963df6cbf8c3bdf6df2d25928afa4316840a21571e26a5a33229b8d2bb19980a668",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-4858E3768EC847CB",
+    "createdAt": "2026-12-10T20:38:05.323Z",
+    "activatedAt": "2026-12-10T20:38:05.323Z"
   }
 ]
