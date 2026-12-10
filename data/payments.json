@@ -61390,5 +61390,26 @@
     "createdAt": "2026-12-10T18:04:17.381Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-10T18:34:17.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-6A17ED1A71E4833F",
+    "reference": "rc_1796925875282_005a89cec081",
+    "customerName": "Jacob haruna",
+    "email": "jacobharuna005@gmail.com",
+    "phone": "09060720059",
+    "passwordHash": "scrypt$5518dcafc09c5e358c7bf0781947024f$9c7ef19ef68e498e1aed860ff6c0b8bd2c0f5e8112c0fda628775e72f3d991c1fe528d267620cea98b237ce231dc6ce90961f80dac4ab3d8771b0da2db0af180",
+    "amount": 5200,
+    "amountKobo": 520000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "2721190699",
+    "accountName": "TIME STONE PLC",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "bb0b4014c67f708c03733cc799855f909430d0365227a8362943bf5ab368c957",
+    "activation": true,
+    "createdAt": "2026-12-10T18:04:36.496Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-10T18:34:36.000Z"
   }
 ]
