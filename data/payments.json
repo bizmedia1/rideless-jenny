@@ -65637,7 +65637,7 @@
     "customerName": "Pretty Victory",
     "email": "victorypretty80@gmail.com",
     "phone": "07047421713",
-    "passwordHash": "scrypt$29bf367c72d7e380cd496273c981ef99$85181cee838c25d3c848b2e755aec0b0796d2259ed00308b0444ed20c1369f6ce1c8c204faf7cd5e79c039a26c4dea382ed0304debc70a066c21de6893bf8f5b",
+    "passwordHash": null,
     "amount": 3700,
     "amountKobo": 370000,
     "method": "paga",
@@ -65645,12 +65645,13 @@
     "accountNumber": "0776573089",
     "accountName": "TIME STONE PLC",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "approved",
     "statusTokenHash": "316a1f5ef3834699f50135a580b2aaa3bb0a69a444885ca60bd516f59f6c2786",
     "activation": true,
     "createdAt": "2026-12-10T20:36:17.700Z",
-    "processedAt": null,
-    "activationExpiresAt": "2026-12-10T21:06:17.000Z"
+    "processedAt": "2026-12-10T20:37:02.471Z",
+    "activationExpiresAt": "2026-12-10T21:06:17.000Z",
+    "approvalSource": "movantra_webhook"
   },
   {
     "id": "PAY-RIDELESSCHAT-BFC2177F245D91DB",
