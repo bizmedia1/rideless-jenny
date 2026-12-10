@@ -68242,12 +68242,13 @@
     "accountNumber": "1774376867",
     "accountName": "TIME STONE PLC",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "7c39fa4b54cab47e81fa4eac6a8f653ea477a839af78b51cf9cb991fc4c2eac1",
     "activation": true,
     "createdAt": "2026-12-10T21:40:36.792Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-10T22:10:36.000Z"
+    "activationExpiresAt": "2026-12-10T22:10:36.000Z",
+    "supersededAt": "2026-12-10T21:43:16.819Z"
   },
   {
     "id": "PAY-RIDELESSCHAT-68F7C19618BA79E8",
@@ -68269,5 +68270,26 @@
     "createdAt": "2026-12-10T21:42:04.783Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-10T22:12:04.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-2F5F068226276736",
+    "reference": "rc_1796938995559_bf44b2ec921d",
+    "customerName": "Sule Peace Sophia",
+    "email": "sulepeacesophia30@gmail.com",
+    "phone": "09134923440",
+    "passwordHash": "scrypt$4fe5d1d80feb28874a54e06602ca69c0$80ba7999fc259874bb6637912d4ba062cf080beb576370913b137d387303008b6e03c58b3fde6875676a553623d8151eb99d192fe8fb5e866b218e2d399723a8",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "2207455076",
+    "accountName": "TIME STONE PLC",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "3c4e451f435d9962f94b3bc5dd22bc051bab6f1e9b0c79775d9100aff2b5fd78",
+    "activation": true,
+    "createdAt": "2026-12-10T21:43:16.819Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-10T22:13:16.000Z"
   }
 ]
