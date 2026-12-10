@@ -60005,5 +60005,26 @@
     "createdAt": "2026-12-10T17:52:36.134Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-10T18:22:35.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-14769FAF110CE198",
+    "reference": "rc_1796925169529_76d22bb4c330",
+    "customerName": "Afanwi Minet",
+    "email": "afanwiminet@gmail.com",
+    "phone": "237673478328",
+    "passwordHash": "scrypt$c20b514169b75e5cf445da3e3e82fb85$7bcc86ce3ddeaaba704e194599d99ab080ba614f423a1c258bf1be1ebce9cff178ecbbbd13c48195f106dc6caef829f11e612fb43fe03aad58d79da48d5f65bf",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "0570234995",
+    "accountName": "TIME STONE PLC",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "8985337b9afe9b6d725d2850fbdd55e430493ec84acea9e1a560e171ab39136e",
+    "activation": true,
+    "createdAt": "2026-12-10T17:52:50.737Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-10T18:22:50.000Z"
   }
 ]
