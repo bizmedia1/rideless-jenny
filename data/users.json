@@ -4698,5 +4698,16 @@
     "paymentId": "PAY-RIDELESSCHAT-462DD0EC12B02BD0",
     "createdAt": "2026-12-10T20:32:51.008Z",
     "activatedAt": "2026-12-10T20:32:51.008Z"
+  },
+  {
+    "id": "RC-USER-89472CCF1CEE7ADF",
+    "fullName": "Anaduaka chinaza",
+    "email": "queenchinaza725@gmail.com",
+    "phone": "2349164593641",
+    "passwordHash": "scrypt$3f042d6db2784424281d4c865c666c3a$aaab3c41f95971e18e4dfe5c644c54e2a08d6ec4401f1a1627bda453aecb81b0443f47fc24d6e9a0a37040cb451031adb0f5cf6785ea0d6bc66fc98e8a6c4f12",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-A7170A796A2BB4B9",
+    "createdAt": "2026-12-10T20:33:57.065Z",
+    "activatedAt": "2026-12-10T20:33:57.065Z"
   }
 ]
