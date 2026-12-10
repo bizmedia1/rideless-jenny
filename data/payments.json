@@ -55810,12 +55810,13 @@
     "accountNumber": "2554955287",
     "accountName": "SKILLEDGE DIGITAL",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "a6b930b128c8c2d168bb42c025d1f72e7597871b10d9c42215c6a7c1ed4f4bab",
     "activation": true,
     "createdAt": "2026-12-09T15:26:47.621Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-09T15:56:47.000Z"
+    "activationExpiresAt": "2026-12-09T15:56:47.000Z",
+    "supersededAt": "2026-12-10T19:46:51.086Z"
   },
   {
     "id": "PAY-RIDELESSCHAT-31C7CFC1D31809C9",
@@ -63037,5 +63038,26 @@
     "createdAt": "2026-12-10T19:46:47.603Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-10T20:16:46.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-903A05DB865C610D",
+    "reference": "rc_1796932009324_b82a69cdb046",
+    "customerName": "Okenike Janet Fifameh",
+    "email": "janetokenike@gmail.com",
+    "phone": "09121299883",
+    "passwordHash": "scrypt$f712b9140932a2ed5b34da3117fbd0e2$02a2f8faebf4fefb14da3016b7767aae7579392fe334af7d524beab171403f244d562804de982771e27a37a1796c21c774b2ea1bd494960e0f386db6c1520907",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "0922081688",
+    "accountName": "TIME STONE PLC",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "2e95cfe021bb849185b63ead3a3b0dbf6586c59ebd78b6f189a56f44e74ef734",
+    "activation": true,
+    "createdAt": "2026-12-10T19:46:51.086Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-10T20:16:49.000Z"
   }
 ]
