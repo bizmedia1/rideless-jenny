@@ -4984,5 +4984,16 @@
     "paymentId": "PAY-RIDELESSCHAT-E4BBE313A0653BE6",
     "createdAt": "2026-12-10T21:10:58.737Z",
     "activatedAt": "2026-12-10T21:10:58.737Z"
+  },
+  {
+    "id": "RC-USER-DDB1F96281C0DEDB",
+    "fullName": "Osiga success",
+    "email": "osigasuccess73@gmail.com",
+    "phone": "07043403973",
+    "passwordHash": "scrypt$b5a378d40b8c6cfe4f47d2578440b1b9$af0798d3c1977fef7fa061c2e9b9ab3d542e5853ab1da2102cad21c64412e43b93b371bd5af9896215385a9f1716bf2f89721ce367ba1ac04ea36ca0b49852ee",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-DC62BD73E434DD7A",
+    "createdAt": "2026-12-10T21:12:41.627Z",
+    "activatedAt": "2026-12-10T21:12:41.627Z"
   }
 ]
