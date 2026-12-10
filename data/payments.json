@@ -68547,12 +68547,13 @@
     "accountNumber": "3659739493",
     "accountName": "TIME STONE PLC",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "5f8f081f01fd3e8525160edc08148da0c5f94db87f737bd9c2cde8aecfc76874",
     "activation": true,
     "createdAt": "2026-12-10T21:56:27.158Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-10T22:26:26.000Z"
+    "activationExpiresAt": "2026-12-10T22:26:26.000Z",
+    "supersededAt": "2026-12-10T22:01:11.211Z"
   },
   {
     "id": "PAY-RIDELESSCHAT-B99E3AF044FF8CEF",
@@ -68574,5 +68575,26 @@
     "createdAt": "2026-12-10T21:57:19.126Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-10T22:27:18.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-8F5468006DB4DF56",
+    "reference": "rc_1796940069888_af96e1ae83a9",
+    "customerName": "Unuakhe Naomi",
+    "email": "unuakhenelson@gmail.com",
+    "phone": "08149377231",
+    "passwordHash": "scrypt$f31dae66e2159e83d7829724c0143f2f$f8ecadae91c8a9401da3e8a77bd32e2793ee8b409bd5f0d694ab1fe3c5a09fd38a8c85055b839efaa06bfa919c1bee99f3dc9425136b54ec936745921247e47c",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "0031769598",
+    "accountName": "TIME STONE PLC",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "24932277fb52d66f72c979b0ebd39625ffdaf578a3eb356e6c21b36635686f5d",
+    "activation": true,
+    "createdAt": "2026-12-10T22:01:11.211Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-10T22:31:11.000Z"
   }
 ]
