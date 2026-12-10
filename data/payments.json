@@ -59035,12 +59035,13 @@
     "accountNumber": "1247284415",
     "accountName": "TIME STONE PLC",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "bcedfb88e255bb2cec413de39734bd300bb52adbba27a8acdd1cc64a7ff950ed",
     "activation": true,
     "createdAt": "2026-12-10T17:43:58.631Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-10T18:13:58.000Z"
+    "activationExpiresAt": "2026-12-10T18:13:58.000Z",
+    "supersededAt": "2026-12-10T17:47:33.730Z"
   },
   {
     "id": "PAY-RIDELESSCHAT-32964683A5C5B1FB",
@@ -59443,5 +59444,26 @@
     "createdAt": "2026-12-10T17:47:24.960Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-10T18:17:24.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-A22824A0825A4D7E",
+    "reference": "rc_1796924852512_fab2f6d8fcc8",
+    "customerName": "Kachi precious ujunwa",
+    "email": "kachichinedu10@gmail.com",
+    "phone": "08165767201",
+    "passwordHash": "scrypt$b3ebb8382048d264e18a6ee1a1451ce2$e190c23e9c3aa8f2f0ae553678a959f7f86f1ef4d2f71a57e6926e1c9e7921e41172d55eba0c68fa3c6dae0dca09b9d7aa495228c013ce230a999c857038c9ba",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "1266092024",
+    "accountName": "TIME STONE PLC",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "bdded76e8cc77e1bbcb335bbc1f67233232fea6e4e200f44103446ba7cdc9653",
+    "activation": true,
+    "createdAt": "2026-12-10T17:47:33.730Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-10T18:17:33.000Z"
   }
 ]
