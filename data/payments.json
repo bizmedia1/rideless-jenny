@@ -58621,5 +58621,26 @@
     "createdAt": "2026-12-10T17:39:40.739Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-10T18:09:40.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-D80DB8D42A3659B6",
+    "reference": "rc_1796924393156_610bf54f56fb",
+    "customerName": "Stella Anna Samuel",
+    "email": "stellasamuel392@gmail.com",
+    "phone": "08069526823",
+    "passwordHash": "scrypt$f62873a4b627b74bcff004552873b44d$43c8c3d9e58ab7805b5039b4dfb527c47a68a509c356ca769987f1e03883415fd8d43edc3f738ec9a27274f90ac43d49f190539ae92d39af8d485236a3df498d",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "2091825656",
+    "accountName": "TIME STONE PLC",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "8672d465a5a6ab7cd5b484722ed4f38a279870803c4aa1b43c85e47a8e195e1b",
+    "activation": true,
+    "createdAt": "2026-12-10T17:39:54.358Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-10T18:09:54.000Z"
   }
 ]
