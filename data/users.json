@@ -4665,5 +4665,16 @@
     "paymentId": "PAY-RIDELESSCHAT-C89BAA789EF7EC4F",
     "createdAt": "2026-12-10T20:28:47.534Z",
     "activatedAt": "2026-12-10T20:28:47.534Z"
+  },
+  {
+    "id": "RC-USER-2F59E7B1239FC416",
+    "fullName": "Vivian Ada obi",
+    "email": "simoadaobi@gmail.com",
+    "phone": "08157274915",
+    "passwordHash": "scrypt$f1c14cf86a1fdb00a7629028f88ded6e$7060b17584f83f23c719683a069f1ef4c495683cd4af44e6f39cbbda2c254e743f55761ef8c6e128e24daf01733e125d6d55dd3950d78173cdb7275267608ca4",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-9162A2119C5F4D86",
+    "createdAt": "2026-12-10T20:29:31.809Z",
+    "activatedAt": "2026-12-10T20:29:31.809Z"
   }
 ]
