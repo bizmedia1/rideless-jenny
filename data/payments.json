@@ -62945,11 +62945,33 @@
     "accountNumber": "3274878061",
     "accountName": "TIME STONE PLC",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "fbb0dc0d1fd318bca5a39ebd8f1123af810862c3ecc55bbbfe83ad11f264dc23",
     "activation": true,
     "createdAt": "2026-12-10T19:45:54.952Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-10T20:15:54.000Z"
+    "activationExpiresAt": "2026-12-10T20:15:54.000Z",
+    "supersededAt": "2026-12-10T19:46:00.144Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-2826F1F09B03C43C",
+    "reference": "rc_1796931959104_7fd9d6510f46",
+    "customerName": "Joy Sati",
+    "email": "joysati56@gmail.com",
+    "phone": "08117103530",
+    "passwordHash": "scrypt$2a352641cf8c0a1fa0e65813baea6a6f$9148244cbab80bf8ae5cefb5bf0d6c271b034ff8c58a6b9835d1b75a14f84bf4939478d97cea8c1584a72385253ed84ed95f61514c8bcb947a856b079e5dd2ee",
+    "amount": 5200,
+    "amountKobo": 520000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "0385414890",
+    "accountName": "TIME STONE PLC",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "11aca90ac6d16654eed1a5be517e61421a82ea812feada4ba4d6fb05f63151f2",
+    "activation": true,
+    "createdAt": "2026-12-10T19:46:00.144Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-10T20:15:59.000Z"
   }
 ]
