@@ -67899,12 +67899,13 @@
     "accountNumber": "0805507470",
     "accountName": "TIME STONE PLC",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "41802c028e8fea164a9d0b06391aed0f0898be40c5f34f0882ff3f06f3ea4bc2",
     "activation": true,
     "createdAt": "2026-12-10T21:31:09.580Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-10T22:01:09.000Z"
+    "activationExpiresAt": "2026-12-10T22:01:09.000Z",
+    "supersededAt": "2026-12-10T21:35:49.449Z"
   },
   {
     "id": "PAY-RIDELESSCHAT-3695338D65B79419",
@@ -68161,5 +68162,26 @@
     "createdAt": "2026-12-10T21:35:44.241Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-10T22:05:43.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-9F1EC8611E741A82",
+    "reference": "rc_1796938548228_e88975f26fc3",
+    "customerName": "Mabel Ebri Onen",
+    "email": "mabelebri7@gmail.com",
+    "phone": "09168498790",
+    "passwordHash": "scrypt$9cba1e30e2f84b9814e18e69d6801144$9e6e4afc8270fe497910bdae13c519ac3391e6a847c3d40291c215e7a60c5f530e4952c19df67fb10a01a1a94203bbaf72d827493b18a9d75af52dd36bec3418",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "0649270165",
+    "accountName": "TIME STONE PLC",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "32ecf6ba5de9926353b3f7605f6ce0b3eed480b00112e42965da942a7448b625",
+    "activation": true,
+    "createdAt": "2026-12-10T21:35:49.449Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-10T22:05:49.000Z"
   }
 ]
