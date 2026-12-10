@@ -60828,5 +60828,26 @@
     "createdAt": "2026-12-10T17:59:53.295Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-10T18:29:52.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-86F66802B6979E8E",
+    "reference": "rc_1796925597257_c88d0bd0195a",
+    "customerName": "Peace Gyang Simon",
+    "email": "peacegyangsimon1111@gmail.com",
+    "phone": "08133293755",
+    "passwordHash": "scrypt$075924696489983eb5872f694ce9e921$bc7956bb42246e92e23f0c47605565739cf0997b9e34ff7fc7ee1cb2e8f2a0c3666085eaeb9698e1f2acac4502b0b50c65ab2e0a989f85780f038cc6f4bf7c1c",
+    "amount": 5200,
+    "amountKobo": 520000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "3346475136",
+    "accountName": "TIME STONE PLC",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "cd0d558989770629ee0f7571cead9b4e8115811eaa9e4730caff9959c2d2fb6e",
+    "activation": true,
+    "createdAt": "2026-12-10T17:59:58.635Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-10T18:29:58.000Z"
   }
 ]
