@@ -64702,7 +64702,7 @@
     "customerName": "Atolumor Queen",
     "email": "atolumorebinepere@gmail.com",
     "phone": "07065804844",
-    "passwordHash": "scrypt$08d5a5f60895f8bc25bc5ffe826056cd$c50723dbb93867a596264d1f35318888bffbf1fbe443ea1b35e7fa12a9d9d0e33745326b7b611ce8aac3372fd01d913379de4ae7e5ab7e863614905b661c69d6",
+    "passwordHash": null,
     "amount": 3700,
     "amountKobo": 370000,
     "method": "paga",
@@ -64710,12 +64710,13 @@
     "accountNumber": "1931994422",
     "accountName": "TIME STONE PLC",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "approved",
     "statusTokenHash": "4a4c64e0ac780817da8de1e752d13364f4c4c398bd7eaf2f7a891447d963dc5d",
     "activation": true,
     "createdAt": "2026-12-10T20:24:49.956Z",
-    "processedAt": null,
-    "activationExpiresAt": "2026-12-10T20:54:49.000Z"
+    "processedAt": "2026-12-10T20:45:36.174Z",
+    "activationExpiresAt": "2026-12-10T20:54:49.000Z",
+    "approvalSource": "movantra_webhook"
   },
   {
     "id": "PAY-RIDELESSCHAT-334BC6C327A614B3",
