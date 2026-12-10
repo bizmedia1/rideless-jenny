@@ -62534,12 +62534,13 @@
     "accountNumber": "2367550811",
     "accountName": "TIME STONE PLC",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "db65ef12bf52d2aa1222c5b393d31e772d24dbd76eebb147c7e24f9866120547",
     "activation": true,
     "createdAt": "2026-12-10T18:47:09.679Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-10T19:17:09.000Z"
+    "activationExpiresAt": "2026-12-10T19:17:09.000Z",
+    "supersededAt": "2026-12-10T18:47:28.188Z"
   },
   {
     "id": "PAY-RIDELESSCHAT-4309A1A6159542E9",
@@ -62561,5 +62562,26 @@
     "createdAt": "2026-12-10T18:47:15.912Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-10T19:17:15.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-3C3C2828489EF80F",
+    "reference": "rc_1796928447193_6fc59b423349",
+    "customerName": "Getrude abunnimye udanshi",
+    "email": "getrudeabunimye@gmail.com",
+    "phone": "07044189300",
+    "passwordHash": "scrypt$e45aec8f97af8fcf24add9a8f451fda3$11d933ca6bd102e5a9a07aea27e7cc29b812ebd38906888363cd2bfb53cbf993665a4e6ce13ebd684fdc5badbc15dcbe6298d2a4f61e1d21d579aca5f294111c",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "1328103848",
+    "accountName": "TIME STONE PLC",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "cc504985589ae96e9fadf4b2c508371ebbb29e5aa6e9b16fb81279891c246a04",
+    "activation": true,
+    "createdAt": "2026-12-10T18:47:28.188Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-10T19:17:27.000Z"
   }
 ]
