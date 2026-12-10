@@ -59335,5 +59335,26 @@
     "createdAt": "2026-12-10T17:46:42.348Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-10T18:16:42.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-A9361854C9E0B326",
+    "reference": "rc_1796924810579_45e0e1f0379e",
+    "customerName": "Dupe Bose",
+    "email": "shunpatrick20@gmail.com",
+    "phone": "08035104549",
+    "passwordHash": "scrypt$9472b1d5b5b234b38f35a95c89936d27$b77f73a136d07681a55aaf22b594cc44846ac5630152944e7965986b39124ef9c9c3ae56c79182f4440993a89b32685a4e0c22af60e8a75ccfb093578632ec0e",
+    "amount": 5200,
+    "amountKobo": 520000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "1790280827",
+    "accountName": "TIME STONE PLC",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "b934ffb13be4db6f5ca78c166a5b65529c454d1a6e7901f4c7de51d39a5a9aa4",
+    "activation": true,
+    "createdAt": "2026-12-10T17:46:51.611Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-10T18:16:51.000Z"
   }
 ]
