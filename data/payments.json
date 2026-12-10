@@ -58600,5 +58600,26 @@
     "createdAt": "2026-12-10T17:39:36.098Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-10T18:09:35.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-0EE7C3240728CBC2",
+    "reference": "rc_1796924379558_38e02a61965c",
+    "customerName": "Stephanie Alawa",
+    "email": "stephaniealawa2@gmail.com",
+    "phone": "08118505176",
+    "passwordHash": "scrypt$75585b6d5de786fe7c319dc2d32c9037$7320edc320a1a4f726dab2255f27f5566fd4c4b1f94b707c9ccda51a81d5c5668b53125dc1c5c9c1e7fad29fc3e28332fc1fad8d4301e089bc5b772837f8b47b",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "1761095661",
+    "accountName": "TIME STONE PLC",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "c2c903d788112da1c95058956830ddc33bd8c7dcd4027e31f2fcd5b2f557e9fc",
+    "activation": true,
+    "createdAt": "2026-12-10T17:39:40.739Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-10T18:09:40.000Z"
   }
 ]
