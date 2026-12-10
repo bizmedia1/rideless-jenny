@@ -4742,5 +4742,16 @@
     "paymentId": "PAY-RIDELESSCHAT-6B6A2C74921D9FD5",
     "createdAt": "2026-12-10T20:37:25.174Z",
     "activatedAt": "2026-12-10T20:37:25.174Z"
+  },
+  {
+    "id": "RC-USER-36B8A9A8A8B4FDE1",
+    "fullName": "Blessing Alfred",
+    "email": "alfredblessing169@gmail.com",
+    "phone": "09031180281",
+    "passwordHash": "scrypt$2b9380c3447c2a195bebe1b1dd165ce9$f953e61fac542e19d5fe6419de457aa24bef0788c6c2f6f43ff665a51d3586b8da2f00db4a4ee489e9c20abad066feddc1ee82345875e4126c14662401ebd114",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-696987596B45D4EC",
+    "createdAt": "2026-12-10T20:37:54.143Z",
+    "activatedAt": "2026-12-10T20:37:54.143Z"
   }
 ]
