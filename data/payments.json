@@ -67881,12 +67881,13 @@
     "accountNumber": "0463478431",
     "accountName": "TIME STONE PLC",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "expired",
     "statusTokenHash": "e42e98dc7b8d0f362c47402ee869fadd787307f63cfd1255ab627e4dafeed2e6",
     "activation": true,
     "createdAt": "2026-12-10T21:30:31.555Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-10T22:00:31.000Z"
+    "activationExpiresAt": "2026-12-10T22:00:31.000Z",
+    "expiredAt": "2026-12-10T22:02:58.693Z"
   },
   {
     "id": "PAY-RIDELESSCHAT-B3F6362F4E5056CA",
