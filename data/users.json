@@ -4555,5 +4555,16 @@
     "paymentId": "PAY-RIDELESSCHAT-1FB78905C249BDA3",
     "createdAt": "2026-12-10T20:20:12.375Z",
     "activatedAt": "2026-12-10T20:20:12.375Z"
+  },
+  {
+    "id": "RC-USER-D100789C27019EBC",
+    "fullName": "Imaobong udo Jonah",
+    "email": "imaobongjonah71@email.com",
+    "phone": "09060201389",
+    "passwordHash": "scrypt$1515be5f4f1df8179a576ba720e46b96$1e6bf666c83c3b5e87338d22c8b33e924c450e87aec93172da4808e0ab0b27e448b9666fe257837e7657422fe4ce867d39492b417b0e2ee6f8faa7fb19b1149f",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-961CE69D708381C0",
+    "createdAt": "2026-12-10T20:20:19.415Z",
+    "activatedAt": "2026-12-10T20:20:19.415Z"
   }
 ]
