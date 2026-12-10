@@ -51647,12 +51647,13 @@
     "accountNumber": "2590320771",
     "accountName": "LAJ BEST CONCEPT",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "87f2baf967ddf97a73bcc5d6da3f3797bd76bf519869e4c86a69a3aef3911723",
     "activation": true,
     "createdAt": "2026-12-05T17:36:55.854Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-05T18:06:55.000Z"
+    "activationExpiresAt": "2026-12-05T18:06:55.000Z",
+    "supersededAt": "2026-12-10T13:40:44.916Z"
   },
   {
     "id": "rc_1796492351985_8f2abd5ea6c870f4",
@@ -56136,5 +56137,26 @@
     "createdAt": "2026-12-10T12:21:23.577Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-10T12:51:22.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-44462AB5BE2840D6",
+    "reference": "rc_1796910043620_ea8f4626d222",
+    "customerName": "Godfrey Blossom",
+    "email": "godfreyblossom24@gmail.com",
+    "phone": "08080707384",
+    "passwordHash": "scrypt$eff21fe73ddfd2705b7754d3c5f5a17e$86dbd39533c228c77c75d5d8bf6a7d8034aaf4711990c45eaac13462de54f188215eb29ac9efa01d94cfc84400cb36e90ac4a0b3eb80537a679766fb3786a9c4",
+    "amount": 5200,
+    "amountKobo": 520000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "3083966658",
+    "accountName": "TIME STONE PLC",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "d19e9a7dd9a35532cb5db9d4d86e269bea8ce4f502c2e24e2a1572e78fc0aa11",
+    "activation": true,
+    "createdAt": "2026-12-10T13:40:44.916Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-10T14:10:44.000Z"
   }
 ]
