@@ -4819,5 +4819,16 @@
     "paymentId": "PAY-RIDELESSCHAT-6725833F579C79E7",
     "createdAt": "2026-12-10T20:45:34.718Z",
     "activatedAt": "2026-12-10T20:45:34.718Z"
+  },
+  {
+    "id": "RC-USER-32A67C6251325A62",
+    "fullName": "Hannah ngozi egor",
+    "email": "itzannabell36@gmail.com",
+    "phone": "09041136132",
+    "passwordHash": "scrypt$86802396103725428fed510694ece070$a891ac9911b961862444e511d1d5b1acc7353d7425ba7b836dc19ab49ae27826b5373fea2a314d70b4783a80dd947f64b1c8c7f1fe6d52c972a0e5df9eabbb96",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-F25DC7F7BBCB228F",
+    "createdAt": "2026-12-10T20:46:46.717Z",
+    "activatedAt": "2026-12-10T20:46:46.717Z"
   }
 ]
