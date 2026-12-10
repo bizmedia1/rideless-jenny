@@ -4951,5 +4951,16 @@
     "paymentId": "PAY-RIDELESSCHAT-B89CD5882708F7A5",
     "createdAt": "2026-12-10T21:03:14.420Z",
     "activatedAt": "2026-12-10T21:03:14.420Z"
+  },
+  {
+    "id": "RC-USER-424A56947DE7A57E",
+    "fullName": "Blessing bassey",
+    "email": "destinybassey@gmail.com",
+    "phone": "08169967228",
+    "passwordHash": "scrypt$8635782fdf47f1692db0c405448c8198$f4535c71c4b426d3a2b6e9d0615c366a52f4bfdf74389e0b85af0e5c7509e1af6a165030a5ee89dfc7592c0b7a57138c34985e9b8987731ca85ac223e075f9c4",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-8BD56491BC3018E2",
+    "createdAt": "2026-12-10T21:03:32.385Z",
+    "activatedAt": "2026-12-10T21:03:32.385Z"
   }
 ]
