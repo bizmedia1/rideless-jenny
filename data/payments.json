@@ -68183,5 +68183,26 @@
     "createdAt": "2026-12-10T21:35:49.449Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-10T22:05:49.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-C86AD9E6C9792829",
+    "reference": "rc_1796938554564_91f9398493de",
+    "customerName": "Kargbo Mafereh Musa",
+    "email": "kargbomafereh@30gmail.com",
+    "phone": "23230244941",
+    "passwordHash": "scrypt$90cf5933aaa1702bfb5e63630708a7c8$6f20c6e7f5fc520e02526588407f60b9a0d1869255a482dc3bd96e5f9de8699211f0f0b4b1aa8ae88805600e265c28be85db1b999fe70c1637b1cebf992be9d6",
+    "amount": 5200,
+    "amountKobo": 520000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "0502893742",
+    "accountName": "TIME STONE PLC",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "408a9823a8282386e661bb3f2fe4717064b44718e1272cd7ebe67fa9c3b801e0",
+    "activation": true,
+    "createdAt": "2026-12-10T21:35:55.790Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-10T22:05:55.000Z"
   }
 ]
