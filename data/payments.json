@@ -59346,12 +59346,13 @@
     "accountNumber": "0789132248",
     "accountName": "TIME STONE PLC",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "28089a3b4c000df42be5d699847a1084d47ccf3f9d358b41b26e00de6233c4e1",
     "activation": true,
     "createdAt": "2026-12-10T17:46:42.348Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-10T18:16:42.000Z"
+    "activationExpiresAt": "2026-12-10T18:16:42.000Z",
+    "supersededAt": "2026-12-10T17:58:12.208Z"
   },
   {
     "id": "PAY-RIDELESSCHAT-A9361854C9E0B326",
@@ -60633,5 +60634,26 @@
     "createdAt": "2026-12-10T17:57:53.682Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-10T18:27:53.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-98843F670ED22FA6",
+    "reference": "rc_1796925491069_86b40abb4463",
+    "customerName": "Nworie benedicta nkechi",
+    "email": "bennygoodluck422@gmail.com",
+    "phone": "09044781669",
+    "passwordHash": "scrypt$0d3c36aabb49895cf49ed21f2c9e0e63$32f54e7184b61a413d555bb78f8f52e8e06b24082e10bf4d8dfe1ebb874608f569879500780922644bbd0ea8e3b6d80113c62578e713164c53ee613e430309c5",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "2292440113",
+    "accountName": "TIME STONE PLC",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "6803a8d7bbf1c2a9f4fdead3b822d8ee7da3237294b403aecae3711292ba3af1",
+    "activation": true,
+    "createdAt": "2026-12-10T17:58:12.208Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-10T18:28:11.000Z"
   }
 ]
