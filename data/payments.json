@@ -56477,12 +56477,13 @@
     "accountNumber": "3765158171",
     "accountName": "TIME STONE PLC",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "d972aa9da23ab35147b44635c4fcbd725bfb502ecabe9edda41c51067a1a873a",
     "activation": true,
     "createdAt": "2026-12-10T17:18:33.154Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-10T17:48:32.000Z"
+    "activationExpiresAt": "2026-12-10T17:48:32.000Z",
+    "supersededAt": "2026-12-10T17:25:11.061Z"
   },
   {
     "id": "PAY-RIDELESSCHAT-0BD891BF4B5DC27E",
@@ -57095,5 +57096,26 @@
     "createdAt": "2026-12-10T17:25:01.788Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-10T17:55:01.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-AC3E05F04AF9DC2F",
+    "reference": "rc_1796923509937_5dca44fc8a41",
+    "customerName": "Okeke uchechukwu maryann",
+    "email": "ucheokeke2024@gmail.com",
+    "phone": "09164517415",
+    "passwordHash": "scrypt$4b1591ad13d20aed79be1705f5747b19$242c4608d909b8213144afc95f24c3b6f69b73c02b1e54a3aba69fe4c0e1ab88e434969028818135692e76633c014ce7d0f2017f6fd37665219fe5ae1e648378",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "3212608060",
+    "accountName": "TIME STONE PLC",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "aae7c137dc05043a0e9b79fe38b0d67813b8d905413c06964c615dc2dffa36af",
+    "activation": true,
+    "createdAt": "2026-12-10T17:25:11.061Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-10T17:55:10.000Z"
   }
 ]
