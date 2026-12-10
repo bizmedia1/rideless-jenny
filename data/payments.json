@@ -56823,12 +56823,13 @@
     "accountNumber": "0154756804",
     "accountName": "TIME STONE PLC",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "3a58bf4b909aafb5df6f022abd34bd3ebb93b62d0d9cb2a54cd396b6b6809f81",
     "activation": true,
     "createdAt": "2026-12-10T17:22:34.791Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-10T17:52:34.000Z"
+    "activationExpiresAt": "2026-12-10T17:52:34.000Z",
+    "supersededAt": "2026-12-10T17:34:38.820Z"
   },
   {
     "id": "PAY-RIDELESSCHAT-283A5933CF835278",
@@ -57866,12 +57867,13 @@
     "accountNumber": "2062611022",
     "accountName": "TIME STONE PLC",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "423cbfd9f7dca64ca871ac9ff2f87b8fb10fcb1d927f4f9921633e8508869515",
     "activation": true,
     "createdAt": "2026-12-10T17:31:51.896Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-10T18:01:51.000Z"
+    "activationExpiresAt": "2026-12-10T18:01:51.000Z",
+    "supersededAt": "2026-12-10T17:34:38.820Z"
   },
   {
     "id": "PAY-RIDELESSCHAT-9F2987E3954DC7FA",
@@ -58062,5 +58064,26 @@
     "createdAt": "2026-12-10T17:34:16.499Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-10T18:04:16.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-80632929B10EB160",
+    "reference": "rc_1796924077727_c6b0da4bef71",
+    "customerName": "Subai Emma",
+    "email": "subaiemma8@gmail.com",
+    "phone": "08054573481",
+    "passwordHash": "scrypt$c214de384fa931c94057d54acf82f601$e8f5bca39d3dd2b917a6f0ce5a88aa8923aeedc1e83a73b7d24de3cea3dde2f23560ab6c5d2b76754ea550117108e7a148037af7f442c79746caed32f0827077",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "2703474441",
+    "accountName": "TIME STONE PLC",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "b73e866cf572b8ee9d63a326e0f1296b1ef326d3be7bf766e4f281846fe1b8ae",
+    "activation": true,
+    "createdAt": "2026-12-10T17:34:38.820Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-10T18:04:38.000Z"
   }
 ]
