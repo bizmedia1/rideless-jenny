@@ -68927,7 +68927,7 @@
     "customerName": "Theresa oyibo ihuefo",
     "email": "oyibotheresa66@gmail.com",
     "phone": "2349044729846",
-    "passwordHash": "scrypt$5bb837848ed2cf4ab69606980f76ee12$a5c2c87eb60a2b6e947a1c4a80ce68f92d126dee794231b1e97f8f35c57190a2c000f409eb9778b04a60c80a5838998f818f3fff0ab887ffd30f76a7344562fc",
+    "passwordHash": null,
     "amount": 3700,
     "amountKobo": 370000,
     "method": "paga",
@@ -68935,11 +68935,12 @@
     "accountNumber": "2690112610",
     "accountName": "TIME STONE PLC",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "approved",
     "statusTokenHash": "29ccf5a6ddc5174639c6179c5e4cc3a9580372ec8146b68cc5d09db61f71e338",
     "activation": true,
     "createdAt": "2026-12-10T22:20:13.646Z",
-    "processedAt": null,
-    "activationExpiresAt": "2026-12-10T22:50:13.000Z"
+    "processedAt": "2026-12-10T22:25:34.206Z",
+    "activationExpiresAt": "2026-12-10T22:50:13.000Z",
+    "approvalSource": "movantra_webhook"
   }
 ]
