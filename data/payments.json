@@ -65593,12 +65593,13 @@
     "accountNumber": "2414703700",
     "accountName": "TIME STONE PLC",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "bfce55c3a45743d834a82bc3576d30c818de2fffce6d33eb3f49d384748b369b",
     "activation": true,
     "createdAt": "2026-12-10T20:34:50.038Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-10T21:04:49.000Z"
+    "activationExpiresAt": "2026-12-10T21:04:49.000Z",
+    "supersededAt": "2026-12-10T20:40:20.800Z"
   },
   {
     "id": "PAY-RIDELESSCHAT-696987596B45D4EC",
@@ -65939,5 +65940,26 @@
     "createdAt": "2026-12-10T20:40:12.509Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-10T21:10:12.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-69158FDD1D83605B",
+    "reference": "rc_1796935219657_1c0cfbd460d7",
+    "customerName": "Olorunyomi blessing",
+    "email": "blessingfunmilayo024@gmail.com",
+    "phone": "07035093304",
+    "passwordHash": "scrypt$ee4b9b6efe7c7f597298f043afae152b$75d3453db04faf096f1c4e180a26550814d51fcd9e3e4f30b718473e7c40651552eb03d31267122de6f3ada274d5d76438b1c5b309ca2c4232cce96302fc4b26",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "1536774322",
+    "accountName": "TIME STONE PLC",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "0148e9d27e17d8634077864e40ab038fdac190b754fd881606c411963e7a7955",
+    "activation": true,
+    "createdAt": "2026-12-10T20:40:20.800Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-10T21:10:20.000Z"
   }
 ]
