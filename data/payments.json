@@ -67061,7 +67061,7 @@
     "customerName": "Blessing bassey",
     "email": "destinybassey@gmail.com",
     "phone": "08169967228",
-    "passwordHash": "scrypt$8635782fdf47f1692db0c405448c8198$f4535c71c4b426d3a2b6e9d0615c366a52f4bfdf74389e0b85af0e5c7509e1af6a165030a5ee89dfc7592c0b7a57138c34985e9b8987731ca85ac223e075f9c4",
+    "passwordHash": null,
     "amount": 3700,
     "amountKobo": 370000,
     "method": "paga",
@@ -67069,12 +67069,13 @@
     "accountNumber": "1556688517",
     "accountName": "TIME STONE PLC",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "approved",
     "statusTokenHash": "db95bc0ef4fbcba3e77e9621839d28c52a8c20f610fd7873d8fb94bb7550400e",
     "activation": true,
     "createdAt": "2026-12-10T21:02:26.851Z",
-    "processedAt": null,
-    "activationExpiresAt": "2026-12-10T21:32:26.000Z"
+    "processedAt": "2026-12-10T21:03:33.843Z",
+    "activationExpiresAt": "2026-12-10T21:32:26.000Z",
+    "approvalSource": "movantra_webhook"
   },
   {
     "id": "PAY-RIDELESSCHAT-F1CFE6727B376FB2",
