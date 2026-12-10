@@ -59936,12 +59936,13 @@
     "accountNumber": "0037443320",
     "accountName": "TIME STONE PLC",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "b7bdac9207a5cfecaeec5f0e26fa78aee04e59883d6d5e6a3b97ce88148da618",
     "activation": true,
     "createdAt": "2026-12-10T17:52:27.013Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-10T18:22:26.000Z"
+    "activationExpiresAt": "2026-12-10T18:22:26.000Z",
+    "supersededAt": "2026-12-10T17:52:59.682Z"
   },
   {
     "id": "PAY-RIDELESSCHAT-122A99BC5C0D15BC",
@@ -60026,5 +60027,26 @@
     "createdAt": "2026-12-10T17:52:50.737Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-10T18:22:50.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-2A7C9F2EF0085E4A",
+    "reference": "rc_1796925178528_fae4cf353a07",
+    "customerName": "JOY EZENE FESTUS",
+    "email": "festusj152@gmail.com",
+    "phone": "09136563438",
+    "passwordHash": "scrypt$2b5e6630b73c6dfe840905fb305dd784$7fecb0ce3f085aef5f3decf8cfcb6d210e5603e72c4a50ca3e74763d9d929dd1da6f0fb27c069f2489bd272fcb9095a327e9056dcbc7ae4d71d1887707bf0cc2",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "0065589131",
+    "accountName": "TIME STONE PLC",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "a9ce097d2ef118f39bc79d37178ee39b7f90f59dba3decc3d0586641de933866",
+    "activation": true,
+    "createdAt": "2026-12-10T17:52:59.682Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-10T18:22:59.000Z"
   }
 ]
