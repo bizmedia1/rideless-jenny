@@ -66223,5 +66223,26 @@
     "createdAt": "2026-12-10T20:45:44.858Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-10T21:15:44.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-ED63482C4F339640",
+    "reference": "rc_1796935570089_cae528e469a7",
+    "customerName": "Ugbor Ngozika blessing",
+    "email": "ugborngoziblessing@gmail.com",
+    "phone": "07037710784",
+    "passwordHash": "scrypt$0c9e9632c0453011854a7da742b8e6be$a221725f9faa73b9ba19f4b9eea40b7eff693724ec07198d35caa64fa65ba95ef5c07a7e5b5d0b925a81cbccfd2ca4d0076414a6c282404ceae2b3f8f88d8625",
+    "amount": 5200,
+    "amountKobo": 520000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "3174124363",
+    "accountName": "TIME STONE PLC",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "f0339223fc18c51331effadc945413f1ff2d29a9e99a38dffa462d62dbc7815c",
+    "activation": true,
+    "createdAt": "2026-12-10T20:46:11.547Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-10T21:16:11.000Z"
   }
 ]
