@@ -4544,5 +4544,16 @@
     "paymentId": "PAY-RIDELESSCHAT-CEF3DEF5943BB26D",
     "createdAt": "2026-12-10T20:18:46.203Z",
     "activatedAt": "2026-12-10T20:18:46.203Z"
+  },
+  {
+    "id": "RC-USER-748351A7F10B5BE6",
+    "fullName": "Umeji chekwube Elizabeth",
+    "email": "chekwubeelizabeth401@gmail.com",
+    "phone": "07011432205",
+    "passwordHash": "scrypt$d7febae5682e104dcf62669306b9be2a$4ea31b999bb2544ee22e396c1616d82511cbfb19eec6c702272463f79389d1fae159810bbf550d770f30a072fc790dfd287cfbdea8f4dfd807e0fbd030995030",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-1FB78905C249BDA3",
+    "createdAt": "2026-12-10T20:20:12.375Z",
+    "activatedAt": "2026-12-10T20:20:12.375Z"
   }
 ]
