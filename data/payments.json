@@ -57372,5 +57372,26 @@
     "createdAt": "2026-12-10T17:28:42.214Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-10T17:58:42.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-9DDE8A65C4983281",
+    "reference": "rc_1796923725482_d59e0ccebe2d",
+    "customerName": "Cheche",
+    "email": "puritybella119@gmail.com",
+    "phone": "08078544110",
+    "passwordHash": "scrypt$f016334b5ca64bab8b22e9c376efc2a1$dc45581f20124500a898cfbcc1399f3670fb8078729e3eaa6cfd371fff0fe0a85d2ca8d364103bf88342078df89bdea4ac37bd918c9129d761576cb8f35b42ea",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "3518895351",
+    "accountName": "TIME STONE PLC",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "278b3dd1905813315e1a384bf16b2f52c6c6a810aaf28378eb8308083fbdeb65",
+    "activation": true,
+    "createdAt": "2026-12-10T17:28:46.525Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-10T17:58:46.000Z"
   }
 ]
