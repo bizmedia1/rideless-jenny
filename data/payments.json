@@ -58511,12 +58511,13 @@
     "accountNumber": "3601020958",
     "accountName": "TIME STONE PLC",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "088ea9f387355eb3a7a6bd89e98271180969aedcab7488e6671529545f4cacce",
     "activation": true,
     "createdAt": "2026-12-10T17:38:52.390Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-10T18:08:52.000Z"
+    "activationExpiresAt": "2026-12-10T18:08:52.000Z",
+    "supersededAt": "2026-12-10T17:40:21.516Z"
   },
   {
     "id": "PAY-RIDELESSCHAT-83987C25BC00B630",
@@ -58728,5 +58729,26 @@
     "createdAt": "2026-12-10T17:40:18.009Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-10T18:10:17.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-844E6A01986B1ABD",
+    "reference": "rc_1796924420495_92ce3728efd6",
+    "customerName": "Ndinechi Perpetua chiamaka",
+    "email": "perpetuachiamaka57@gmail.com",
+    "phone": "08102770324",
+    "passwordHash": "scrypt$2384a57c5ace5a156554dd0f093437e6$fbbdfbb15b451199ed3143f0973fb51e8657b6ee8c5c5a6ee9c9f94b4affe962050c49fecb9ac2918f547fef8da957d5b8277551d327a813429c1588e96d8b51",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "0430621857",
+    "accountName": "TIME STONE PLC",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "a29b5a159eb4874c780d8a86ef5fb3cc1f4c4d67e274f66e2881669c8e7d6fae",
+    "activation": true,
+    "createdAt": "2026-12-10T17:40:21.516Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-10T18:10:21.000Z"
   }
 ]
