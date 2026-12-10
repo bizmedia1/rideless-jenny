@@ -4621,5 +4621,16 @@
     "paymentId": "PAY-RIDELESSCHAT-D83CFE0AE1C0B9C9",
     "createdAt": "2026-12-10T20:25:41.985Z",
     "activatedAt": "2026-12-10T20:25:41.985Z"
+  },
+  {
+    "id": "RC-USER-E1833EE51FC85B1E",
+    "fullName": "Chukwunyere Glory",
+    "email": "chukwunyereglory13@gmail.com",
+    "phone": "08106770141",
+    "passwordHash": "scrypt$3978ed316462a8cedb198d608f92ad4a$f385bc0791aa7ca710afb394bcafde67b750b6708aa2c51d70fdbb22c927edd2d08d038cdcf8da1831f4b5c74610b43a7e899bd3ba59ee76a397952cb721257c",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-FE8A43903DB10718",
+    "createdAt": "2026-12-10T20:25:46.546Z",
+    "activatedAt": "2026-12-10T20:25:46.546Z"
   }
 ]
