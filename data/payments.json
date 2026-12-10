@@ -60156,5 +60156,26 @@
     "createdAt": "2026-12-10T17:54:14.942Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-10T18:24:14.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-F19DCA782AF92AA3",
+    "reference": "rc_1796925274249_9c1b0a6afded",
+    "customerName": "Precious",
+    "email": "millargold908@gmail.com",
+    "phone": "09036137971",
+    "passwordHash": "scrypt$2a0b66bb1128f24c3de3e8f3879c39ca$6108f5a26ecd06d215815e4d9ed43e0109e4b017f9a2ff1ecff8ae442d207579a2bcf4d3984741c7a528aaf421cf9ea34734b253158328b8074984caa7524d9f",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "3827316181",
+    "accountName": "TIME STONE PLC",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "a94bbe4af2b78dedb89efecda266f2cfb7d34eb42eeb098c8851e4c522561870",
+    "activation": true,
+    "createdAt": "2026-12-10T17:54:35.326Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-10T18:24:35.000Z"
   }
 ]
