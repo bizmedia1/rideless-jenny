@@ -47874,12 +47874,13 @@
     "accountNumber": "2734797656",
     "accountName": "LAJ BEST CONCEPT",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "c1defa44d932e1795fd62a44c3f81023aba2b5621f4a1345fd633ca748f2ab30",
     "activation": true,
     "createdAt": "2026-12-04T20:31:27.119Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-04T21:01:26.000Z"
+    "activationExpiresAt": "2026-12-04T21:01:26.000Z",
+    "supersededAt": "2026-12-10T18:45:54.271Z"
   },
   {
     "id": "rc_1796416298840_27629acaf2688bf2",
@@ -62474,5 +62475,26 @@
     "createdAt": "2026-12-10T18:43:56.218Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-10T19:13:55.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-9D8C1A411038B295",
+    "reference": "rc_1796928352535_6446bf33c224",
+    "customerName": "Pius promise",
+    "email": "piuspromise005@gmail.com",
+    "phone": "08117936661",
+    "passwordHash": "scrypt$68512872f8118e5610ab4318f713e295$759b6513c2dd674da146ecf05f92eea2d93f2eb8b442d241a80cf785b597b24e906d77ed22703abea6d1120a1f27483ce35b4cb7c197e1e98cdade31253fabc3",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "1740018744",
+    "accountName": "TIME STONE PLC",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "71ca4f18b085a95b03ac3320033b2be5eec0549ce20d508db3395408dd61ce46",
+    "activation": true,
+    "createdAt": "2026-12-10T18:45:54.271Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-10T19:15:53.000Z"
   }
 ]
