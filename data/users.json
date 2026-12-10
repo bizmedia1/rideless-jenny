@@ -4500,5 +4500,16 @@
     "paymentId": "rc_1796683715881_5203689e6136c8e4",
     "createdAt": "2026-12-07T22:50:30.286Z",
     "activatedAt": "2026-12-07T22:50:30.286Z"
+  },
+  {
+    "id": "RC-USER-59098233BC49F605",
+    "fullName": "Idris",
+    "email": "idris@gmail.com",
+    "phone": "08069237123",
+    "passwordHash": "scrypt$be17b40fe07973237e43d57ef4759293$2be16479f2894665f08e6da5780be7b8e98b60d783df35c89f5b3739f55b76af7667d867094c1a19f0063a4fc79928bb8e4194c3c13a48b54a5c911cf06f7b71",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-C229BE88DC2C49ED",
+    "createdAt": "2026-12-10T20:11:31.810Z",
+    "activatedAt": "2026-12-10T20:11:31.810Z"
   }
 ]
