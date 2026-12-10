@@ -58873,12 +58873,13 @@
     "accountNumber": "1594381984",
     "accountName": "TIME STONE PLC",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "a4db365b338e37d838a5d7e1d0f4fcfed7db873d576d1be39090fa0cc314c7a2",
     "activation": true,
     "createdAt": "2026-12-10T17:41:08.557Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-10T18:11:08.000Z"
+    "activationExpiresAt": "2026-12-10T18:11:08.000Z",
+    "supersededAt": "2026-12-10T17:52:29.717Z"
   },
   {
     "id": "PAY-RIDELESSCHAT-F03606D9E8813A66",
@@ -59940,5 +59941,26 @@
     "createdAt": "2026-12-10T17:52:27.013Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-10T18:22:26.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-122A99BC5C0D15BC",
+    "reference": "rc_1796925148729_20dfce1b8a37",
+    "customerName": "Evelyn erema",
+    "email": "eremaevelyn345@gmail.com",
+    "phone": "07050815772",
+    "passwordHash": "scrypt$80e006ccdbf0db66133ea8ceb81d0e77$ada6cb56e028682712034496c407ea5af197eb12436f609ecb33a5df390981964b91af09e6cd4674f5bfb5f00a9fac4ff19bb4be9bf4ce56620cbce2edd78941",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "2916745608",
+    "accountName": "TIME STONE PLC",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "daab14ebdf79e5b27f9d4614cd59d39f7a6f7effbd75c3ed5d73eaf4ad0cd651",
+    "activation": true,
+    "createdAt": "2026-12-10T17:52:29.717Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-10T18:22:29.000Z"
   }
 ]
