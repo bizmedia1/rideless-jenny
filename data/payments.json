@@ -67512,12 +67512,13 @@
     "accountNumber": "1078638041",
     "accountName": "TIME STONE PLC",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "36e9cea4a03722ff47226ad12077aa0c220b06c129ed9b215bf5357b30d61c34",
     "activation": true,
     "createdAt": "2026-12-10T21:19:10.670Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-10T21:49:10.000Z"
+    "activationExpiresAt": "2026-12-10T21:49:10.000Z",
+    "supersededAt": "2026-12-10T21:45:53.578Z"
   },
   {
     "id": "PAY-RIDELESSCHAT-39A88238B89C39E8",
@@ -68313,5 +68314,26 @@
     "createdAt": "2026-12-10T21:43:46.339Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-10T22:13:46.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-1810A8C773855E33",
+    "reference": "rc_1796939152377_52a80452490d",
+    "customerName": "Iruoma jennifer",
+    "email": "jenniferchioma259@gmail.com",
+    "phone": "09077188153",
+    "passwordHash": "scrypt$542eeec26226ef29f25f815db97f1af7$b7a9c32b83c8b22448c5833243afbc6bb36951f23c268b724e8e0f2ea30abeaba8b8aeafa73f64512c9d766446b478d238c5bccbb2609c35c598c3cf33e3a3ef",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "3845468042",
+    "accountName": "TIME STONE PLC",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "d5b36e5e29ba258800eb60aa923d9b263288be854c8cdb2b94024319af7cd5a3",
+    "activation": true,
+    "createdAt": "2026-12-10T21:45:53.578Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-10T22:15:53.000Z"
   }
 ]
