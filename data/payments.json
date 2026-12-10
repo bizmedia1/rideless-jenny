@@ -66917,12 +66917,13 @@
     "accountNumber": "1924541916",
     "accountName": "TIME STONE PLC",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "f1231502eb18a96d2b71238e4d9648028c7774768a8190cd463084fd85c4d523",
     "activation": true,
     "createdAt": "2026-12-10T20:59:51.193Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-10T21:29:50.000Z"
+    "activationExpiresAt": "2026-12-10T21:29:50.000Z",
+    "supersededAt": "2026-12-10T21:00:49.533Z"
   },
   {
     "id": "PAY-RIDELESSCHAT-CA5451D08C58FD56",
@@ -66965,5 +66966,26 @@
     "createdAt": "2026-12-10T21:00:43.401Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-10T21:30:42.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-8C520DC88156E198",
+    "reference": "rc_1796936448260_50abbd79c4f6",
+    "customerName": "Wealth efe Monday",
+    "email": "osasd5547@gmail.com",
+    "phone": "2349069510189",
+    "passwordHash": "scrypt$49085b864adb2947baa7749a8ce28a5f$d2643c29c978c37d737526c60565b8045fe7e08589c21cd9d72d8540f59634bd29d934cf5ea6db979914cc2daf9b9b64eb3d1a0f8854d254f13def03b0e219f4",
+    "amount": 5200,
+    "amountKobo": 520000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "1324114507",
+    "accountName": "TIME STONE PLC",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "9f6d06dfb7be326c2ebfb652ff8a7eed80e05c586d11368cafebb123a671b185",
+    "activation": true,
+    "createdAt": "2026-12-10T21:00:49.533Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-10T21:30:49.000Z"
   }
 ]
