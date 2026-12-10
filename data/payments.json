@@ -55197,12 +55197,13 @@
     "accountNumber": "1424650062",
     "accountName": "SKILLEDGE DIGITAL",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "0ad71e7a3d63545aa9b5cd15be714cc8e440bf5854b8be4cfd0dfb76d676388a",
     "activation": true,
     "createdAt": "2026-12-08T11:40:42.548Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-08T12:10:42.000Z"
+    "activationExpiresAt": "2026-12-08T12:10:42.000Z",
+    "supersededAt": "2026-12-10T20:22:31.493Z"
   },
   {
     "id": "PAY-RIDELESSCHAT-1F92ECD16838023F",
@@ -64424,5 +64425,26 @@
     "createdAt": "2026-12-10T20:22:27.349Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-10T20:52:27.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-34E8ACC1AC95BC87",
+    "reference": "rc_1796934150674_a53770a697b1",
+    "customerName": "Promise Joseph Effiong",
+    "email": "josephwealthy7@gmail.com",
+    "phone": "08024568916",
+    "passwordHash": "scrypt$d1ba9294c19c67e76d17d2ed1da6851b$9565669439c27eeb70a1f0b82237cb56938294abb02e95c5c6f2ee4f14452e23aea16d1c22fc50d378dec4e9d910b0e54c6aa1ff9edddcc576a9eb2c52e1ac90",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "1487180047",
+    "accountName": "TIME STONE PLC",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "1b4dedeb6998018e99d22f3c2ac6fd9d16ff63249797e8dcfc20062d0bb1246d",
+    "activation": true,
+    "createdAt": "2026-12-10T20:22:31.493Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-10T20:52:31.000Z"
   }
 ]
