@@ -4709,5 +4709,16 @@
     "paymentId": "PAY-RIDELESSCHAT-A7170A796A2BB4B9",
     "createdAt": "2026-12-10T20:33:57.065Z",
     "activatedAt": "2026-12-10T20:33:57.065Z"
+  },
+  {
+    "id": "RC-USER-A2E0F300CBB56E98",
+    "fullName": "Egbo happiness",
+    "email": "egbohappiness867@gmail.com",
+    "phone": "09129068909",
+    "passwordHash": "scrypt$0ec708537f319592da69901303bdbe7d$15a9baa2274d165a3ad12f693d24750d31ca5f74d61a76dd163369083f8d824ce20c6509c1df5423a3e38a6a15f53b2c35ab979d35bb79549e5448bc14ad6042",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-AA64CEE8CCF83263",
+    "createdAt": "2026-12-10T20:35:44.187Z",
+    "activatedAt": "2026-12-10T20:35:44.187Z"
   }
 ]
