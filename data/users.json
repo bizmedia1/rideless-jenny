@@ -4863,5 +4863,16 @@
     "paymentId": "PAY-RIDELESSCHAT-AF9D99376AD6559F",
     "createdAt": "2026-12-10T20:49:39.926Z",
     "activatedAt": "2026-12-10T20:49:39.926Z"
+  },
+  {
+    "id": "RC-USER-184A6D85519B0F3C",
+    "fullName": "Margaret Peter",
+    "email": "margaretaugustuspeter2000@gmail.com",
+    "phone": "09160650833",
+    "passwordHash": "scrypt$ea1285a4ac024a1ed32c33753bd65ca9$4f6b8c68455f4cb2b39addb4d0fa9aaaad5359cfcfd0ac8aea3fe51eefe47a14b9933d5675503b97b030f4cb5a3956f8a977a4c204e44434751a6a04155e58a0",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-74D5B8ACFE635CF3",
+    "createdAt": "2026-12-10T20:50:45.517Z",
+    "activatedAt": "2026-12-10T20:50:45.517Z"
   }
 ]
