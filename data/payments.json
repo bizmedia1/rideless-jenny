@@ -63338,5 +63338,26 @@
     "createdAt": "2026-12-10T20:00:59.472Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-10T20:30:59.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-E246CBCDDCE70821",
+    "reference": "rc_1796932862921_943c0284226a",
+    "customerName": "Anefu agatha ochanya",
+    "email": "anefuagatha@gmail.com",
+    "phone": "09160945894",
+    "passwordHash": "scrypt$09077d635f76e95113dc1f7ae4a3af2f$8c0d00d97f02e3a44e00412ba9ac92a24bca560a197cb52265f4461b6dba0abdb04acae18a5f9487b49b6f9ceed2537d791bd2201ca7e02f16b939e30cdae03c",
+    "amount": 5200,
+    "amountKobo": 520000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "3582640613",
+    "accountName": "TIME STONE PLC",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "d6224998c0a0e0434571fc30898ab63d8da821d04b256e2c6a6054e335931e9e",
+    "activation": true,
+    "createdAt": "2026-12-10T20:01:04.106Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-10T20:31:03.000Z"
   }
 ]
