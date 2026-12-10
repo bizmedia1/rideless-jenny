@@ -4808,5 +4808,16 @@
     "paymentId": "PAY-RIDELESSCHAT-69158FDD1D83605B",
     "createdAt": "2026-12-10T20:44:10.321Z",
     "activatedAt": "2026-12-10T20:44:10.321Z"
+  },
+  {
+    "id": "RC-USER-DE7F2A3F5FF692B4",
+    "fullName": "Atolumor Queen",
+    "email": "atolumorebinepere@gmail.com",
+    "phone": "07065804844",
+    "passwordHash": "scrypt$08d5a5f60895f8bc25bc5ffe826056cd$c50723dbb93867a596264d1f35318888bffbf1fbe443ea1b35e7fa12a9d9d0e33745326b7b611ce8aac3372fd01d913379de4ae7e5ab7e863614905b661c69d6",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-6725833F579C79E7",
+    "createdAt": "2026-12-10T20:45:34.718Z",
+    "activatedAt": "2026-12-10T20:45:34.718Z"
   }
 ]
