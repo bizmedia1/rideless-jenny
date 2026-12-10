@@ -4731,5 +4731,16 @@
     "paymentId": "PAY-RIDELESSCHAT-B74A576A8892B939",
     "createdAt": "2026-12-10T20:37:00.984Z",
     "activatedAt": "2026-12-10T20:37:00.984Z"
+  },
+  {
+    "id": "RC-USER-044D153D7F4A6EC4",
+    "fullName": "Oghenevwegba unity",
+    "email": "unityoghenevwegba@gmail.com",
+    "phone": "09112435876",
+    "passwordHash": "scrypt$28d121ecccc5fcbd98b5b651b911028d$3f722de267e713a0ec75dc5e7ca734642df812ce7e8cf59e3814ace43c74ca0c43bbd1853da006cce857d6bc7c74f599dad0eb66eb4cfafe8c1aee513552ebf6",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-6B6A2C74921D9FD5",
+    "createdAt": "2026-12-10T20:37:25.174Z",
+    "activatedAt": "2026-12-10T20:37:25.174Z"
   }
 ]
