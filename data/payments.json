@@ -63737,7 +63737,7 @@
     "customerName": "Miracle Junney",
     "email": "junneymiracle@gmail.com",
     "phone": "07079466861",
-    "passwordHash": "scrypt$959db6ccada29674c2cf69b22e3dfc74$2f3efca55948efa000b4362f4c91d5c5adc34ccb6ab313d2fb66859c8ea70625954296b36b4bb403e05513dcfbeabb219c5c984a536ff63f3c22361febb6ca19",
+    "passwordHash": null,
     "amount": 3700,
     "amountKobo": 370000,
     "method": "paga",
@@ -63745,12 +63745,13 @@
     "accountNumber": "3386739724",
     "accountName": "TIME STONE PLC",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "approved",
     "statusTokenHash": "7999ad0b2869aaa292e01d961cc3406f4bfa2e91987bd60bddf1f85a7af0fa80",
     "activation": true,
     "createdAt": "2026-12-10T20:16:39.928Z",
-    "processedAt": null,
-    "activationExpiresAt": "2026-12-10T20:46:39.000Z"
+    "processedAt": "2026-12-10T20:18:06.106Z",
+    "activationExpiresAt": "2026-12-10T20:46:39.000Z",
+    "approvalSource": "movantra_webhook"
   },
   {
     "id": "PAY-RIDELESSCHAT-1F490BC8A2C647BA",
