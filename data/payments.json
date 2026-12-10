@@ -60584,12 +60584,13 @@
     "accountNumber": "1996461628",
     "accountName": "TIME STONE PLC",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "4d605db0f5821533a03bc1b7416988a4a14533aba1eacf0635e53a0a96237d17",
     "activation": true,
     "createdAt": "2026-12-10T17:57:45.493Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-10T18:27:45.000Z"
+    "activationExpiresAt": "2026-12-10T18:27:45.000Z",
+    "supersededAt": "2026-12-10T17:57:53.682Z"
   },
   {
     "id": "PAY-RIDELESSCHAT-BC62CE9952F61779",
@@ -60611,5 +60612,26 @@
     "createdAt": "2026-12-10T17:57:48.290Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-10T18:27:47.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-5F020187C3AD9EFC",
+    "reference": "rc_1796925472587_e0cfb5ea2fdb",
+    "customerName": "Mojisola",
+    "email": "shukuratmojisola@gmail.com",
+    "phone": "09168161563",
+    "passwordHash": "scrypt$09b5290789be478f1483b14c7cba0df3$0eb2ffe10b39184dd04bea7fe8a9d9b87defa1db72783ece853042d4b67b1d93479acb8eb1c1185602999f94ba46ba48a2f46ae24a0bc97c4745cfc1ccf26512",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "1521674530",
+    "accountName": "TIME STONE PLC",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "b86010a0b0d473d37410435c1e86dc948189735f149744ad9862648cbd856290",
+    "activation": true,
+    "createdAt": "2026-12-10T17:57:53.682Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-10T18:27:53.000Z"
   }
 ]
