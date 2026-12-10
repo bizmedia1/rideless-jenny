@@ -4533,5 +4533,16 @@
     "paymentId": "PAY-RIDELESSCHAT-1F490BC8A2C647BA",
     "createdAt": "2026-12-10T20:18:28.070Z",
     "activatedAt": "2026-12-10T20:18:28.070Z"
+  },
+  {
+    "id": "RC-USER-B45345B42B77C94C",
+    "fullName": "Success Imoh",
+    "email": "succezimoh@gmail.com",
+    "phone": "09030406869",
+    "passwordHash": "scrypt$969faa19debf7cefefd2c68ae3c10395$9767354d25fc18d044a9466ead234dc42a5024d20abadba4085246256abbc5c3192d5d7cffbefab0e2f6e8c15d87d0042e235034b5a25f1d6130f1de5a750fbe",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-CEF3DEF5943BB26D",
+    "createdAt": "2026-12-10T20:18:46.203Z",
+    "activatedAt": "2026-12-10T20:18:46.203Z"
   }
 ]
