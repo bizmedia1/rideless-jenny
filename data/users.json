@@ -4896,5 +4896,16 @@
     "paymentId": "PAY-RIDELESSCHAT-88814A1FB9D42B4D",
     "createdAt": "2026-12-10T20:53:46.137Z",
     "activatedAt": "2026-12-10T20:53:46.137Z"
+  },
+  {
+    "id": "RC-USER-87B0A28419C41FE1",
+    "fullName": "Favour",
+    "email": "joelfavour854@gmail.com",
+    "phone": "07067308613",
+    "passwordHash": "scrypt$ba5ecd42c1a275754ed06c6e49041a4f$fc0cf612635c763722f2ef1bd23791518101439443206d36bc8b639cdea7f3e77de9904fd54d63ed2923ac61cb6a79cd39f94cf93ad26ca1b2893379a1a12cfd",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-409C4A104C403B33",
+    "createdAt": "2026-12-10T20:58:54.755Z",
+    "activatedAt": "2026-12-10T20:58:54.755Z"
   }
 ]
