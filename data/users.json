@@ -5039,5 +5039,16 @@
     "paymentId": "PAY-RIDELESSCHAT-21942D981372A038",
     "createdAt": "2026-12-10T21:54:14.667Z",
     "activatedAt": "2026-12-10T21:54:14.667Z"
+  },
+  {
+    "id": "RC-USER-CE6C3241383EA5FA",
+    "fullName": "Blessing Okonkwo",
+    "email": "bokonkw0154@gmail.com",
+    "phone": "09132937578",
+    "passwordHash": "scrypt$db3ea614001cc2bfdedbfb45ef0171a5$0af8f20e9da7dc84bd8fc7e29a3b82519d1ea061fe662876a79d6183b76c7e1d37449e2284078efae22d4436e262ccf506f6e0327d38345b4760c15bd34fd74b",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-EB81E31CE8AC9A74",
+    "createdAt": "2026-12-10T21:56:51.342Z",
+    "activatedAt": "2026-12-10T21:56:51.342Z"
   }
 ]
