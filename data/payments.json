@@ -62251,12 +62251,13 @@
     "accountNumber": "0029594470",
     "accountName": "TIME STONE PLC",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "6a4b31fd1a15db91e8152ca3f4bbd502859bc22bc9a4498476d8b5868ffbde01",
     "activation": true,
     "createdAt": "2026-12-10T18:10:27.783Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-10T18:40:27.000Z"
+    "activationExpiresAt": "2026-12-10T18:40:27.000Z",
+    "supersededAt": "2026-12-10T20:19:58.690Z"
   },
   {
     "id": "PAY-RIDELESSCHAT-854005D8A220A5D8",
@@ -64030,5 +64031,26 @@
     "createdAt": "2026-12-10T20:19:52.863Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-10T20:49:51.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-090E83378FF4BF86",
+    "reference": "rc_1796933996808_670ec5e27911",
+    "customerName": "Vivian Ada obi",
+    "email": "simoadaobi@gmail.com",
+    "phone": "08157274915",
+    "passwordHash": "scrypt$516c48f2d51593409e587f51c71a2c7a$2673523c64776169bc241b16596930d223ea8535b69b81313d999a4c9fa30a389599d64099f45d40f5f2522775c05e7a2e22e34f934ecb314df230fbadf35c66",
+    "amount": 5200,
+    "amountKobo": 520000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "2187039105",
+    "accountName": "TIME STONE PLC",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "5fb66de5b72d09d09b020ea32fe2b91c8434b03b71648ef3c42831a363bae536",
+    "activation": true,
+    "createdAt": "2026-12-10T20:19:58.690Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-10T20:49:57.000Z"
   }
 ]
