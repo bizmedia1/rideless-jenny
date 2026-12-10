@@ -68451,7 +68451,7 @@
     "customerName": "Blessing Okonkwo",
     "email": "bokonkw0154@gmail.com",
     "phone": "09132937578",
-    "passwordHash": "scrypt$db3ea614001cc2bfdedbfb45ef0171a5$0af8f20e9da7dc84bd8fc7e29a3b82519d1ea061fe662876a79d6183b76c7e1d37449e2284078efae22d4436e262ccf506f6e0327d38345b4760c15bd34fd74b",
+    "passwordHash": null,
     "amount": 5200,
     "amountKobo": 520000,
     "method": "paga",
@@ -68459,12 +68459,13 @@
     "accountNumber": "0760997974",
     "accountName": "TIME STONE PLC",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "approved",
     "statusTokenHash": "f94141e727b77b286c1e72d104c2e36af6259a704c431cdf6b4fc0ddb5f3712d",
     "activation": true,
     "createdAt": "2026-12-10T21:53:31.908Z",
-    "processedAt": null,
-    "activationExpiresAt": "2026-12-10T22:23:31.000Z"
+    "processedAt": "2026-12-10T21:56:53.099Z",
+    "activationExpiresAt": "2026-12-10T22:23:31.000Z",
+    "approvalSource": "movantra_webhook"
   },
   {
     "id": "PAY-RIDELESSCHAT-DACCB63740AA1707",
