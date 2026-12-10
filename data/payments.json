@@ -40759,12 +40759,13 @@
     "provider": "movantra",
     "reference": "rc_1796292560214_644d6a390d",
     "checkoutUrl": "https://checkout.palmpay.com/h5-checkout/?countryCode=NG&tntCode=PALMPAY&payToken=07CAC4D3F89DA54C751C48812C285F20&orderNo=24261203100920543913&signKey=gbdzxDOhEmCcJwLjWewAllGR4IiUMmEACzeKBx_wdOY&signSession=24261203100920543913&appId=L260728141999587357421&productType=checkout&businessMode=three_mode&identityType=NEW&callable=%7B%22android%22%3A%22true%22%2C%22ios%22%3A%22true%22%7D",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "3ce5b020fbde94a88ac6321f7cfd60e859277bf832a34bb442037e7cc409e990",
     "activation": true,
     "createdAt": "2026-12-03T10:09:20.689Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-03T10:39:20.000Z"
+    "activationExpiresAt": "2026-12-03T10:39:20.000Z",
+    "supersededAt": "2026-12-10T17:46:39.139Z"
   },
   {
     "id": "PAY-RIDELESSCHAT-1586767A87A657D1",
@@ -59291,5 +59292,26 @@
     "createdAt": "2026-12-10T17:46:24.853Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-10T18:16:24.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-08DD4870071EE6DF",
+    "reference": "rc_1796924797711_37320b796ff4",
+    "customerName": "Olorunyomi blessing",
+    "email": "blessingfunmilayo024@gmail.com",
+    "phone": "08125593939",
+    "passwordHash": "scrypt$8cab1d76c27c2dff456d42651a15fdb0$22b7597d7cf1a462b7864186a457f37f06df286cd3ff291776fb1b06bdf32fcbd90952f537fe52422212ae8e66c181101a90a143345ebd61b807d450a59f3083",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "0028434344",
+    "accountName": "TIME STONE PLC",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "f6d83ac7dfdc708c21815c7ee22335cabc3b60088b86f086a7bb5ff788cae145",
+    "activation": true,
+    "createdAt": "2026-12-10T17:46:39.139Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-10T18:16:38.000Z"
   }
 ]
