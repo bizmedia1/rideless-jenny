@@ -56454,12 +56454,13 @@
     "accountNumber": "1511295099",
     "accountName": "TIME STONE PLC",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "3e58be2856eecb000fdb46ab1656bacdd2092133d0c8c8c29f4ce05647d0a47c",
     "activation": true,
     "createdAt": "2026-12-10T17:18:25.587Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-10T17:48:25.000Z"
+    "activationExpiresAt": "2026-12-10T17:48:25.000Z",
+    "supersededAt": "2026-12-10T17:23:01.801Z"
   },
   {
     "id": "PAY-RIDELESSCHAT-E2F9A568063E4E03",
@@ -56861,5 +56862,26 @@
     "createdAt": "2026-12-10T17:22:46.099Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-10T17:52:45.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-BF1B635B5E0D9BB3",
+    "reference": "rc_1796923380805_b9d1e57f2cde",
+    "customerName": "Favour Iwuchukwu Chinechererm",
+    "email": "chinechererm001@gmail.com",
+    "phone": "2349169602487",
+    "passwordHash": "scrypt$a975ababf8f25a921644a14a7c0d6745$c54fa306b880c0208455e359f2cce0e20e64bbd0a41a778592c27b0e602893014a201551351761a3deb495b28c10bec6fb11c80f35e70415f7150b3586662b62",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "2741205368",
+    "accountName": "TIME STONE PLC",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "16d222fc6030f54eda973bd310f2cb407f19c2f3ef6e38f4441352d6ccc15537",
+    "activation": true,
+    "createdAt": "2026-12-10T17:23:01.801Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-10T17:53:01.000Z"
   }
 ]
