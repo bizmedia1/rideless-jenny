@@ -4962,5 +4962,16 @@
     "paymentId": "PAY-RIDELESSCHAT-8BD56491BC3018E2",
     "createdAt": "2026-12-10T21:03:32.385Z",
     "activatedAt": "2026-12-10T21:03:32.385Z"
+  },
+  {
+    "id": "RC-USER-2140D4BDE3574A9F",
+    "fullName": "Chinasa precious",
+    "email": "preshking158@gmail.com",
+    "phone": "08168904628",
+    "passwordHash": "scrypt$3a6df6187137a45d85591a95ce1b6add$fad915821847d73880ad595ab5700da999b73fe33d7e0f2a1be66b33652887ff715b9b708217c66ac3e6c431ca33697b43138018b54580f0d4a3b9d5b9fe0c64",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-7DF41EBCFFEEB6B9",
+    "createdAt": "2026-12-10T21:07:32.609Z",
+    "activatedAt": "2026-12-10T21:07:32.609Z"
   }
 ]
