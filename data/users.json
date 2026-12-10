@@ -5006,5 +5006,16 @@
     "paymentId": "PAY-RIDELESSCHAT-F094D287926F22F9",
     "createdAt": "2026-12-10T21:17:08.077Z",
     "activatedAt": "2026-12-10T21:17:08.077Z"
+  },
+  {
+    "id": "RC-USER-0B453AF7D2DACA7A",
+    "fullName": "Akpuri Catherine oghenetega",
+    "email": "kateakpuri389@gmail.com",
+    "phone": "09039598299",
+    "passwordHash": "scrypt$465ad1d0051c241f90b49cb06d5c8db4$fec6cae523c62fd3885f695239e60a308d26312747041b1f0bd344d35134d22fa297e91914c78eb3ff998f617d8d13e870227918dce6c93e47ee2fe2b39a350b",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-06FDF64AE4CEF7AC",
+    "createdAt": "2026-12-10T21:25:09.721Z",
+    "activatedAt": "2026-12-10T21:25:09.721Z"
   }
 ]
