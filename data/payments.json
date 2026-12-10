@@ -64343,12 +64343,13 @@
     "accountNumber": "2711124828",
     "accountName": "TIME STONE PLC",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "61a36dc81979f9fb1faa677534e7c212972e2e8b414198bc8444ba7d6e377fca",
     "activation": true,
     "createdAt": "2026-12-10T20:22:02.694Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-10T20:52:02.000Z"
+    "activationExpiresAt": "2026-12-10T20:52:02.000Z",
+    "supersededAt": "2026-12-10T20:25:59.685Z"
   },
   {
     "id": "PAY-RIDELESSCHAT-F518C322A34AC7CC",
@@ -64797,5 +64798,26 @@
     "createdAt": "2026-12-10T20:25:50.976Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-10T20:55:49.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-208070F3AF9CDD9B",
+    "reference": "rc_1796934358171_4989700c0047",
+    "customerName": "AFINIKI IBRAHIM GABMI",
+    "email": "afigabmiibrahim@gmail.com",
+    "phone": "07069266798",
+    "passwordHash": "scrypt$130e36424d0e5703f66f34919218a5f0$0de40a0b6f5187e62aa6c734ee72dea8fb51e17f011ef833c73549f225308760a9b54726b1ce9d707d5e966ece1eadc895ef9bb2bc720bd527237e6f64ab97d9",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "3098811743",
+    "accountName": "TIME STONE PLC",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "aa99b9dbf6102eaa7c1600dc172806ac1b5857ee76a3be0e5bad872b7fbb156b",
+    "activation": true,
+    "createdAt": "2026-12-10T20:25:59.685Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-10T20:55:59.000Z"
   }
 ]
