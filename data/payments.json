@@ -60718,12 +60718,13 @@
     "accountNumber": "1657070619",
     "accountName": "TIME STONE PLC",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "8b73903937c0d04163553c201d28265851b813b37dfdc58c1dd5d077cd5d0c35",
     "activation": true,
     "createdAt": "2026-12-10T17:58:22.101Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-10T18:28:21.000Z"
+    "activationExpiresAt": "2026-12-10T18:28:21.000Z",
+    "supersededAt": "2026-12-10T18:10:06.452Z"
   },
   {
     "id": "PAY-RIDELESSCHAT-666DA753BA10728A",
@@ -62174,5 +62175,26 @@
     "createdAt": "2026-12-10T18:09:49.754Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-10T18:39:49.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-E59DF82927E73937",
+    "reference": "rc_1796926205446_d8bdc9a24812",
+    "customerName": "Stephanie Alawa",
+    "email": "stephaniealawa2@gmail.com",
+    "phone": "08118505176",
+    "passwordHash": "scrypt$d23071e4ad07eb0bf7430a4a9a9b81ad$a9f667369fa1a24fa6f4a8f079150c0589ed7ac8b42a9e8fd35d6b09a9686aa09f3bf28a351a43ddfec473120e35fd60a7d5a4159197b2a836911d7a816d0ee2",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "1173734202",
+    "accountName": "TIME STONE PLC",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "c323824e41deaabc9264ba371a6c8d5c32194b9ebdc6187756a531ad2df2109a",
+    "activation": true,
+    "createdAt": "2026-12-10T18:10:06.452Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-10T18:40:06.000Z"
   }
 ]
