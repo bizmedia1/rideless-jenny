@@ -51627,12 +51627,13 @@
     "accountNumber": "2394955667",
     "accountName": "LAJ BEST CONCEPT",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "2837c44893a5389d2f6b769d94feb3df7bb9deed4b72dcc41f7515bb5df9abba",
     "activation": true,
     "createdAt": "2026-12-05T17:30:05.254Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-05T18:00:04.000Z"
+    "activationExpiresAt": "2026-12-05T18:00:04.000Z",
+    "supersededAt": "2026-12-10T17:19:27.345Z"
   },
   {
     "id": "rc_1796492214662_407698ad0ec49a0b",
@@ -56519,5 +56520,26 @@
     "createdAt": "2026-12-10T17:19:06.217Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-10T17:49:05.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-0EDABAE9A1A1B294",
+    "reference": "rc_1796923165966_f2a4e0258a7a",
+    "customerName": "Ndikata chinonye caroline",
+    "email": "chinonyecaroline579@gmail.com",
+    "phone": "09120368526",
+    "passwordHash": "scrypt$0cf2a59ac46f030e23c72b3bdefebc6d$2ab6e8de9cd8c544b8877320e51efdaa0af3dd8ae8710eb5010da179f659b8f7092db5067075751f47f27eb01b80df35c285c4682e8c0cbeb3ff6963c9116af4",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "1498029616",
+    "accountName": "TIME STONE PLC",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "bc65d2d065b6f547716e54b8a43f173e1883fdbb7c79323ea99eeb26a841f538",
+    "activation": true,
+    "createdAt": "2026-12-10T17:19:27.345Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-10T17:49:27.000Z"
   }
 ]
