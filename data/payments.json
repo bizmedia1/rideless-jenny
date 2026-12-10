@@ -44852,12 +44852,13 @@
     "accountNumber": "3563033131",
     "accountName": "LAJ BEST CONCEPT",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "f6ccdb05706c235c4dd16d65b08d134cb62c22e81e627604542f29ea160d2755",
     "activation": true,
     "createdAt": "2026-12-04T18:19:25.933Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-04T18:49:25.000Z"
+    "activationExpiresAt": "2026-12-04T18:49:25.000Z",
+    "supersededAt": "2026-12-10T20:24:49.956Z"
   },
   {
     "id": "rc_1796408680779_fea7c4bfa6ba25e2",
@@ -64666,5 +64667,26 @@
     "createdAt": "2026-12-10T20:24:42.042Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-10T20:54:41.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-6725833F579C79E7",
+    "reference": "rc_1796934288974_1b05cd3f4112",
+    "customerName": "Atolumor Queen",
+    "email": "atolumorebinepere@gmail.com",
+    "phone": "07065804844",
+    "passwordHash": "scrypt$08d5a5f60895f8bc25bc5ffe826056cd$c50723dbb93867a596264d1f35318888bffbf1fbe443ea1b35e7fa12a9d9d0e33745326b7b611ce8aac3372fd01d913379de4ae7e5ab7e863614905b661c69d6",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "1931994422",
+    "accountName": "TIME STONE PLC",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "4a4c64e0ac780817da8de1e752d13364f4c4c398bd7eaf2f7a891447d963dc5d",
+    "activation": true,
+    "createdAt": "2026-12-10T20:24:49.956Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-10T20:54:49.000Z"
   }
 ]
