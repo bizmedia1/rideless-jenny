@@ -4885,5 +4885,16 @@
     "paymentId": "PAY-RIDELESSCHAT-2FE0AD1613AD2E29",
     "createdAt": "2026-12-10T20:51:23.695Z",
     "activatedAt": "2026-12-10T20:51:23.695Z"
+  },
+  {
+    "id": "RC-USER-D8836E1196391F4A",
+    "fullName": "Uche",
+    "email": "uchejoyful3@gmail.com",
+    "phone": "07049115998",
+    "passwordHash": "scrypt$af8769e18626e57e2db8b2a8db22be38$f0c45e267b96ec05c80ad98c28581b1b581ef96ea0f693f331c67fee66d0348f591fa33bba5f3d379d789f5b5be0497163342aedcfe7e611bba027f34237b8f0",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-88814A1FB9D42B4D",
+    "createdAt": "2026-12-10T20:53:46.137Z",
+    "activatedAt": "2026-12-10T20:53:46.137Z"
   }
 ]
