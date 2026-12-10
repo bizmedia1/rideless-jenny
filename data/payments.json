@@ -54994,12 +54994,13 @@
     "accountNumber": "3606340396",
     "accountName": "SKILLEDGE DIGITAL",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "9a0b2662ab07ea20f7425bd529cc776fed4362eecefd4f353954fcbac26d3aa2",
     "activation": true,
     "createdAt": "2026-12-08T07:50:23.169Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-08T08:20:22.000Z"
+    "activationExpiresAt": "2026-12-08T08:20:22.000Z",
+    "supersededAt": "2026-12-10T17:28:52.646Z"
   },
   {
     "id": "rc_1796718320359_b2704478b71d74c5",
@@ -57393,5 +57394,26 @@
     "createdAt": "2026-12-10T17:28:46.525Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-10T17:58:46.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-188DDF30188C2FE8",
+    "reference": "rc_1796923731574_3597ddef3425",
+    "customerName": "ubanor Luka",
+    "email": "ubanorluka1@gmail.com",
+    "phone": "09029386385",
+    "passwordHash": "scrypt$68f43ef790d51f272af6776cf7d47892$5e35a2738f509f6e654c89f3bc7a3c8814de67161026d0fc816ab6b821113482124a2b4bbcb59af20e53b07cd5dd914bfb037d16d568cddb24eef6ffd7a1cbbc",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "1103685518",
+    "accountName": "TIME STONE PLC",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "d842e24f9fb5d062f2423fadd4a679de357ac531f7dbb78a9574d16d969f2fb3",
+    "activation": true,
+    "createdAt": "2026-12-10T17:28:52.646Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-10T17:58:52.000Z"
   }
 ]
