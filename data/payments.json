@@ -64130,7 +64130,7 @@
     "customerName": "oluchi miracle",
     "email": "oluchimiracle2027@gmail.com",
     "phone": "09011033901",
-    "passwordHash": "scrypt$d825038d2b1dd284c0988328be539030$c378938453e2ed148cfe66f6e83fda61750372712e80ad85aeb8d0c1f384522245f116707a13bfc9d81442b7d90eb77983a30b913813b2264d84524c4572bbbe",
+    "passwordHash": null,
     "amount": 3700,
     "amountKobo": 370000,
     "method": "paga",
@@ -64138,12 +64138,13 @@
     "accountNumber": "2539632291",
     "accountName": "TIME STONE PLC",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "approved",
     "statusTokenHash": "6562a5d02e6a968bb02797e8040a84779a148c8face6eb8a8437bce4bc8dd5bc",
     "activation": true,
     "createdAt": "2026-12-10T20:20:37.024Z",
-    "processedAt": null,
-    "activationExpiresAt": "2026-12-10T20:50:36.000Z"
+    "processedAt": "2026-12-10T20:22:00.413Z",
+    "activationExpiresAt": "2026-12-10T20:50:36.000Z",
+    "approvalSource": "movantra_webhook"
   },
   {
     "id": "PAY-RIDELESSCHAT-AD799815B06DE7CA",
