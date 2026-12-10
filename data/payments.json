@@ -58750,5 +58750,26 @@
     "createdAt": "2026-12-10T17:40:21.516Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-10T18:10:21.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-A3078CE869EE612E",
+    "reference": "rc_1796924438150_f9cfa1993db3",
+    "customerName": "Amira Muhammed",
+    "email": "ameerahmuhammed@937gmail.com",
+    "phone": "2347076075941",
+    "passwordHash": "scrypt$f8020fe812e81aeb393d060174441246$a3c965ff9e247446e23fd950a343996c654d3fe2422b849a6eef434899e2530945b7313c59fe5bb477263864ccce49d68bc76859c7d18cc7d832e056496d3ed3",
+    "amount": 5200,
+    "amountKobo": 520000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "1674995065",
+    "accountName": "TIME STONE PLC",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "6bf0c6b68c80b68e3b702e0a27d831734194033fbf913e8e598ee9bbeab84dde",
+    "activation": true,
+    "createdAt": "2026-12-10T17:40:39.392Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-10T18:10:39.000Z"
   }
 ]
