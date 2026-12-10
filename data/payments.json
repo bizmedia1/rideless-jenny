@@ -60550,12 +60550,13 @@
     "accountNumber": "2706463417",
     "accountName": "TIME STONE PLC",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "d243368a70e94b9dbd8748f8e132d6448b5e9a4a301fed52708c3a63e827a805",
     "activation": true,
     "createdAt": "2026-12-10T17:57:37.225Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-10T18:27:36.000Z"
+    "activationExpiresAt": "2026-12-10T18:27:36.000Z",
+    "supersededAt": "2026-12-10T18:01:51.633Z"
   },
   {
     "id": "PAY-RIDELESSCHAT-EE2008CBD0979981",
@@ -61129,5 +61130,26 @@
     "createdAt": "2026-12-10T18:01:40.275Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-10T18:31:40.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-BA513AF3BA0675F7",
+    "reference": "rc_1796925710156_4398621e199a",
+    "customerName": "Precious",
+    "email": "millargold908@gmail.com",
+    "phone": "09036137971",
+    "passwordHash": "scrypt$3d4f87e1d89a1d694bf638b9e88f382c$24013629b0b1f86d461cf4753e32e5ab5eaf9a6ab9dc35a52f863d053431ed6428d270016a7c089eb841092f61f98ff9fbf541a99552dea35fb83abf63d1cf46",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "3357887009",
+    "accountName": "TIME STONE PLC",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "098b230f4b782fec3899a82310d0e6be6ba095a3f2f66d72323ffc7f6bd7c8f3",
+    "activation": true,
+    "createdAt": "2026-12-10T18:01:51.633Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-10T18:31:51.000Z"
   }
 ]
