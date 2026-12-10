@@ -52205,12 +52205,13 @@
     "accountNumber": "2260240394",
     "accountName": "LAJ BEST CONCEPT",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "a7aec9652da34d843c252070fa255e866a1ccd6b035090ff4e8dab66d4c0a917",
     "activation": true,
     "createdAt": "2026-12-05T22:54:40.128Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-05T23:24:39.000Z"
+    "activationExpiresAt": "2026-12-05T23:24:39.000Z",
+    "supersededAt": "2026-12-10T17:21:00.442Z"
   },
   {
     "id": "rc_1796515709251_39f2aefdb13801a2",
@@ -56647,5 +56648,26 @@
     "createdAt": "2026-12-10T17:20:54.122Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-10T17:50:53.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-50B29FE872E635DC",
+    "reference": "rc_1796923259242_7dd25bd49c3e",
+    "customerName": "Agbudeloye Joshua",
+    "email": "agbudeloyejoshua83@gmail.com",
+    "phone": "09152186979",
+    "passwordHash": "scrypt$0ad043b38ca3ae5d8b1459549f880d0c$0e8f7a936a58d1a2e4a601d1c2849b458fa8d7407c13ff354f1cd144b705d2ba29031fed166af35d4506c68dcb34826827724d0338bf44fee50e285aaa39e0da",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "2052128875",
+    "accountName": "TIME STONE PLC",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "7cf8fd87ffc8b7772edf0272bd9f0caebbbb4264ddd4cc1ded186085d7c18adb",
+    "activation": true,
+    "createdAt": "2026-12-10T17:21:00.442Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-10T17:51:00.000Z"
   }
 ]
