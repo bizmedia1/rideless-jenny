@@ -63645,7 +63645,7 @@
     "customerName": "Idris",
     "email": "idris@gmail.com",
     "phone": "08069237123",
-    "passwordHash": "scrypt$be17b40fe07973237e43d57ef4759293$2be16479f2894665f08e6da5780be7b8e98b60d783df35c89f5b3739f55b76af7667d867094c1a19f0063a4fc79928bb8e4194c3c13a48b54a5c911cf06f7b71",
+    "passwordHash": null,
     "amount": 3700,
     "amountKobo": 370000,
     "method": "paga",
@@ -63653,11 +63653,12 @@
     "accountNumber": "2027700956",
     "accountName": "TIME STONE PLC",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "approved",
     "statusTokenHash": "325ed67f1e82a3ad0aaa94023f6315ec2236e94011aee2129140922aeac81a95",
     "activation": true,
     "createdAt": "2026-12-10T20:10:42.165Z",
-    "processedAt": null,
-    "activationExpiresAt": "2026-12-10T20:40:40.000Z"
+    "processedAt": "2026-12-10T20:11:33.187Z",
+    "activationExpiresAt": "2026-12-10T20:40:40.000Z",
+    "approvalSource": "movantra_webhook"
   }
 ]
