@@ -63160,12 +63160,13 @@
     "accountNumber": "3522308490",
     "accountName": "TIME STONE PLC",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "ed3735bb0b06c76b0069621bca8061ad202ed0d423862deafeea608253a8e828",
     "activation": true,
     "createdAt": "2026-12-10T19:49:09.922Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-10T20:19:09.000Z"
+    "activationExpiresAt": "2026-12-10T20:19:09.000Z",
+    "supersededAt": "2026-12-10T19:57:51.297Z"
   },
   {
     "id": "PAY-RIDELESSCHAT-A815125282DFCE02",
@@ -63272,5 +63273,26 @@
     "createdAt": "2026-12-10T19:52:27.485Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-10T20:22:26.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-22CEB2F20C5D63CF",
+    "reference": "rc_1796932669845_7ef1f41f4744",
+    "customerName": "Thank God 11",
+    "email": "chidimmae130@gmail.com",
+    "phone": "07070284008",
+    "passwordHash": "scrypt$3965785116e277a74d5000893ca3b73b$2b1ffefc377ce040105743cc0990469d72ed30fd193158721fe9f26d84bd1d7fb6721a7ccee7d53e54609129b16b0d2c22e84b02f3e403667884d30259a138ff",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "1625719544",
+    "accountName": "TIME STONE PLC",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "6272ab5eb1b46027ab0be30d43dd7f322d0578cdc1a07cd842621d7371e721e8",
+    "activation": true,
+    "createdAt": "2026-12-10T19:57:51.297Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-10T20:27:50.000Z"
   }
 ]
