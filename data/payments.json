@@ -57318,12 +57318,13 @@
     "accountNumber": "3410890522",
     "accountName": "TIME STONE PLC",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "0a9a4d936f0cb35ff239a71c608df9e7c81a17d696411bb66500e8e5ec1f2f76",
     "activation": true,
     "createdAt": "2026-12-10T17:28:04.159Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-10T17:58:03.000Z"
+    "activationExpiresAt": "2026-12-10T17:58:03.000Z",
+    "supersededAt": "2026-12-10T20:44:27.921Z"
   },
   {
     "id": "PAY-RIDELESSCHAT-580EB0C86BB4578B",
@@ -66135,5 +66136,26 @@
     "createdAt": "2026-12-10T20:43:13.347Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-10T21:13:12.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-F25DC7F7BBCB228F",
+    "reference": "rc_1796935466607_e6998b397ede",
+    "customerName": "Hannah ngozi egor",
+    "email": "itzannabell36@gmail.com",
+    "phone": "09041136132",
+    "passwordHash": "scrypt$86802396103725428fed510694ece070$a891ac9911b961862444e511d1d5b1acc7353d7425ba7b836dc19ab49ae27826b5373fea2a314d70b4783a80dd947f64b1c8c7f1fe6d52c972a0e5df9eabbb96",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "2988031708",
+    "accountName": "TIME STONE PLC",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "e237f0560eff4865489b49fecf6cac1b1aabcdd5247ef858d696cdb3fdb1607d",
+    "activation": true,
+    "createdAt": "2026-12-10T20:44:27.921Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-10T21:14:27.000Z"
   }
 ]
