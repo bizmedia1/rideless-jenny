@@ -65991,12 +65991,13 @@
     "accountNumber": "2585283353",
     "accountName": "TIME STONE PLC",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "7ec2ffa65bb68bcaea41fddc0be9317044d1f7c64ae98228d8121daa9a640c42",
     "activation": true,
     "createdAt": "2026-12-10T20:40:30.695Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-10T21:10:30.000Z"
+    "activationExpiresAt": "2026-12-10T21:10:30.000Z",
+    "supersededAt": "2026-12-10T20:56:07.893Z"
   },
   {
     "id": "PAY-RIDELESSCHAT-F3432A688B8C2752",
@@ -66725,5 +66726,26 @@
     "createdAt": "2026-12-10T20:56:02.701Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-10T21:26:02.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-02EFEFAF15263A64",
+    "reference": "rc_1796936166493_31a7addb560a",
+    "customerName": "Israel okon Robin",
+    "email": "etinefioclinton@gmail.com",
+    "phone": "08130883827",
+    "passwordHash": "scrypt$ded2f7bbf951251820524fdc0d14fedc$6c2e9689381dd01ee3252bb355dcf1e0650e3bd822601e43ce276f4ad04751df45b2181907354bad1fe8fb132f158c5f2b2e539d06430dd5dc0aa67da0a17c1d",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "1277824182",
+    "accountName": "TIME STONE PLC",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "05b0d96de49d25a7bb802cee28c8c537bf5afe3a54c874485cb1f9732fcd3e6c",
+    "activation": true,
+    "createdAt": "2026-12-10T20:56:07.893Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-10T21:26:07.000Z"
   }
 ]
