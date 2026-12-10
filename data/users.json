@@ -5028,5 +5028,16 @@
     "paymentId": "PAY-RIDELESSCHAT-FA6D7B5BAFBF574D",
     "createdAt": "2026-12-10T21:30:14.599Z",
     "activatedAt": "2026-12-10T21:30:14.599Z"
+  },
+  {
+    "id": "RC-USER-59281553766D7B4F",
+    "fullName": "Sule Peace Sophia",
+    "email": "sulepeacesophia30@gmail.com",
+    "phone": "09134923440",
+    "passwordHash": "scrypt$c756ee166f3d3cd84b2b501c05a94a4c$074754cff4441d358d71e9116f9910593bcc1830f8e7c25afa42f26a1e307c09c5613aaaa246f4b5b10f5a9a7db82b9bac8a53d5a68746ea41896fc3ba9f1ac3",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-21942D981372A038",
+    "createdAt": "2026-12-10T21:54:14.667Z",
+    "activatedAt": "2026-12-10T21:54:14.667Z"
   }
 ]
