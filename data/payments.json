@@ -63208,5 +63208,26 @@
     "createdAt": "2026-12-10T19:49:38.241Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-10T20:19:38.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-E2A2C8ECCBA0AD06",
+    "reference": "rc_1796932221097_22f1a5da7ea5",
+    "customerName": "Asa nwa",
+    "email": "daniel266@mail.com",
+    "phone": "07078352724",
+    "passwordHash": "scrypt$1aaf41eccbc0b9cf196fa36adbc90faa$72394f41b0704177adc06f5c14e320ee7b88c2c4c2bd86147afb0cdec5e2a00708ae5afbbd25999eb0c4e710952e90ce23429093b83b53e63a45ffb37638000c",
+    "amount": 5200,
+    "amountKobo": 520000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "3667562258",
+    "accountName": "TIME STONE PLC",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "87c624640ad94d81034ff1c64942e14c59619376103cd2bb8f57d47b5ab6fe2d",
+    "activation": true,
+    "createdAt": "2026-12-10T19:50:22.410Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-10T20:20:22.000Z"
   }
 ]
