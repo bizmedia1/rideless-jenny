@@ -65888,7 +65888,7 @@
     "customerName": "Kindness",
     "email": "okparakindness4@gmail.com",
     "phone": "09154540815",
-    "passwordHash": "scrypt$31dd755ec1dc44bc84af201e5e4479ec$c01c8ecd647fef42487c77fa0783c8716cfecdf8e3aaabc275e42d0b1f0bb50b1a22d0a2777908dfd950fd8e3e497dac79ded384b87de1070a89dd97d426a268",
+    "passwordHash": null,
     "amount": 3700,
     "amountKobo": 370000,
     "method": "paga",
@@ -65896,12 +65896,13 @@
     "accountNumber": "2269733781",
     "accountName": "TIME STONE PLC",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "approved",
     "statusTokenHash": "f4479a0c034276182f7e25fdfd1ff8221090ffdb67140e163a99ff765b5683c1",
     "activation": true,
     "createdAt": "2026-12-10T20:39:20.467Z",
-    "processedAt": null,
-    "activationExpiresAt": "2026-12-10T21:09:20.000Z"
+    "processedAt": "2026-12-10T20:43:41.414Z",
+    "activationExpiresAt": "2026-12-10T21:09:20.000Z",
+    "approvalSource": "movantra_webhook"
   },
   {
     "id": "PAY-RIDELESSCHAT-7306FDAA3A324F40",
