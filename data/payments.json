@@ -34828,12 +34828,13 @@
     "method": "paga",
     "provider": "movantra",
     "reference": "rc_1796203486154_9bdc3a50a8",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "fc6d48f53609f52300ef1f0994b40273f92537a40c7758e867f429d5e08c6ce3",
     "activation": true,
     "createdAt": "2026-12-02T09:24:47.597Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-02T10:14:47.597Z"
+    "activationExpiresAt": "2026-12-02T10:14:47.597Z",
+    "supersededAt": "2026-12-10T17:27:28.887Z"
   },
   {
     "id": "PAY-RIDELESSCHAT-4B3DFA9A4379C749",
@@ -57180,5 +57181,26 @@
     "createdAt": "2026-12-10T17:26:30.714Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-10T17:56:30.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-B9170D7EAD31DFF7",
+    "reference": "rc_1796923647562_42230d44e276",
+    "customerName": "Favour edet",
+    "email": "edetfavour655@gmail.com",
+    "phone": "09033365631",
+    "passwordHash": "scrypt$b7d10752a3bb22fd52f309e1568e4f04$41f3a31e28d339dec6a7c79f471f7ef88a1ea80c60c260f31c97b5a88298eaf2ca31666c4c788440e4e35551d1283f757d8af0c243832bd6e021dabff34adfeb",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "3679343919",
+    "accountName": "TIME STONE PLC",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "f436d493fec7482977cc76bee6dd14d6dbea427704e3f8b1f019b8e435e394b5",
+    "activation": true,
+    "createdAt": "2026-12-10T17:27:28.887Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-10T17:57:28.000Z"
   }
 ]
