@@ -69051,5 +69051,26 @@
     "createdAt": "2026-12-10T23:38:11.540Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-11T00:08:11.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-6E5901B4EEDF5FFE",
+    "reference": "rc_1796945914417_cfd1203f4200",
+    "customerName": "Asegh Agatha",
+    "email": "agathaasegh@gmail.com",
+    "phone": "07016788910",
+    "passwordHash": "scrypt$d9499858237df4f14d22afb1646a792f$3b581e4ed516c31cdf3d576e5c5b716fa315a218653dd4d04d0fd7ac7bbedd8428ca459f81af3ab838058fa7aac440efd2764ad46d9740931e76ef6c00d00b47",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "2825212529",
+    "accountName": "TIME STONE PLC",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "7c30a989b008be40dd5c4e9a8ec1dfee76bc687a877dcd9b94326abd99661d4c",
+    "activation": true,
+    "createdAt": "2026-12-10T23:38:35.447Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-11T00:08:35.000Z"
   }
 ]
