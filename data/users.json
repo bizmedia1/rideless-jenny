@@ -4610,5 +4610,16 @@
     "paymentId": "PAY-RIDELESSCHAT-34E8ACC1AC95BC87",
     "createdAt": "2026-12-10T20:24:08.313Z",
     "activatedAt": "2026-12-10T20:24:08.313Z"
+  },
+  {
+    "id": "RC-USER-AB31634017AA5C14",
+    "fullName": "Diana Edna sekegor",
+    "email": "dianaedna186@gmail.com",
+    "phone": "09046636891",
+    "passwordHash": "scrypt$1afdfa5af0eb9494d316f65928ff2618$29aa0899d9e2780b90f9c608947d3cf94a061ee5c09620e37d4df5b7a846560b6f7da47bf5343a70a9318834af7028d5e82105c1ffd3eff1aec57554fa8fb982",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-D83CFE0AE1C0B9C9",
+    "createdAt": "2026-12-10T20:25:41.985Z",
+    "activatedAt": "2026-12-10T20:25:41.985Z"
   }
 ]
