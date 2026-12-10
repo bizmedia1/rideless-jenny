@@ -58002,12 +58002,13 @@
     "accountNumber": "0272033571",
     "accountName": "TIME STONE PLC",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "9c87fa0fd0776e336e2ddce37b9ad79be3d7e9e6fa135b7ce90a181b3c10cae1",
     "activation": true,
     "createdAt": "2026-12-10T17:33:09.377Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-10T18:03:09.000Z"
+    "activationExpiresAt": "2026-12-10T18:03:09.000Z",
+    "supersededAt": "2026-12-10T17:43:30.170Z"
   },
   {
     "id": "PAY-RIDELESSCHAT-B3989D08C6749B56",
@@ -58989,5 +58990,26 @@
     "createdAt": "2026-12-10T17:43:18.623Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-10T18:13:18.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-526226D51807FB49",
+    "reference": "rc_1796924608893_f5d2a715bc0d",
+    "customerName": "Oladipupo Dapo simon",
+    "email": "oladipupodapo01@gmail.com",
+    "phone": "09154330531",
+    "passwordHash": "scrypt$b057bd51ba67e9ac6bff5b6b74fc238a$22491f50ba2e1fb85283907090947eef219ebb1c2889ce1198d83a20539282022ea9c3d9a044fe0d8da6ab97af0f896768892642ae0c5eb6e91703accb95edec",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "3250275840",
+    "accountName": "TIME STONE PLC",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "40322ef5acb8a71ebe5e60081bc44aebad9ce6cc9c0a6b804f53c7fa55a928ee",
+    "activation": true,
+    "createdAt": "2026-12-10T17:43:30.170Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-10T18:13:29.000Z"
   }
 ]
