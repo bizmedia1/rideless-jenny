@@ -4830,5 +4830,16 @@
     "paymentId": "PAY-RIDELESSCHAT-F25DC7F7BBCB228F",
     "createdAt": "2026-12-10T20:46:46.717Z",
     "activatedAt": "2026-12-10T20:46:46.717Z"
+  },
+  {
+    "id": "RC-USER-26A7D9F5723117EE",
+    "fullName": "Ikechi Daniel Michael",
+    "email": "ikechidaniel472@gmail.com",
+    "phone": "08165285490",
+    "passwordHash": "scrypt$cd651a145a38c88c15d9ed0275bc8425$9af8f25f85c447a99f5d79922955b5180c02d50c99ec314b16e39e20cd9921be16459855abf849603f17e554baec33b579d79c13fac107eaf7f09a6f2ebe7475",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-94BD7E58CFB184F7",
+    "createdAt": "2026-12-10T20:47:12.062Z",
+    "activatedAt": "2026-12-10T20:47:12.062Z"
   }
 ]
