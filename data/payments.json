@@ -67813,12 +67813,13 @@
     "accountNumber": "1563476413",
     "accountName": "TIME STONE PLC",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "cdc4e2aab8e79489be09817b5efb62f508997e7996bc2e2425c82aac579e2b19",
     "activation": true,
     "createdAt": "2026-12-10T21:29:44.806Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-10T21:59:44.000Z"
+    "activationExpiresAt": "2026-12-10T21:59:44.000Z",
+    "supersededAt": "2026-12-10T21:40:25.728Z"
   },
   {
     "id": "PAY-RIDELESSCHAT-058B76E0E5A27A89",
@@ -68204,5 +68205,26 @@
     "createdAt": "2026-12-10T21:35:55.790Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-10T22:05:55.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-4B056512A6B0E7F3",
+    "reference": "rc_1796938824633_c4343180c7a5",
+    "customerName": "Chinaza Agatha",
+    "email": "agathachinaza358@gmail.com",
+    "phone": "09136712019",
+    "passwordHash": "scrypt$b45ebc4512883d846d5fe28b4f6c167c$d0f99917ff75b4ecc81279380177d7cab8841d7a55b29cc407e7dda98b609b5ed68a7cc940d5362b37c2b07328316b8863f8473268e179ef7ce34f2ade204be1",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "0237751627",
+    "accountName": "TIME STONE PLC",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "31d15e2c001f2da30616fe41bb872359ddb8f34433d1f5feebd22e8ea8335e9c",
+    "activation": true,
+    "createdAt": "2026-12-10T21:40:25.728Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-10T22:10:25.000Z"
   }
 ]
