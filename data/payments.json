@@ -59141,5 +59141,26 @@
     "createdAt": "2026-12-10T17:45:15.408Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-10T18:15:15.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-84DCC1836633FEAA",
+    "reference": "rc_1796924718683_06cbf5fff133",
+    "customerName": "Roland Nimely",
+    "email": "rolandnimely886@gmail.com",
+    "phone": "231771249291",
+    "passwordHash": "scrypt$91a8bb826ce3d862261138d755269f32$d61684ec0d2db7884f77947679afcc8ea526ef29c8a63ad67514be795e9ed9d8fce0c1315013ea3c493ae04ea9950e0d487855cd5af2d61972f07460822c4d7b",
+    "amount": 5200,
+    "amountKobo": 520000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "1640086605",
+    "accountName": "TIME STONE PLC",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "d97e2f51ac2e455fa2e2455ea0144d8624b24288fcc25a2879bd3e0cb3631c86",
+    "activation": true,
+    "createdAt": "2026-12-10T17:45:19.741Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-10T18:15:19.000Z"
   }
 ]
