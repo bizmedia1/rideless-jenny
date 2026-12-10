@@ -61467,12 +61467,13 @@
     "accountNumber": "2061209053",
     "accountName": "TIME STONE PLC",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "9115c7d1949c706b02f8bcaf49ee5b6befb65b016eb8ab4c489486ea06e18a72",
     "activation": true,
     "createdAt": "2026-12-10T18:04:45.998Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-10T18:34:45.000Z"
+    "activationExpiresAt": "2026-12-10T18:34:45.000Z",
+    "supersededAt": "2026-12-10T18:11:09.470Z"
   },
   {
     "id": "PAY-RIDELESSCHAT-BCE8CFCDE4F9A855",
@@ -62239,5 +62240,26 @@
     "createdAt": "2026-12-10T18:10:27.783Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-10T18:40:27.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-854005D8A220A5D8",
+    "reference": "rc_1796926267537_7139e2dca4d3",
+    "customerName": "Lamech Izonbotei",
+    "email": "izonboteilamech@gmail.com",
+    "phone": "07026181041",
+    "passwordHash": "scrypt$98b28225f2c6c93deb7e83d1daf5fe87$35224e53998090158e8f17a8b2758095dfc54510b9c92cfff3f631edcee9c03c49c71949f9138a81367f073a24a5081af3a3ccecc04316c3b94ab574c8ce4d3c",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "0047044755",
+    "accountName": "TIME STONE PLC",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "00d0e036887c8af239cf680f0cb369e0a85cdf98d12c2b32da6c96dbbe72ca6e",
+    "activation": true,
+    "createdAt": "2026-12-10T18:11:09.470Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-10T18:41:08.000Z"
   }
 ]
