@@ -59823,12 +59823,13 @@
     "accountNumber": "2191411267",
     "accountName": "TIME STONE PLC",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "7c2c030f0517f371b388ec0a0f529c984daf21cd1c235dd28c99421ee223b021",
     "activation": true,
     "createdAt": "2026-12-10T17:51:03.526Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-10T18:21:03.000Z"
+    "activationExpiresAt": "2026-12-10T18:21:03.000Z",
+    "supersededAt": "2026-12-10T18:01:40.275Z"
   },
   {
     "id": "PAY-RIDELESSCHAT-CC92CF5CA3E32E62",
@@ -61107,5 +61108,26 @@
     "createdAt": "2026-12-10T18:01:28.213Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-10T18:31:27.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-DB8DC96704983985",
+    "reference": "rc_1796925698988_0c112f434188",
+    "customerName": "Divine Favour",
+    "email": "peterchiamaka231@gmail.com",
+    "phone": "07026160222",
+    "passwordHash": "scrypt$f45a424c19563864bb331be70f137851$a02a2e230a7b59121ca4d64e3b8bec636014288c4093bc9856dac3a69cade205a12d54d11165e9fc267e3fc6324086ae99461543913d2c4988ab156167f46bab",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "3349426311",
+    "accountName": "TIME STONE PLC",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "e8be2149cf25c6836b4c482fbd99622792d53095f364fa7582b7b103fd6b10ca",
+    "activation": true,
+    "createdAt": "2026-12-10T18:01:40.275Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-10T18:31:40.000Z"
   }
 ]
