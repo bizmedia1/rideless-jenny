@@ -63733,12 +63733,13 @@
     "accountNumber": "2033425065",
     "accountName": "TIME STONE PLC",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "185bc66477d119154c8852ba291958723e55b6dcdd5129b02a051aebde628894",
     "activation": true,
     "createdAt": "2026-12-10T20:15:26.382Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-10T20:45:26.000Z"
+    "activationExpiresAt": "2026-12-10T20:45:26.000Z",
+    "supersededAt": "2026-12-10T20:22:12.332Z"
   },
   {
     "id": "PAY-RIDELESSCHAT-FB4938035C8421A1",
@@ -64358,5 +64359,26 @@
     "createdAt": "2026-12-10T20:22:05.189Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-10T20:52:04.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-BF4097071DEFB7D2",
+    "reference": "rc_1796934131542_5f5a65cc1c77",
+    "customerName": "Blessing Alfred",
+    "email": "alfredblessing169@gmail.com",
+    "phone": "09031180281",
+    "passwordHash": "scrypt$a22a112a7901f09f96f92b263e1a106c$00f1a8be378edb3fb72db86c086fce89ec2063cc3d102ff9b7f55cd0f97cfce82b34328d18858f9562756b4b6f26d5c314bd9749bcabef660fcd0c74c93da541",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "2422257062",
+    "accountName": "TIME STONE PLC",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "a16233f0412de156f062a19a8bfec2d3f0a6b6eb50862192716d8d74d2965c9b",
+    "activation": true,
+    "createdAt": "2026-12-10T20:22:12.332Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-10T20:52:12.000Z"
   }
 ]
