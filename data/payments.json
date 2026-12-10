@@ -56031,5 +56031,26 @@
     "createdAt": "2026-12-10T07:07:17.964Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-10T07:37:17.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-EC3752D335CCB2DE",
+    "reference": "rc_1796888775681_de9be690629d",
+    "customerName": "Chibuikem Innocent Sunday",
+    "email": "ichibuikem718@gmail.com",
+    "phone": "07030695191",
+    "passwordHash": "scrypt$86d22768cba7ae206873a29f5a14ad21$f349c11d71f18404f55c7db14b2c313d5da1c195e3ac7e2013b0fe916bd4e810c13096bed4a737fb08f751d9e75677697c5d9017a80e8772baaec44d588f4345",
+    "amount": 5200,
+    "amountKobo": 520000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "2894818112",
+    "accountName": "SKILLEDGE DIGITAL",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "53ea259e7e339a3c763b4089c9fb31cfd8b847c843dccf09b82215dea543f046",
+    "activation": true,
+    "createdAt": "2026-12-10T07:46:16.764Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-10T08:16:16.000Z"
   }
 ]
