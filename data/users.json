@@ -4775,5 +4775,16 @@
     "paymentId": "PAY-RIDELESSCHAT-B1FB0C7C34C51B40",
     "createdAt": "2026-12-10T20:39:53.602Z",
     "activatedAt": "2026-12-10T20:39:53.602Z"
+  },
+  {
+    "id": "RC-USER-D7EC6B3D2199DB98",
+    "fullName": "Khadija Garba",
+    "email": "khadijagarba4697@gmail.com",
+    "phone": "09010904697",
+    "passwordHash": "scrypt$49679b9da695261339f041d0fdfc00d1$1c78b648cd196902d53a85326a6e3eede3cb4897c56fe2c868b22e960684c11f6da82c3bc50c1337fa6ada15f15367f69d680d880f18d2af77616bea07024417",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-25B86ED90F17D5A3",
+    "createdAt": "2026-12-10T20:40:32.591Z",
+    "activatedAt": "2026-12-10T20:40:32.591Z"
   }
 ]
