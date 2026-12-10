@@ -63760,7 +63760,7 @@
     "customerName": "Victor Joseph",
     "email": "josephvictoreneojo842@gmail.com",
     "phone": "09050992676",
-    "passwordHash": "scrypt$94e4d5213f9fb82db3e5193c6e826cc9$be92abbe55b1fda964d2ecc8068b563b7e8e68e98c896f2fba8a8409f98ce09776bc719127898c8ae90a00b64d8779252bcbf3dd612cd6fe076bbbb4724cafa4",
+    "passwordHash": null,
     "amount": 5200,
     "amountKobo": 520000,
     "method": "paga",
@@ -63768,12 +63768,13 @@
     "accountNumber": "0864996284",
     "accountName": "TIME STONE PLC",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "approved",
     "statusTokenHash": "955b071c2892d858b03367d17f8f80c1b6ff9ab2104f06e161efb00045a6cb32",
     "activation": true,
     "createdAt": "2026-12-10T20:17:01.438Z",
-    "processedAt": null,
-    "activationExpiresAt": "2026-12-10T20:47:01.000Z"
+    "processedAt": "2026-12-10T20:18:29.583Z",
+    "activationExpiresAt": "2026-12-10T20:47:01.000Z",
+    "approvalSource": "movantra_webhook"
   },
   {
     "id": "PAY-RIDELESSCHAT-961CE69D708381C0",
