@@ -56563,12 +56563,13 @@
     "accountNumber": "2641993815",
     "accountName": "TIME STONE PLC",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "d118ce73c82ad06d1f0c5ad114af486c9994e06018ea48d71890a8876d359884",
     "activation": true,
     "createdAt": "2026-12-10T17:19:53.387Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-10T17:49:53.000Z"
+    "activationExpiresAt": "2026-12-10T17:49:53.000Z",
+    "supersededAt": "2026-12-10T17:28:42.214Z"
   },
   {
     "id": "PAY-RIDELESSCHAT-CE1C8549B33A8FBD",
@@ -57350,5 +57351,26 @@
     "createdAt": "2026-12-10T17:28:32.962Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-10T17:58:32.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-BA9C4B448CCCBBB1",
+    "reference": "rc_1796923721125_db43eb94e371",
+    "customerName": "Debby smile",
+    "email": "deborahletura@gmail.com",
+    "phone": "08157347008",
+    "passwordHash": "scrypt$fcb13ffb6bda8d482f542b4cbf595d37$4e193504cf48f15b9610427e26cdbf8bf534af1a06e14232e155a555bf5cb6696b1bd304328d9876474f46081e7aaa7720c20f74c4db66dab0aa688a512ff0b6",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "2721066570",
+    "accountName": "TIME STONE PLC",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "c13a05dc75fd0b7974284089258c53d36cef10cfccea32756c0a9c6d8970cec6",
+    "activation": true,
+    "createdAt": "2026-12-10T17:28:42.214Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-10T17:58:42.000Z"
   }
 ]
