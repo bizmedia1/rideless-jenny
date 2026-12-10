@@ -4643,5 +4643,16 @@
     "paymentId": "PAY-RIDELESSCHAT-0B9D18BB65C05896",
     "createdAt": "2026-12-10T20:27:08.490Z",
     "activatedAt": "2026-12-10T20:27:08.490Z"
+  },
+  {
+    "id": "RC-USER-88E6B1D1DF3A76A8",
+    "fullName": "Nworie benedicta nkechi",
+    "email": "bennygoodluck422@gmail.com",
+    "phone": "09044781669",
+    "passwordHash": "scrypt$d687c4037253e8661a9538fc0a61fab9$e7c68e0e0533570b609c11699975fde7111fdad4328587f202837cdc051ecc6cb61546c61dfe0569c23a83bf44642d750b47639e0ce3ca07713236e4bb02002e",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-8F51DDBA8E2DB734",
+    "createdAt": "2026-12-10T20:28:21.319Z",
+    "activatedAt": "2026-12-10T20:28:21.319Z"
   }
 ]
