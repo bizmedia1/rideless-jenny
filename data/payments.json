@@ -58388,12 +58388,13 @@
     "accountNumber": "0173890350",
     "accountName": "TIME STONE PLC",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "53de87300982c6dc2daa909fe600e3729eb35c89f0f493ab3c174ad48096555a",
     "activation": true,
     "createdAt": "2026-12-10T17:37:10.520Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-10T18:07:10.000Z"
+    "activationExpiresAt": "2026-12-10T18:07:10.000Z",
+    "supersededAt": "2026-12-10T18:09:24.774Z"
   },
   {
     "id": "PAY-RIDELESSCHAT-4B1A0DE52EB76763",
@@ -62108,5 +62109,26 @@
     "createdAt": "2026-12-10T18:08:48.285Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-10T18:38:46.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-061D918968A60969",
+    "reference": "rc_1796926163424_0cd80b9014e8",
+    "customerName": "maryann Chidera ezike",
+    "email": "chideralove500@gmail.com",
+    "phone": "09125270079",
+    "passwordHash": "scrypt$04ffc24ef4b2982e279eeb083ec3af94$64f97e4893d70eaeb7cd1a4c1dc1c0d355b6d5978a0becc4e2b1d62e7c8354aacd6c09ae2faa58820802bdc1ce18814a0a43a7f958dcd9e3c5c846b6408aabb1",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "3187923478",
+    "accountName": "TIME STONE PLC",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "c48a8f2f755e81bed7295dc251cd045936af62f0ec0b26e0460b09dd4e29dbf6",
+    "activation": true,
+    "createdAt": "2026-12-10T18:09:24.774Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-10T18:39:24.000Z"
   }
 ]
