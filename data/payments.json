@@ -65038,5 +65038,26 @@
     "createdAt": "2026-12-10T20:27:27.987Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-10T20:57:27.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-4325A1694E8230EA",
+    "reference": "rc_1796934451630_ea65bca2686a",
+    "customerName": "Miracle Isaac",
+    "email": "trinitysexyblessing@gmail.com",
+    "phone": "08141828232",
+    "passwordHash": "scrypt$f345a8f977251e3a0d86944ba735e0ee$50d8f2944044445d706ffcbb74e70368297126f6c70c40cd734814abaf90e2707daaaa2034dfa8adb3462ae54ce544066d4b500d276ea91bb4eb3d3520e2d2d8",
+    "amount": 5200,
+    "amountKobo": 520000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "1462348846",
+    "accountName": "TIME STONE PLC",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "bd206947d3f1d580dc43579b1263117955327938b10765ff664ba04d608db85a",
+    "activation": true,
+    "createdAt": "2026-12-10T20:27:32.650Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-10T20:57:32.000Z"
   }
 ]
