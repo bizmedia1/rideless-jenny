@@ -67509,5 +67509,26 @@
     "createdAt": "2026-12-10T21:19:10.670Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-10T21:49:10.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-39A88238B89C39E8",
+    "reference": "rc_1796937621536_2dc9db7417f8",
+    "customerName": "Anthonia favour Joseph",
+    "email": "johnboscoathonai@gmail.com",
+    "phone": "2349152388803",
+    "passwordHash": "scrypt$cc1b1f8d5e46dd26f22e61dabf7dcc68$fff493ef2af31c109ff2ec9874dfb03bb9a82a9ddbab417b399c3504b79e3de2c5a1a6e92b4eaf206ef2f542d8c89de83f99c4703a6d0416e988fd8cdf6ab763",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "2472359332",
+    "accountName": "TIME STONE PLC",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "5f1f1bfdb81757b9678cd5be55ccde409e519a7d5b3d2387d026139ed0941f63",
+    "activation": true,
+    "createdAt": "2026-12-10T21:20:22.525Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-10T21:50:22.000Z"
   }
 ]
