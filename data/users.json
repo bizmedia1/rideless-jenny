@@ -4841,5 +4841,16 @@
     "paymentId": "PAY-RIDELESSCHAT-94BD7E58CFB184F7",
     "createdAt": "2026-12-10T20:47:12.062Z",
     "activatedAt": "2026-12-10T20:47:12.062Z"
+  },
+  {
+    "id": "RC-USER-5AB18C5AA9F97A64",
+    "fullName": "Catherine",
+    "email": "hiifancatherine@gmail.com",
+    "phone": "09132197859",
+    "passwordHash": "scrypt$fdedcb2ac88789be8c5ea416e7ebb6b5$e72a434fb509328c4daf1dc5ae9686b50b326a5c801a24f799edc35df3bca1f813484b40338f06ce804b7665d5ce373a4cacd7f6e8886b43f55cb915de46e4e8",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-6196083A7D13C1C6",
+    "createdAt": "2026-12-10T20:48:11.397Z",
+    "activatedAt": "2026-12-10T20:48:11.397Z"
   }
 ]
