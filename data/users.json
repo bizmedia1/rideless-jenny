@@ -4929,5 +4929,16 @@
     "paymentId": "PAY-RIDELESSCHAT-02EFEFAF15263A64",
     "createdAt": "2026-12-10T21:00:03.359Z",
     "activatedAt": "2026-12-10T21:00:03.359Z"
+  },
+  {
+    "id": "RC-USER-8656088B6C160ACC",
+    "fullName": "Chukwuma Michael Okonkwo konkwo",
+    "email": "menforformed@gmail.com",
+    "phone": "08147621485",
+    "passwordHash": "scrypt$92d2c02880d3219d6c4913a6cca1cc80$c3c5fe02c322050636c83d420d49682a2c58fcf6db862f5eb67983f8adeca463446f8066a0511301701ee2d538a9c88c9437564edf572f5b1d55536e89b32894",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-CA5451D08C58FD56",
+    "createdAt": "2026-12-10T21:02:19.150Z",
+    "activatedAt": "2026-12-10T21:02:19.150Z"
   }
 ]
