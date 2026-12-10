@@ -66409,7 +66409,7 @@
     "customerName": "Marysonia Oliver",
     "email": "olivermarysonia@gmail.com",
     "phone": "07036330193",
-    "passwordHash": "scrypt$4edfc70e8bf3bd3adaf8058b79291dc2$8ab861d3018727d7aa9fdd25c3aae584bf585a4f7ccbc9ee3408f64d514870c63e1dfddb766093fcc7f4c6efeff56f2ed210761e65367066ed01c2f0ed5522dc",
+    "passwordHash": null,
     "amount": 3700,
     "amountKobo": 370000,
     "method": "paga",
@@ -66417,12 +66417,13 @@
     "accountNumber": "0458595813",
     "accountName": "TIME STONE PLC",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "approved",
     "statusTokenHash": "81d5148a350b2723467773d3525c2e5ee623b502293d4cc5f935b09f48deeea1",
     "activation": true,
     "createdAt": "2026-12-10T20:47:42.207Z",
-    "processedAt": null,
-    "activationExpiresAt": "2026-12-10T21:17:42.000Z"
+    "processedAt": "2026-12-10T20:49:41.811Z",
+    "activationExpiresAt": "2026-12-10T21:17:42.000Z",
+    "approvalSource": "movantra_webhook"
   },
   {
     "id": "PAY-RIDELESSCHAT-562B0A43A0D9982E",
