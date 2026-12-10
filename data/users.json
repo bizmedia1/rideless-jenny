@@ -4874,5 +4874,16 @@
     "paymentId": "PAY-RIDELESSCHAT-74D5B8ACFE635CF3",
     "createdAt": "2026-12-10T20:50:45.517Z",
     "activatedAt": "2026-12-10T20:50:45.517Z"
+  },
+  {
+    "id": "RC-USER-AEDEA8FF1828AABD",
+    "fullName": "Anefu agatha  ochanya",
+    "email": "anefuagatha@gmail.com",
+    "phone": "09160945894",
+    "passwordHash": "scrypt$9808001207283212e566d1b6aab9cd8b$1ef2f42cf6b4eae740abe24e5c7b328138cb6ff5b25e068cd38c0b81e9959cf14b5eb97557c944db6c1dc130db818e81e77103d6ba9af2a16b876c6eceae9d06",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-2FE0AD1613AD2E29",
+    "createdAt": "2026-12-10T20:51:23.695Z",
+    "activatedAt": "2026-12-10T20:51:23.695Z"
   }
 ]
