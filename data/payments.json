@@ -61656,12 +61656,13 @@
     "accountNumber": "2764486238",
     "accountName": "TIME STONE PLC",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "5ebc76a3fe17e74c544a8266f13752546f5d2c25867a9e4d2091fff262b170d4",
     "activation": true,
     "createdAt": "2026-12-10T18:05:30.372Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-10T18:35:30.000Z"
+    "activationExpiresAt": "2026-12-10T18:35:30.000Z",
+    "supersededAt": "2026-12-10T18:08:39.076Z"
   },
   {
     "id": "PAY-RIDELESSCHAT-74ED77C672AB40EB",
@@ -62064,5 +62065,26 @@
     "createdAt": "2026-12-10T18:08:35.828Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-10T18:38:35.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-7A4C64DA20AB4D39",
+    "reference": "rc_1796926117967_82c2e62f3e7c",
+    "customerName": "Sunday John Ozum",
+    "email": "ozumstarboyontop@gmail.com",
+    "phone": "09075800733",
+    "passwordHash": "scrypt$2e848d86bd70cbd22fb4e6ffaa9ed4f2$134756cf3150a1a1b6949515f7088a219751d69bd378cde3413a5893c80e0d986a6db561a65aa4808bc95f350c6ba0a36a7583b11b5bc96c9516df31e7695635",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "3749604373",
+    "accountName": "TIME STONE PLC",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "d81336e8b46bc8b46e106b73083efa82efb1a33f9628e7b8676b6aa96f11ae3e",
+    "activation": true,
+    "createdAt": "2026-12-10T18:08:39.076Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-10T18:38:38.000Z"
   }
 ]
