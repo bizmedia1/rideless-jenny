@@ -5138,5 +5138,16 @@
     "paymentId": "PAY-RIDELESSCHAT-FC0868848C1D289F",
     "createdAt": "2026-12-11T07:44:35.918Z",
     "activatedAt": "2026-12-11T07:44:35.918Z"
+  },
+  {
+    "id": "RC-USER-DAA59909FAFD1A7D",
+    "fullName": "Huraira Mahmudu",
+    "email": "hurairamahmudu@gmail.com",
+    "phone": "08142993275",
+    "passwordHash": "scrypt$6f69ce8474c36ad07e2fbbdf17c31d99$813f68ce1780f73a762d137be7bc1dd0ea9a26cb67cb284736aa903a584e24b7a1ff05b2a5d6e2c80d76f2378f79245992f3d8596854895a01a7ecb9b4ffd6b7",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-FDD4170D738927A9",
+    "createdAt": "2026-12-11T07:54:30.513Z",
+    "activatedAt": "2026-12-11T07:54:30.513Z"
   }
 ]
