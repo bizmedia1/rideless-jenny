@@ -62201,12 +62201,13 @@
     "accountNumber": "0312146913",
     "accountName": "TIME STONE PLC",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "b155e350dd801a20cf1c3f4bb55fae9ac5e997a70d44abf5bd8cfbbab0911fab",
     "activation": true,
     "createdAt": "2026-12-10T18:09:41.421Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-10T18:39:40.000Z"
+    "activationExpiresAt": "2026-12-10T18:39:40.000Z",
+    "supersededAt": "2026-12-11T08:44:12.942Z"
   },
   {
     "id": "PAY-RIDELESSCHAT-98DA2832D452EB32",
@@ -70775,5 +70776,26 @@
     "createdAt": "2026-12-11T08:42:10.905Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-11T09:12:10.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-F08E1ED8BCBA552B",
+    "reference": "rc_1796978651665_011ba96ce5f6",
+    "customerName": "Aisha Jibril Aliyu",
+    "email": "aishajibrilaliyu615@gmail.com",
+    "phone": "09063713124",
+    "passwordHash": "scrypt$a66400294dfabb82a49d83a1ecc3cc3a$00e3988a78d3e38bc3a34f598d9a43267832bf828c3e78f31000382941b21231892ba6841226dc1f398c34a0998668f8ff68bf188332741fb5559265ca44fa63",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "0659370471",
+    "accountName": "TIME STONE PLC",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "9be2260faf33d4adb215223f8353ab74b0e6001e68917552ba198abee9099009",
+    "activation": true,
+    "createdAt": "2026-12-11T08:44:12.942Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-11T09:14:12.000Z"
   }
 ]
