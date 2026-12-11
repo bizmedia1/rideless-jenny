@@ -5259,5 +5259,16 @@
     "paymentId": "PAY-RIDELESSCHAT-149B0BF85A82D7FB",
     "createdAt": "2026-12-11T12:51:40.063Z",
     "activatedAt": "2026-12-11T12:51:40.063Z"
+  },
+  {
+    "id": "RC-USER-658116397661FF2A",
+    "fullName": "Cecilia Yakubu",
+    "email": "yakubucece@gmail.com",
+    "phone": "2348089000633",
+    "passwordHash": "scrypt$b058244328095672c67deae4692ecfe0$44e1312cb81a078c93e8b962b0e8949df14067be55c3b2cbe1c77b4694afd0ea38ad21124ec0857e7370a24aa92370909b0c5ad930fe9436acc6fbd6b30ab8fd",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-ECCC9B9985397F5F",
+    "createdAt": "2026-12-11T12:55:24.884Z",
+    "activatedAt": "2026-12-11T12:55:24.884Z"
   }
 ]
