@@ -5215,5 +5215,16 @@
     "paymentId": "PAY-RIDELESSCHAT-23964766C5E23785",
     "createdAt": "2026-12-11T12:18:05.966Z",
     "activatedAt": "2026-12-11T12:18:05.966Z"
+  },
+  {
+    "id": "RC-USER-044C035A2CDD7EDE",
+    "fullName": "Paul Bartholomew",
+    "email": "pbartholomew388@gmail.com",
+    "phone": "08131121905",
+    "passwordHash": "scrypt$2fb2f0daf5eab85cb85198354d123840$58fb3eb31c27c9be4988fde1fc7cf5959f043981eacc169d1c7814d4e187fe64f59a1b39aca7fb908ddc8e1650d9397b51821b69230b3670333169f649ad32ea",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-3CCCB09D6767267E",
+    "createdAt": "2026-12-11T12:32:19.728Z",
+    "activatedAt": "2026-12-11T12:32:19.728Z"
   }
 ]
