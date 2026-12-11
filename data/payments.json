@@ -72528,7 +72528,7 @@
     "customerName": "Ayodele Priscilla oluwabusayomi",
     "email": "priscillaoluwabusayomi@gmail.com",
     "phone": "08142095236",
-    "passwordHash": "scrypt$1c14bab064d4223657a3302cebed2b25$fe2600910e4bffe4ed9f8467c90222bc532cc1899e93f35bf85b1cd15a65b6be0fb0c609e704a02f06fed49aaf8eea3f79d5c825668ff665e9b0c687ff10230d",
+    "passwordHash": null,
     "amount": 3700,
     "amountKobo": 370000,
     "method": "paga",
@@ -72536,12 +72536,13 @@
     "accountNumber": "1330628953",
     "accountName": "TIME STONE PLC",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "approved",
     "statusTokenHash": "cf2bb381cff6d238089ddb74c529cf6a34e80dfb16d3ca15c95a937bf91e6fa8",
     "activation": true,
     "createdAt": "2026-12-11T13:25:06.989Z",
-    "processedAt": null,
-    "activationExpiresAt": "2026-12-11T13:55:06.000Z"
+    "processedAt": "2026-12-11T13:25:55.097Z",
+    "activationExpiresAt": "2026-12-11T13:55:06.000Z",
+    "approvalSource": "movantra_webhook"
   },
   {
     "id": "PAY-RIDELESSCHAT-F7101F2384317225",
