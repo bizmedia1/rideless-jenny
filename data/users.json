@@ -5182,5 +5182,16 @@
     "paymentId": "PAY-RIDELESSCHAT-82E2C24971D2D5AB",
     "createdAt": "2026-12-11T11:14:35.056Z",
     "activatedAt": "2026-12-11T11:14:35.056Z"
+  },
+  {
+    "id": "RC-USER-147B2F40821406CC",
+    "fullName": "Agbudeloye Joshua",
+    "email": "agbudeloyejoshua83@gmail.com",
+    "phone": "09152186979",
+    "passwordHash": "scrypt$917ca1bf12e096e487b505fd15c786ed$7678c28b4a67f19168c61cd0f2c8139056e6345f0a142bead9c7b13b8b0a3e0086ff80edf26e5e830173fb69f241b48396d28d3cb6993c9281b0342d1347c643",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-A9ABD0AD3A6DDF88",
+    "createdAt": "2026-12-11T11:23:20.083Z",
+    "activatedAt": "2026-12-11T11:23:20.083Z"
   }
 ]
