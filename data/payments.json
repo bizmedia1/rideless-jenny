@@ -72396,7 +72396,7 @@
     "customerName": "James ufouma angel",
     "email": "jamesufoumaangel@gmail.com",
     "phone": "07044675047",
-    "passwordHash": "scrypt$df6cd58a0c8cbb9895038fb4b73894b0$84c6a40cd78365c3a3c21f3385bec184755429d03d363c3fdcd448ccacf4cfffbbd811b0d6e7fd7a36850352de26f09415c8b72b28fafecd786df53255ddfbda",
+    "passwordHash": null,
     "amount": 3700,
     "amountKobo": 370000,
     "method": "paga",
@@ -72404,12 +72404,13 @@
     "accountNumber": "2556799133",
     "accountName": "TIME STONE PLC",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "approved",
     "statusTokenHash": "0d8143df5d636000a2f175c75424aedcafe9a4da2ce7df3c542dbc84814a559f",
     "activation": true,
     "createdAt": "2026-12-11T12:48:37.549Z",
-    "processedAt": null,
-    "activationExpiresAt": "2026-12-11T13:18:37.000Z"
+    "processedAt": "2026-12-11T12:51:42.054Z",
+    "activationExpiresAt": "2026-12-11T13:18:37.000Z",
+    "approvalSource": "movantra_webhook"
   },
   {
     "id": "PAY-RIDELESSCHAT-E44CA086C9784106",
