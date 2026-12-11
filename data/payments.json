@@ -71870,7 +71870,7 @@
     "customerName": "Okechukwu Blessing",
     "email": "okechukwub456@gmail.com",
     "phone": "07047917320",
-    "passwordHash": "scrypt$bf93d4ef953579f0a8a3a5156cb22281$a4eaa7e2748879ead076cb70b7a0ef57d45f52edf89a28326d4fbaa14ba6887ba4ec6b0f1959cfb09cb741c7ea152bf866e6ce8d487f4695032c3c1228047a99",
+    "passwordHash": null,
     "amount": 3700,
     "amountKobo": 370000,
     "method": "paga",
@@ -71878,11 +71878,12 @@
     "accountNumber": "0072035067",
     "accountName": "TIME STONE PLC",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "approved",
     "statusTokenHash": "34a9adea6c931d9e5740c03a75bf0b1545009fbaf440df53ceb6f0d11be8dbe2",
     "activation": true,
     "createdAt": "2026-12-11T11:35:54.670Z",
-    "processedAt": null,
-    "activationExpiresAt": "2026-12-11T12:05:54.000Z"
+    "processedAt": "2026-12-11T11:38:31.974Z",
+    "activationExpiresAt": "2026-12-11T12:05:54.000Z",
+    "approvalSource": "movantra_webhook"
   }
 ]
