@@ -72371,7 +72371,7 @@
     "customerName": "Chidimma marycynthia",
     "email": "canyonwu775@gmail.com",
     "phone": "2349014058459",
-    "passwordHash": "scrypt$e6202aadb0b0010801fd29432388d23f$39894758b7d0b485d36bddb5f8f1c1ac17f4532cae741777782111a905034ce8e570f6565687dab34e6000e8c0769e884a9705240489939ee8e256df43e6b051",
+    "passwordHash": null,
     "amount": 3700,
     "amountKobo": 370000,
     "method": "paga",
@@ -72379,11 +72379,12 @@
     "accountNumber": "3416742111",
     "accountName": "TIME STONE PLC",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "approved",
     "statusTokenHash": "b19d54184fb9f9cce06e6d12c910b7aa418ef521fec5ca7bfd0147dec1676071",
     "activation": true,
     "createdAt": "2026-12-11T12:39:36.822Z",
-    "processedAt": null,
-    "activationExpiresAt": "2026-12-11T13:09:36.000Z"
+    "processedAt": "2026-12-11T12:43:34.129Z",
+    "activationExpiresAt": "2026-12-11T13:09:36.000Z",
+    "approvalSource": "movantra_webhook"
   }
 ]
