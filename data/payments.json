@@ -69701,5 +69701,26 @@
     "createdAt": "2026-12-11T06:25:29.588Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-11T06:55:29.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-AFAA567CEDB71DE8",
+    "reference": "rc_1796971368383_cadc58d75757",
+    "customerName": "Nkiruka Tina",
+    "email": "nkirukatina5@gmail.com",
+    "phone": "09071315033",
+    "passwordHash": "scrypt$539d7ae61b1cc9a473124b78a759232e$ac7b4592635b9b430a2521cf69e905d3e57ddbe673f5a5cb5470927874feccb92ca629d1b1dbfee1a0bb1aa1871b0e77f1a95ef487e9ef1b57bf1f974bf0bf49",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "0363370336",
+    "accountName": "TIME STONE PLC",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "e45965ac56c304f318b21941d8621f168232cc5834b40f3ea7e478891209b121",
+    "activation": true,
+    "createdAt": "2026-12-11T06:42:49.473Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-11T07:12:49.000Z"
   }
 ]
