@@ -5336,5 +5336,16 @@
     "paymentId": "PAY-RIDELESSCHAT-DC3D9B027DF7285B",
     "createdAt": "2026-12-11T14:23:03.460Z",
     "activatedAt": "2026-12-11T14:23:03.460Z"
+  },
+  {
+    "id": "RC-USER-8A7773857575F37D",
+    "fullName": "Mgbekei oritsematosan",
+    "email": "mgbekeigoodnesschukwualasu@gmail.com",
+    "phone": "08169292639",
+    "passwordHash": "scrypt$f181cc1014de1e16351ecec2868f3fc1$51ec117fcfc62b1519cf3d38efcf936912723b82defbf97ea78fb988e9cf6c7da1da1884b53c63a4a4096e86353f940daeb468d9388dcc9903e1eca2898ad31a",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-DD4E99B037D80675",
+    "createdAt": "2026-12-11T15:50:01.156Z",
+    "activatedAt": "2026-12-11T15:50:01.157Z"
   }
 ]
