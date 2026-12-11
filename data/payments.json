@@ -70441,12 +70441,13 @@
     "accountNumber": "1245514411",
     "accountName": "TIME STONE PLC",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "4a3b1082821eaff9ed3d66eab957c34ec80d1e8539efff929e809b1620a2b8a4",
     "activation": true,
     "createdAt": "2026-12-11T08:08:42.155Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-11T08:38:41.000Z"
+    "activationExpiresAt": "2026-12-11T08:38:41.000Z",
+    "supersededAt": "2026-12-11T08:14:59.807Z"
   },
   {
     "id": "PAY-RIDELESSCHAT-D3BAFB857CBD269B",
@@ -70555,5 +70556,26 @@
     "createdAt": "2026-12-11T08:14:35.357Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-11T08:44:35.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-B10E573F9A4CCE6B",
+    "reference": "rc_1796976898861_2499caed6e7f",
+    "customerName": "Pius promise",
+    "email": "piuspromise005@gmail.com",
+    "phone": "08117936661",
+    "passwordHash": "scrypt$ab73f303e59c714b1090d76b450a8f25$3817a6331df2eb98fdaf9447885c3f62d899e3518cc1cf3dd0b3a1e4f54c75c76accba7899331fae9828645947b926962e041968952ea871a5f4e2375f3f1267",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "3848875106",
+    "accountName": "TIME STONE PLC",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "39e1e486a6e3c832846848a39c96be575838cc72440c967a177421a2cf35df8f",
+    "activation": true,
+    "createdAt": "2026-12-11T08:14:59.807Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-11T08:44:59.000Z"
   }
 ]
