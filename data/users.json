@@ -5237,5 +5237,16 @@
     "paymentId": "PAY-RIDELESSCHAT-1CFCBBE0370FF945",
     "createdAt": "2026-12-11T12:36:47.646Z",
     "activatedAt": "2026-12-11T12:36:47.646Z"
+  },
+  {
+    "id": "RC-USER-2A4F5FCD3C6D59F2",
+    "fullName": "Chidimma marycynthia",
+    "email": "canyonwu775@gmail.com",
+    "phone": "2349014058459",
+    "passwordHash": "scrypt$e6202aadb0b0010801fd29432388d23f$39894758b7d0b485d36bddb5f8f1c1ac17f4532cae741777782111a905034ce8e570f6565687dab34e6000e8c0769e884a9705240489939ee8e256df43e6b051",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-CB8394742AAEEB49",
+    "createdAt": "2026-12-11T12:43:32.666Z",
+    "activatedAt": "2026-12-11T12:43:32.666Z"
   }
 ]
