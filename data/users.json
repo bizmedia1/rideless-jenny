@@ -5094,5 +5094,16 @@
     "paymentId": "PAY-RIDELESSCHAT-8758F230EF9B77C5",
     "createdAt": "2026-12-11T04:06:15.865Z",
     "activatedAt": "2026-12-11T04:06:15.865Z"
+  },
+  {
+    "id": "RC-USER-BC756ED7976D5EDB",
+    "fullName": "Dorcas Henry ukpong",
+    "email": "dorcasukpong002@gmail.com",
+    "phone": "07043541497",
+    "passwordHash": "scrypt$2656eae01a448c1186c35eb38c064e62$a459b2ef85dadced45a3c73c92088dce895bac970bfb608514bd825e1ceb4c1f14ca338f2382594af907720fdd63da55289f700f4cd51462f68b4a596b44785b",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-8C1EF281AA1236A4",
+    "createdAt": "2026-12-11T04:09:05.580Z",
+    "activatedAt": "2026-12-11T04:09:05.580Z"
   }
 ]
