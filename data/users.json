@@ -5171,5 +5171,16 @@
     "paymentId": "PAY-RIDELESSCHAT-FD73D86369192459",
     "createdAt": "2026-12-11T08:42:19.738Z",
     "activatedAt": "2026-12-11T08:42:19.738Z"
+  },
+  {
+    "id": "RC-USER-345427065982DFB7",
+    "fullName": "Pius promise",
+    "email": "piuspromise005@gmail.com",
+    "phone": "08117936661",
+    "passwordHash": "scrypt$0a1fc4d1e4ffb40df9807c50ca26524f$63f5d28a946d849a9aff5f564cba554d015fc32bdf8c8f8bf3b64ef056f3a599f64e3f728f5db3ce6aa5ba95619bc19322543ae4d947cad016fe4172e96b5b50",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-82E2C24971D2D5AB",
+    "createdAt": "2026-12-11T11:14:35.056Z",
+    "activatedAt": "2026-12-11T11:14:35.056Z"
   }
 ]
