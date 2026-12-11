@@ -70065,12 +70065,13 @@
     "accountNumber": "3868850754",
     "accountName": "TIME STONE PLC",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "886474cc662cd94e5f22d077a7231e60ea36bb3675e6ba1df1d6d9654f41aec8",
     "activation": true,
     "createdAt": "2026-12-11T07:32:55.681Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-11T08:02:55.000Z"
+    "activationExpiresAt": "2026-12-11T08:02:55.000Z",
+    "supersededAt": "2026-12-11T07:38:22.503Z"
   },
   {
     "id": "PAY-RIDELESSCHAT-FC0868848C1D289F",
@@ -70092,5 +70093,26 @@
     "createdAt": "2026-12-11T07:35:11.246Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-11T08:05:11.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-777E1E03A9293394",
+    "reference": "rc_1796974701313_8834329f9302",
+    "customerName": "Tyoade Felicia Ngohide",
+    "email": "ellaliciajames@gmail.com",
+    "phone": "09138988155",
+    "passwordHash": "scrypt$9494f59d67cd2171c639acf8785ef4fc$2d1ddc791b7acd6d1e4f02b79d86954397dae68c970f88d0b08597c6708ae8860dc8709f1e014c085a793ef161bc605442e5c53bb0624980d2a987cc3b9f5c5f",
+    "amount": 5200,
+    "amountKobo": 520000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "0976443500",
+    "accountName": "TIME STONE PLC",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "d3fdcd1a3a93e7da4ec1b7fe5671a3243f73af6b9bd2e477e1440ac43e5ff07b",
+    "activation": true,
+    "createdAt": "2026-12-11T07:38:22.503Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-11T08:08:22.000Z"
   }
 ]
