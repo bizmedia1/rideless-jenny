@@ -72263,7 +72263,7 @@
     "customerName": "Rinret All",
     "email": "rinretali519@gmail.com",
     "phone": "447079412587",
-    "passwordHash": "scrypt$2a29a2272c2086033b1b5f0d41ad575a$e60b8f1b46e88ef6ec9d9e503bcffdb5813986a10b5766864af8bfeecdafaa1afcca214c0e512ddadea4f4dec491c67d710c3698a1d3be88aefa6fd4e5697b3d",
+    "passwordHash": null,
     "amount": 3700,
     "amountKobo": 370000,
     "method": "paga",
@@ -72271,11 +72271,12 @@
     "accountNumber": "3664254815",
     "accountName": "TIME STONE PLC",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "approved",
     "statusTokenHash": "53fb658cfad8093b1ecce0aa80057573af442afa9856914866b9eea09bdda23e",
     "activation": true,
     "createdAt": "2026-12-11T12:31:04.375Z",
-    "processedAt": null,
-    "activationExpiresAt": "2026-12-11T13:01:02.000Z"
+    "processedAt": "2026-12-11T12:36:49.332Z",
+    "activationExpiresAt": "2026-12-11T13:01:02.000Z",
+    "approvalSource": "movantra_webhook"
   }
 ]
