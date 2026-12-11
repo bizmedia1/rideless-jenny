@@ -5325,5 +5325,16 @@
     "paymentId": "PAY-RIDELESSCHAT-6641F782242D6E90",
     "createdAt": "2026-12-11T13:59:52.887Z",
     "activatedAt": "2026-12-11T13:59:52.887Z"
+  },
+  {
+    "id": "RC-USER-9958F75945BC2F08",
+    "fullName": "Anyanwu Emmanuel chisom",
+    "email": "emmamoney184@gmail.com",
+    "phone": "07010302845",
+    "passwordHash": "scrypt$04bc322697548759bfc4476d2384cbb9$f0f72a1de5018e2f012a24e848f989d0e98fa0b5a042bf25d845323d302895aef48907f7591d2c74b54f745758eeeff405a36190b90182a826ff7ed9a321c981",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-DC3D9B027DF7285B",
+    "createdAt": "2026-12-11T14:23:03.460Z",
+    "activatedAt": "2026-12-11T14:23:03.460Z"
   }
 ]
