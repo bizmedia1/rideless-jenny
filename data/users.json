@@ -5270,5 +5270,16 @@
     "paymentId": "PAY-RIDELESSCHAT-ECCC9B9985397F5F",
     "createdAt": "2026-12-11T12:55:24.884Z",
     "activatedAt": "2026-12-11T12:55:24.884Z"
+  },
+  {
+    "id": "RC-USER-58B63E05420EDDB3",
+    "fullName": "Tyoade Felicia Ngohide",
+    "email": "ellaliciajames@gmail.com",
+    "phone": "09138988155",
+    "passwordHash": "scrypt$557c1068c3c58ee034cb7fe38b2e8267$09e44d89031664b4116d9bcbbedccd7867f1aa8f84529be79e6c01343ce61687442591fc543f8908896bed9ea15867c6738c6bcb3aff3d108f44721e4d6476eb",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-E6A20F28D47B7653",
+    "createdAt": "2026-12-11T13:03:13.597Z",
+    "activatedAt": "2026-12-11T13:03:13.597Z"
   }
 ]
