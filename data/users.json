@@ -5072,5 +5072,16 @@
     "paymentId": "PAY-RIDELESSCHAT-823318C9EEFA91CA",
     "createdAt": "2026-12-10T22:25:32.566Z",
     "activatedAt": "2026-12-10T22:25:32.566Z"
+  },
+  {
+    "id": "RC-USER-262B4EF88BFFD656",
+    "fullName": "Somto chukwu Precious",
+    "email": "somtochukwuprecious443@gmail.com",
+    "phone": "09065340304",
+    "passwordHash": "scrypt$10b22ab08fe126995d520837b20fffa4$ff4cf15869c7ce7fa702ba5905d2d11a2403876f207abf41a99865a30f93bf8578811d726b4f118e9a2bb7f3d56d222a33c22ddc8087119595e904fffaed8841",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-E8D54B1AF232DC52",
+    "createdAt": "2026-12-11T00:46:21.142Z",
+    "activatedAt": "2026-12-11T00:46:21.143Z"
   }
 ]
