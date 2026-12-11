@@ -5160,5 +5160,16 @@
     "paymentId": "PAY-RIDELESSCHAT-663E8279F83C71E6",
     "createdAt": "2026-12-11T07:59:02.811Z",
     "activatedAt": "2026-12-11T07:59:02.811Z"
+  },
+  {
+    "id": "RC-USER-FB0DB3CC789D4DAE",
+    "fullName": "Joseph Ohis",
+    "email": "johis1781@gmail.com",
+    "phone": "09059683482",
+    "passwordHash": "scrypt$f77a47b7d94f5f3311d69c9fddff514b$5174492ae393242ac044e1f9511c9f3455a16cca2e041107288c02408d50a8bc5b115831a7dc62962a57935ab0b1194fa6454701735aeb3df0977c558feefcb8",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-FD73D86369192459",
+    "createdAt": "2026-12-11T08:42:19.738Z",
+    "activatedAt": "2026-12-11T08:42:19.738Z"
   }
 ]
