@@ -5083,5 +5083,16 @@
     "paymentId": "PAY-RIDELESSCHAT-E8D54B1AF232DC52",
     "createdAt": "2026-12-11T00:46:21.142Z",
     "activatedAt": "2026-12-11T00:46:21.143Z"
+  },
+  {
+    "id": "RC-USER-A455EAE97529FB0B",
+    "fullName": "Stella Samuel",
+    "email": "stellasamuel392@gmail.com",
+    "phone": "08069526823",
+    "passwordHash": "scrypt$d4d7ed3852f1f26ee75baa9c6d99d6b6$d50c673a56eee0d30270a3a4c72313a113c5a8774ed4b1c347e3bdee5ab20e0b8f9052e58557c708f0c8cff71fa74330b3678b2d094301db46f83515f702233e",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-8758F230EF9B77C5",
+    "createdAt": "2026-12-11T04:06:15.865Z",
+    "activatedAt": "2026-12-11T04:06:15.865Z"
   }
 ]
