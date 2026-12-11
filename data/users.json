@@ -5248,5 +5248,16 @@
     "paymentId": "PAY-RIDELESSCHAT-CB8394742AAEEB49",
     "createdAt": "2026-12-11T12:43:32.666Z",
     "activatedAt": "2026-12-11T12:43:32.666Z"
+  },
+  {
+    "id": "RC-USER-EEAD65A1D7793AE1",
+    "fullName": "James ufouma angel",
+    "email": "jamesufoumaangel@gmail.com",
+    "phone": "07044675047",
+    "passwordHash": "scrypt$df6cd58a0c8cbb9895038fb4b73894b0$84c6a40cd78365c3a3c21f3385bec184755429d03d363c3fdcd448ccacf4cfffbbd811b0d6e7fd7a36850352de26f09415c8b72b28fafecd786df53255ddfbda",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-149B0BF85A82D7FB",
+    "createdAt": "2026-12-11T12:51:40.063Z",
+    "activatedAt": "2026-12-11T12:51:40.063Z"
   }
 ]
