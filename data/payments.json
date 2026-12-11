@@ -72747,7 +72747,7 @@
     "customerName": "Lazarus blessing",
     "email": "blazarus163@gmail.com",
     "phone": "08066236956",
-    "passwordHash": "scrypt$d34b8d4eb0a99ef850ba430eed2d4a65$49724e0c16b1ecdd91b4f1b903f9c4ad803d8b979175690d7cda7cb05ea470d0bb430d3e54985d863f264fe30eb05ec07ed3cb4603a822da58be00fa651ede91",
+    "passwordHash": null,
     "amount": 3700,
     "amountKobo": 370000,
     "method": "paga",
@@ -72755,11 +72755,12 @@
     "accountNumber": "0239162782",
     "accountName": "TIME STONE PLC",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "approved",
     "statusTokenHash": "48fbd36dd39ce4ba4c5a47d8a08c2ca2cd77d65822f7193e6eeccf180b7b409b",
     "activation": true,
     "createdAt": "2026-12-11T13:58:41.352Z",
-    "processedAt": null,
-    "activationExpiresAt": "2026-12-11T14:28:40.000Z"
+    "processedAt": "2026-12-11T13:59:54.383Z",
+    "activationExpiresAt": "2026-12-11T14:28:40.000Z",
+    "approvalSource": "movantra_webhook"
   }
 ]
