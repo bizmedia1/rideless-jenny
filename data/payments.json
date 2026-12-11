@@ -71837,12 +71837,13 @@
     "accountNumber": "2058896787",
     "accountName": "TIME STONE PLC",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "158877d0a18dc428b9b1eb7414240aa9cc723d17328a9bc069afc9ab9910eeb8",
     "activation": true,
     "createdAt": "2026-12-11T11:30:39.671Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-11T12:00:39.000Z"
+    "activationExpiresAt": "2026-12-11T12:00:39.000Z",
+    "supersededAt": "2026-12-11T11:54:59.243Z"
   },
   {
     "id": "PAY-RIDELESSCHAT-4A0DBD6813FB9719",
@@ -71993,5 +71994,26 @@
     "createdAt": "2026-12-11T11:46:38.097Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-11T12:16:37.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-BBAFDC26606CD760",
+    "reference": "rc_1796990098210_d183eb24c55f",
+    "customerName": "Rinret",
+    "email": "rinretali519@gmail.com",
+    "phone": "447079412587",
+    "passwordHash": "scrypt$7a42bc7582fb5617171ce84c252f264b$12853aea4e00480286c40dc57979f2697a091f86f60aab2e43dedfe0d9ecebf3573cb8bb85b5ff0f4ab75f749ef3b65cd0101a12ef7fb34030c89117ea91c9c1",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "0147665609",
+    "accountName": "TIME STONE PLC",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "721d6c8de4c48e20c4f6e5334fee03f4ed62d7269bd02782d250ca429da9883c",
+    "activation": true,
+    "createdAt": "2026-12-11T11:54:59.243Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-11T12:24:59.000Z"
   }
 ]
