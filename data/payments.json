@@ -70695,7 +70695,7 @@
     "customerName": "Joseph Ohis",
     "email": "johis1781@gmail.com",
     "phone": "09059683482",
-    "passwordHash": "scrypt$f77a47b7d94f5f3311d69c9fddff514b$5174492ae393242ac044e1f9511c9f3455a16cca2e041107288c02408d50a8bc5b115831a7dc62962a57935ab0b1194fa6454701735aeb3df0977c558feefcb8",
+    "passwordHash": null,
     "amount": 3700,
     "amountKobo": 370000,
     "method": "paga",
@@ -70703,12 +70703,13 @@
     "accountNumber": "0540541212",
     "accountName": "TIME STONE PLC",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "approved",
     "statusTokenHash": "84b8a7d96d470a2a1e8c1f0c009aedac5662f07e7402de3f39cf440b4969a11b",
     "activation": true,
     "createdAt": "2026-12-11T08:37:45.683Z",
-    "processedAt": null,
-    "activationExpiresAt": "2026-12-11T09:07:45.000Z"
+    "processedAt": "2026-12-11T08:42:21.223Z",
+    "activationExpiresAt": "2026-12-11T09:07:45.000Z",
+    "approvalSource": "movantra_webhook"
   },
   {
     "id": "PAY-RIDELESSCHAT-11839F417F8A39EC",
