@@ -69225,5 +69225,26 @@
     "createdAt": "2026-12-11T00:52:59.775Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-11T01:22:59.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-EAC2D123A8FF8BE0",
+    "reference": "rc_1796952538079_af2a50c2cda0",
+    "customerName": "Alobu precious chisom",
+    "email": "anayosunday999@gmail.com",
+    "phone": "09133000776",
+    "passwordHash": "scrypt$4a0dd379c652ea016a33e87f2f04730a$097eac7efa47cc63b79de04fb13c591033796486301b1537e961c6ce71ae44ece16bc9994f3c3658d9088c36a3ee1850b2ee243708876f57f70b6241606dbc32",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "1705300637",
+    "accountName": "TIME STONE PLC",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "b6ae5e3079cf38f20f92727df42b6a51e5736844378ff08b4558a99550a7d49f",
+    "activation": true,
+    "createdAt": "2026-12-11T01:28:59.233Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-11T01:58:59.000Z"
   }
 ]
