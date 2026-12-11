@@ -69009,12 +69009,13 @@
     "accountNumber": "2110150936",
     "accountName": "TIME STONE PLC",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "6167c0fa4b8abc02a315875a4440bc2535fb3036c06253549d207fe5a35a36de",
     "activation": true,
     "createdAt": "2026-12-10T22:59:46.179Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-10T23:29:45.000Z"
+    "activationExpiresAt": "2026-12-10T23:29:45.000Z",
+    "supersededAt": "2026-12-11T12:11:43.462Z"
   },
   {
     "id": "PAY-RIDELESSCHAT-757E1DCD585CD3B0",
@@ -72102,5 +72103,26 @@
     "createdAt": "2026-12-11T12:11:03.045Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-11T12:41:02.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-3C8F5D6FD5016CEE",
+    "reference": "rc_1796991099870_1846672150ae",
+    "customerName": "Asibi Zidon",
+    "email": "asibi533@gmail.com",
+    "phone": "08142506916",
+    "passwordHash": "scrypt$4a8025498b4949efe743800e3919dd47$3ffbf1fb9f6471c5364a95d5046df6bcf427c0e9b8ee633aaf6c22a21c6d89b345cfeb1808b8d692e9afe3aed8b6fcba4ea00472d2d15488be9a678c648ac662",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "3481043063",
+    "accountName": "TIME STONE PLC",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "30f9ecc748a01a71aa921d6baaa80aaac8e92720e5193aecd102c366357befe8",
+    "activation": true,
+    "createdAt": "2026-12-11T12:11:43.462Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-11T12:41:41.000Z"
   }
 ]
