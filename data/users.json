@@ -5193,5 +5193,16 @@
     "paymentId": "PAY-RIDELESSCHAT-A9ABD0AD3A6DDF88",
     "createdAt": "2026-12-11T11:23:20.083Z",
     "activatedAt": "2026-12-11T11:23:20.083Z"
+  },
+  {
+    "id": "RC-USER-A1DC52EFC01A3772",
+    "fullName": "Okechukwu Blessing",
+    "email": "okechukwub456@gmail.com",
+    "phone": "07047917320",
+    "passwordHash": "scrypt$bf93d4ef953579f0a8a3a5156cb22281$a4eaa7e2748879ead076cb70b7a0ef57d45f52edf89a28326d4fbaa14ba6887ba4ec6b0f1959cfb09cb741c7ea152bf866e6ce8d487f4695032c3c1228047a99",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-A406189B02992E6B",
+    "createdAt": "2026-12-11T11:38:30.544Z",
+    "activatedAt": "2026-12-11T11:38:30.544Z"
   }
 ]
