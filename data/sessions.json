@@ -2604,19 +2604,10 @@
     "expiresAt": 1799585491077
   },
   {
-    "id": "99b1bc61-01e6-4179-93a3-7fff6c6b0e60",
-    "tokenHash": "192a85b700992e88ecec010bb72464e5b614b844412abe514236303de614ebfa",
-    "userId": "RC-USER-EEAD65A1D7793AE1",
-    "paymentId": "PAY-RIDELESSCHAT-149B0BF85A82D7FB",
-    "createdAt": "2026-12-11T12:51:52.612Z",
-    "expiresAt": "2027-01-10T12:51:52.612Z"
-  },
-  {
-    "id": "aab4e2bd-1bac-4283-a86d-73f060a1705d",
-    "tokenHash": "487c9af86f8092d72c43e682cdab39b9666d75580251cd19f6cc82fde217b363",
-    "userId": "RC-USER-658116397661FF2A",
-    "paymentId": "PAY-RIDELESSCHAT-ECCC9B9985397F5F",
-    "createdAt": "2026-12-11T12:55:39.115Z",
-    "expiresAt": "2027-01-10T12:55:39.115Z"
+    "id": "9052ef64-3146-4eb2-8a27-2004ffaeb6bc",
+    "userId": "RC-USER-2140D4BDE3574A9F",
+    "tokenHash": "f17facf12d123e93af7c1466a2b437c2ca88eb303235e32ff7ccda0f290b033b",
+    "createdAt": "2026-12-11T12:55:40.780Z",
+    "expiresAt": 1799585740780
   }
 ]
