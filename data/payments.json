@@ -70179,12 +70179,13 @@
     "accountNumber": "2771690390",
     "accountName": "TIME STONE PLC",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "7d30d16b669fd90e2f8ae2accdd72141d94963614a3f1561420448aa8bf8f534",
     "activation": true,
     "createdAt": "2026-12-11T07:39:52.494Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-11T08:09:52.000Z"
+    "activationExpiresAt": "2026-12-11T08:09:52.000Z",
+    "supersededAt": "2026-12-11T07:52:18.626Z"
   },
   {
     "id": "PAY-RIDELESSCHAT-2C6E4366C57F020A",
@@ -70269,5 +70270,26 @@
     "createdAt": "2026-12-11T07:51:34.757Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-11T08:21:34.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-FDD4170D738927A9",
+    "reference": "rc_1796975537472_50bac866f63a",
+    "customerName": "Huraira Mahmudu",
+    "email": "hurairamahmudu@gmail.com",
+    "phone": "08142993275",
+    "passwordHash": "scrypt$6f69ce8474c36ad07e2fbbdf17c31d99$813f68ce1780f73a762d137be7bc1dd0ea9a26cb67cb284736aa903a584e24b7a1ff05b2a5d6e2c80d76f2378f79245992f3d8596854895a01a7ecb9b4ffd6b7",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "2549999126",
+    "accountName": "TIME STONE PLC",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "348525d48c5875d6a63c028762d2802e6cefbaf67d03aeba96b2dd6e9a0f98d7",
+    "activation": true,
+    "createdAt": "2026-12-11T07:52:18.626Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-11T08:22:18.000Z"
   }
 ]
