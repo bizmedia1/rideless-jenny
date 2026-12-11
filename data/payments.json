@@ -69738,12 +69738,13 @@
     "accountNumber": "3135302061",
     "accountName": "TIME STONE PLC",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "e6fedb1a01bf2bcee9ee8537d35fb5bd24f8ba4245adede90eda4841f05ea03b",
     "activation": true,
     "createdAt": "2026-12-11T06:44:06.478Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-11T07:14:06.000Z"
+    "activationExpiresAt": "2026-12-11T07:14:06.000Z",
+    "supersededAt": "2026-12-11T07:08:28.756Z"
   },
   {
     "id": "PAY-RIDELESSCHAT-3D35DAD6C8E76FC4",
@@ -69917,5 +69918,26 @@
     "createdAt": "2026-12-11T07:07:16.449Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-11T07:37:16.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-610F4B1ED8AD83F3",
+    "reference": "rc_1796972907350_ffe3b32dc19f",
+    "customerName": "Egbe Christiana Ugwo",
+    "email": "christianaegbe28@gmail.com",
+    "phone": "08146241389",
+    "passwordHash": "scrypt$5cecae3e2c41560ef39ec682c8833fc8$1fe22fce48d6d7fa15220584d6c7a532c0adb5bb134d89e42806bc06adc7ca4c051b4330530ef9392c2ba3776b76805eeb3ae9630de3dc9ba051459b165a80af",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "0303525031",
+    "accountName": "TIME STONE PLC",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "0060f6df67c11a99b388a706807752b3daaf5b2efa62bc295664f2dd9bc70dde",
+    "activation": true,
+    "createdAt": "2026-12-11T07:08:28.756Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-11T07:38:28.000Z"
   }
 ]
