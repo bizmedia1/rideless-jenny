@@ -5127,5 +5127,16 @@
     "paymentId": "PAY-RIDELESSCHAT-8C6CBA65303E4CE1",
     "createdAt": "2026-12-11T07:25:55.110Z",
     "activatedAt": "2026-12-11T07:25:55.110Z"
+  },
+  {
+    "id": "RC-USER-F80B49DB8F9A4E2F",
+    "fullName": "Blessing Regina Nwafor",
+    "email": "nwaforblessingregina2020@gmail.com",
+    "phone": "08127608987",
+    "passwordHash": "scrypt$a80cb390ea13ab89a79ad208f958a6c3$d042521663a5db881d39ae5adf64d4c6b14bb92f19dc2b48d07277bac73bb995464a6ab3994d8ceb90164bead188e7c9c01286eb403af48d8665e7413769b8e4",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-FC0868848C1D289F",
+    "createdAt": "2026-12-11T07:44:35.918Z",
+    "activatedAt": "2026-12-11T07:44:35.918Z"
   }
 ]
