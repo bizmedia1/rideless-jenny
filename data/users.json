@@ -5149,5 +5149,16 @@
     "paymentId": "PAY-RIDELESSCHAT-FDD4170D738927A9",
     "createdAt": "2026-12-11T07:54:30.513Z",
     "activatedAt": "2026-12-11T07:54:30.513Z"
+  },
+  {
+    "id": "RC-USER-6F0E7BDC23B39971",
+    "fullName": "Ruth oghenenyrovwo George",
+    "email": "ruthgeorge292@gmail.com",
+    "phone": "08141866570",
+    "passwordHash": "scrypt$eb3b9f3bfdb0fca6372d62ed04e01e5a$d29e066c988673e2aaaf1495a088bc156f82b9f410d900a9bb122b0ba00ba96c71493d5803464e9ebd677c43b7eb52b30801ca1afa51e2ce8fae8f84eab4fbff",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-663E8279F83C71E6",
+    "createdAt": "2026-12-11T07:59:02.811Z",
+    "activatedAt": "2026-12-11T07:59:02.811Z"
   }
 ]
