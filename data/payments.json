@@ -36832,12 +36832,13 @@
     "method": "paga",
     "provider": "movantra",
     "reference": "rc_1796232248683_90fedfb09d",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "f42952113f52b27aab722eb8f1587623fd960bcf38850d03bf402442f117cb35",
     "activation": true,
     "createdAt": "2026-12-02T17:24:09.689Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-02T18:14:09.689Z"
+    "activationExpiresAt": "2026-12-02T18:14:09.689Z",
+    "supersededAt": "2026-12-11T13:16:40.004Z"
   },
   {
     "id": "PAY-RIDELESSCHAT-0550820D2F1EB2AB",
@@ -72477,5 +72478,26 @@
     "processedAt": "2026-12-11T13:03:14.984Z",
     "activationExpiresAt": "2026-12-11T13:32:17.000Z",
     "approvalSource": "movantra_webhook"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-9C954648BFB516B8",
+    "reference": "rc_1796994998705_2b3484fd8908",
+    "customerName": "Peace Maurice dan",
+    "email": "peacemaurice110@gmail.com",
+    "phone": "09127146390",
+    "passwordHash": "scrypt$0cb5dc299a25d65bbcd11885cf442e28$5a10b8b0bf6bd2408eb94a9e6bcaa87c60e228eca2baced561a6211cb173ab2f9f929b0cf78a434d8c72ab24dba4e621c4664d7df7bedfefbbe59e58e38f228b",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "2540400490",
+    "accountName": "TIME STONE PLC",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "c224239dfa21da4e7509bcda55897959ba1b8ed2f090eb49ae9a5d8c05a1f075",
+    "activation": true,
+    "createdAt": "2026-12-11T13:16:40.004Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-11T13:46:39.000Z"
   }
 ]
