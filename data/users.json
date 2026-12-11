@@ -5281,5 +5281,16 @@
     "paymentId": "PAY-RIDELESSCHAT-E6A20F28D47B7653",
     "createdAt": "2026-12-11T13:03:13.597Z",
     "activatedAt": "2026-12-11T13:03:13.597Z"
+  },
+  {
+    "id": "RC-USER-ED991B0C4C63392B",
+    "fullName": "Ayodele Priscilla oluwabusayomi",
+    "email": "priscillaoluwabusayomi@gmail.com",
+    "phone": "08142095236",
+    "passwordHash": "scrypt$1c14bab064d4223657a3302cebed2b25$fe2600910e4bffe4ed9f8467c90222bc532cc1899e93f35bf85b1cd15a65b6be0fb0c609e704a02f06fed49aaf8eea3f79d5c825668ff665e9b0c687ff10230d",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-6B3588B66A7F864B",
+    "createdAt": "2026-12-11T13:25:53.473Z",
+    "activatedAt": "2026-12-11T13:25:53.473Z"
   }
 ]
