@@ -72462,7 +72462,7 @@
     "customerName": "Tyoade Felicia Ngohide",
     "email": "ellaliciajames@gmail.com",
     "phone": "09138988155",
-    "passwordHash": "scrypt$557c1068c3c58ee034cb7fe38b2e8267$09e44d89031664b4116d9bcbbedccd7867f1aa8f84529be79e6c01343ce61687442591fc543f8908896bed9ea15867c6738c6bcb3aff3d108f44721e4d6476eb",
+    "passwordHash": null,
     "amount": 3700,
     "amountKobo": 370000,
     "method": "paga",
@@ -72470,11 +72470,12 @@
     "accountNumber": "3304343040",
     "accountName": "TIME STONE PLC",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "approved",
     "statusTokenHash": "f7ba4d5db97938c4775b2965e51830a3f0b18c61075cd7e3f257b61ef18e8970",
     "activation": true,
     "createdAt": "2026-12-11T13:02:18.953Z",
-    "processedAt": null,
-    "activationExpiresAt": "2026-12-11T13:32:17.000Z"
+    "processedAt": "2026-12-11T13:03:14.984Z",
+    "activationExpiresAt": "2026-12-11T13:32:17.000Z",
+    "approvalSource": "movantra_webhook"
   }
 ]
