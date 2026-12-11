@@ -63547,12 +63547,13 @@
     "accountNumber": "0798623119",
     "accountName": "TIME STONE PLC",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "a8b8f347713105687580723791f7c533da47fc2048222cfa2c7a014155b2b624",
     "activation": true,
     "createdAt": "2026-12-10T20:05:34.297Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-10T20:35:33.000Z"
+    "activationExpiresAt": "2026-12-10T20:35:33.000Z",
+    "supersededAt": "2026-12-11T13:34:21.376Z"
   },
   {
     "id": "PAY-RIDELESSCHAT-77DEB044104FF1DE",
@@ -72630,5 +72631,26 @@
     "createdAt": "2026-12-11T13:31:59.229Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-11T14:01:58.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-AAF11414E40E2BF1",
+    "reference": "rc_1796996060257_869133cf59f5",
+    "customerName": "Comfort Pius unoja",
+    "email": "ezecomfort2026@gmail.com",
+    "phone": "08168022594",
+    "passwordHash": "scrypt$1787553f555c433f10420fe160ec5c34$70ece070fa93bffbd659ab6e0f941c2cc926839c179b228b0376ec8fbfbc0a06c0c1e53cb1ec980ec4a5d0d4fd97eceba6ac2b0865292c1d0c01059b6fb1cba3",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "0777349919",
+    "accountName": "TIME STONE PLC",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "89bcc620e8ea699ed52d54081cd0222493b8dcecf8f2c63c43a18731ce7cbba3",
+    "activation": true,
+    "createdAt": "2026-12-11T13:34:21.376Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-11T14:04:21.000Z"
   }
 ]
