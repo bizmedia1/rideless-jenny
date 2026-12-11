@@ -5105,5 +5105,16 @@
     "paymentId": "PAY-RIDELESSCHAT-8C1EF281AA1236A4",
     "createdAt": "2026-12-11T04:09:05.580Z",
     "activatedAt": "2026-12-11T04:09:05.580Z"
+  },
+  {
+    "id": "RC-USER-EDDC373D257DCF61",
+    "fullName": "Egbe Christiana Ugwo",
+    "email": "christianaegbe28@gmail.com",
+    "phone": "08146241389",
+    "passwordHash": "scrypt$5cecae3e2c41560ef39ec682c8833fc8$1fe22fce48d6d7fa15220584d6c7a532c0adb5bb134d89e42806bc06adc7ca4c051b4330530ef9392c2ba3776b76805eeb3ae9630de3dc9ba051459b165a80af",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-610F4B1ED8AD83F3",
+    "createdAt": "2026-12-11T07:09:36.846Z",
+    "activatedAt": "2026-12-11T07:09:36.846Z"
   }
 ]
