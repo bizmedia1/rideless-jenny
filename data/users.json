@@ -5303,5 +5303,16 @@
     "paymentId": "PAY-RIDELESSCHAT-AA2DEDC1736D480F",
     "createdAt": "2026-12-11T13:32:38.844Z",
     "activatedAt": "2026-12-11T13:32:38.844Z"
+  },
+  {
+    "id": "RC-USER-A5D38296F6EA3525",
+    "fullName": "Anyanwu blessing chidera",
+    "email": "veraanyanwu040@gmail.com",
+    "phone": "07013149236",
+    "passwordHash": "scrypt$dcabf4e28c60afece0a9e5e919c36542$e0c0761f79391b9da8ffefa35a8287590bfd1d340093c00145cbbda8cd8fdafaa909064c4c13ba616bc470e47f24dfd80518955063def9e4485114bf764b1064",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-F74FB1421BE56D5C",
+    "createdAt": "2026-12-11T13:56:17.628Z",
+    "activatedAt": "2026-12-11T13:56:17.628Z"
   }
 ]
