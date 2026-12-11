@@ -57043,12 +57043,13 @@
     "accountNumber": "2301981714",
     "accountName": "TIME STONE PLC",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "5b557157df5853249ec22fa7d7cee2ab870c5c4ebffdc76544ebb19de96e01cb",
     "activation": true,
     "createdAt": "2026-12-10T17:24:24.606Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-10T17:54:24.000Z"
+    "activationExpiresAt": "2026-12-10T17:54:24.000Z",
+    "supersededAt": "2026-12-11T07:32:44.902Z"
   },
   {
     "id": "PAY-RIDELESSCHAT-EECAEBB8A4E3566A",
@@ -70027,5 +70028,26 @@
     "createdAt": "2026-12-11T07:32:06.884Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-11T08:02:06.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-46D8CDCABF7531A9",
+    "reference": "rc_1796974363985_0799eaf0697a",
+    "customerName": "Ruth oghenenyrovwo George",
+    "email": "ruthgeorge292@gmail.com",
+    "phone": "08141866570",
+    "passwordHash": "scrypt$a45249b67e21a4f7a987d9d146b56609$fe780733309c923b2fb023f0b7ec9dacb5fd63003b70d7a8af59a0cb86d97589f4c3d2105d9d61f4ef622bf48358821839b7ad62731c6dacc666ed555e65bd42",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "2031196350",
+    "accountName": "TIME STONE PLC",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "99db407206661f4165dc68ff378639f521c537c46dc6f307d46f34f3da6030e5",
+    "activation": true,
+    "createdAt": "2026-12-11T07:32:44.902Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-11T08:02:44.000Z"
   }
 ]
