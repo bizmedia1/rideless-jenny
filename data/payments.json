@@ -69925,7 +69925,7 @@
     "customerName": "Egbe Christiana Ugwo",
     "email": "christianaegbe28@gmail.com",
     "phone": "08146241389",
-    "passwordHash": "scrypt$5cecae3e2c41560ef39ec682c8833fc8$1fe22fce48d6d7fa15220584d6c7a532c0adb5bb134d89e42806bc06adc7ca4c051b4330530ef9392c2ba3776b76805eeb3ae9630de3dc9ba051459b165a80af",
+    "passwordHash": null,
     "amount": 3700,
     "amountKobo": 370000,
     "method": "paga",
@@ -69933,11 +69933,12 @@
     "accountNumber": "0303525031",
     "accountName": "TIME STONE PLC",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "approved",
     "statusTokenHash": "0060f6df67c11a99b388a706807752b3daaf5b2efa62bc295664f2dd9bc70dde",
     "activation": true,
     "createdAt": "2026-12-11T07:08:28.756Z",
-    "processedAt": null,
-    "activationExpiresAt": "2026-12-11T07:38:28.000Z"
+    "processedAt": "2026-12-11T07:09:38.689Z",
+    "activationExpiresAt": "2026-12-11T07:38:28.000Z",
+    "approvalSource": "movantra_webhook"
   }
 ]
