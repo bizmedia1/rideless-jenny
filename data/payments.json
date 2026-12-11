@@ -60578,12 +60578,13 @@
     "accountNumber": "2918681348",
     "accountName": "TIME STONE PLC",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "3f2f64aeef173ea0629be0d0539181abbdfb3c885380161b65b4dd2705875376",
     "activation": true,
     "createdAt": "2026-12-10T17:57:33.319Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-10T18:27:32.000Z"
+    "activationExpiresAt": "2026-12-10T18:27:32.000Z",
+    "supersededAt": "2026-12-11T06:07:41.403Z"
   },
   {
     "id": "PAY-RIDELESSCHAT-352B38119201EDE0",
@@ -69594,5 +69595,26 @@
     "createdAt": "2026-12-11T06:01:52.577Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-11T06:31:52.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-74DC8F30E088BD1A",
+    "reference": "rc_1796969260127_be5d587ee3e7",
+    "customerName": "Anthony peace",
+    "email": "anthoonypeace@gmail.com",
+    "phone": "09068415268",
+    "passwordHash": "scrypt$705ccbb20ddcd2156736ef5455fc51ec$c93f8ba84128ea73e2d297e7881a728d2fb2a26fdddf0c1d26ceef761ee7febb475e5f225446cdaaa19733252d4f0610a735744a6ab9a48546000c895a2ddba9",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "0982601888",
+    "accountName": "TIME STONE PLC",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "2c15c2439faca0e3218e4d7a7592185e03ffc34d7215c50d358ab0ef84065f00",
+    "activation": true,
+    "createdAt": "2026-12-11T06:07:41.403Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-11T06:37:40.000Z"
   }
 ]
