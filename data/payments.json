@@ -72090,7 +72090,7 @@
     "customerName": "Chimamanda",
     "email": "d77137271@gmail.com",
     "phone": "07077327201",
-    "passwordHash": "scrypt$2c91a0c01e6693103941c5b4fd6fa4e3$2a5082400189b7ee79a0baf5e33270f236cb127e8f1502050afd11d155dfaf5124501d92d59b8e5f3c3f063a78332f9c630b201c8abb756f243ee9e575cfd73f",
+    "passwordHash": null,
     "amount": 3700,
     "amountKobo": 370000,
     "method": "paga",
@@ -72098,12 +72098,13 @@
     "accountNumber": "0765653235",
     "accountName": "TIME STONE PLC",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "approved",
     "statusTokenHash": "6a44332f25d022d56ccb513713431b8f87bdd84b05cfe118328a4207f50bec29",
     "activation": true,
     "createdAt": "2026-12-11T12:11:03.045Z",
-    "processedAt": null,
-    "activationExpiresAt": "2026-12-11T12:41:02.000Z"
+    "processedAt": "2026-12-11T12:18:07.295Z",
+    "activationExpiresAt": "2026-12-11T12:41:02.000Z",
+    "approvalSource": "movantra_webhook"
   },
   {
     "id": "PAY-RIDELESSCHAT-3C8F5D6FD5016CEE",
