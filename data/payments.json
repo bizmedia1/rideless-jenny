@@ -35422,12 +35422,13 @@
     "method": "paga",
     "provider": "movantra",
     "reference": "rc_1796212057907_34689738f5",
-    "status": "pending",
+    "status": "superseded",
     "statusTokenHash": "945e8b1a4c9783e4d58e0478e1d7ce38ee92ecdd3e43dec2ac14af8a05477509",
     "activation": true,
     "createdAt": "2026-12-02T11:47:39.331Z",
     "processedAt": null,
-    "activationExpiresAt": "2026-12-02T12:37:39.330Z"
+    "activationExpiresAt": "2026-12-02T12:37:39.330Z",
+    "supersededAt": "2026-12-11T12:51:09.932Z"
   },
   {
     "id": "PAY-RIDELESSCHAT-677C0668C18B7DA0",
@@ -72430,5 +72431,26 @@
     "createdAt": "2026-12-11T12:50:20.600Z",
     "processedAt": null,
     "activationExpiresAt": "2026-12-11T13:20:20.000Z"
+  },
+  {
+    "id": "PAY-RIDELESSCHAT-ECCC9B9985397F5F",
+    "reference": "rc_1796993468858_e171ceac69ea",
+    "customerName": "Cecilia Yakubu",
+    "email": "yakubucece@gmail.com",
+    "phone": "2348089000633",
+    "passwordHash": "scrypt$b058244328095672c67deae4692ecfe0$44e1312cb81a078c93e8b962b0e8949df14067be55c3b2cbe1c77b4694afd0ea38ad21124ec0857e7370a24aa92370909b0c5ad930fe9436acc6fbd6b30ab8fd",
+    "amount": 3700,
+    "amountKobo": 370000,
+    "method": "paga",
+    "provider": "movantra",
+    "accountNumber": "3370597332",
+    "accountName": "TIME STONE PLC",
+    "bankName": "Paga",
+    "status": "pending",
+    "statusTokenHash": "1c62602055cd32ba5582f43495b91e473ed6f6da9d6359959557062a11d03c39",
+    "activation": true,
+    "createdAt": "2026-12-11T12:51:09.932Z",
+    "processedAt": null,
+    "activationExpiresAt": "2026-12-11T13:21:09.000Z"
   }
 ]
