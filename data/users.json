@@ -5116,5 +5116,16 @@
     "paymentId": "PAY-RIDELESSCHAT-610F4B1ED8AD83F3",
     "createdAt": "2026-12-11T07:09:36.846Z",
     "activatedAt": "2026-12-11T07:09:36.846Z"
+  },
+  {
+    "id": "RC-USER-77EA6120F48044C2",
+    "fullName": "Ukaigwe maryann uchechi",
+    "email": "uchechiukaigwe@gmail.com",
+    "phone": "08168713959",
+    "passwordHash": "scrypt$5d3e83725192bd9a95b10ae02df5f30d$e742da7911b9bdd7338f08adc3789cb5f85d72be367889a1bf7896af9a2d61fabd815f1f7a01d11a13cc25ab023fe3e0b847bbc4654af3eca3c87d59c2162174",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-8C6CBA65303E4CE1",
+    "createdAt": "2026-12-11T07:25:55.110Z",
+    "activatedAt": "2026-12-11T07:25:55.110Z"
   }
 ]
