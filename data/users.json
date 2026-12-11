@@ -5204,5 +5204,16 @@
     "paymentId": "PAY-RIDELESSCHAT-A406189B02992E6B",
     "createdAt": "2026-12-11T11:38:30.544Z",
     "activatedAt": "2026-12-11T11:38:30.544Z"
+  },
+  {
+    "id": "RC-USER-5F27AD64208A4590",
+    "fullName": "Chimamanda",
+    "email": "d77137271@gmail.com",
+    "phone": "07077327201",
+    "passwordHash": "scrypt$2c91a0c01e6693103941c5b4fd6fa4e3$2a5082400189b7ee79a0baf5e33270f236cb127e8f1502050afd11d155dfaf5124501d92d59b8e5f3c3f063a78332f9c630b201c8abb756f243ee9e575cfd73f",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-23964766C5E23785",
+    "createdAt": "2026-12-11T12:18:05.966Z",
+    "activatedAt": "2026-12-11T12:18:05.966Z"
   }
 ]
