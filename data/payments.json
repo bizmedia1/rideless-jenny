@@ -69383,7 +69383,7 @@
     "customerName": "Stella Samuel",
     "email": "stellasamuel392@gmail.com",
     "phone": "08069526823",
-    "passwordHash": "scrypt$d4d7ed3852f1f26ee75baa9c6d99d6b6$d50c673a56eee0d30270a3a4c72313a113c5a8774ed4b1c347e3bdee5ab20e0b8f9052e58557c708f0c8cff71fa74330b3678b2d094301db46f83515f702233e",
+    "passwordHash": null,
     "amount": 3700,
     "amountKobo": 370000,
     "method": "paga",
@@ -69391,11 +69391,12 @@
     "accountNumber": "1114712931",
     "accountName": "TIME STONE PLC",
     "bankName": "Paga",
-    "status": "pending",
+    "status": "approved",
     "statusTokenHash": "5170986f3d92a61a302ad4f8e7d8d35c773ee4268755a6a9dcb0c0062de9519c",
     "activation": true,
     "createdAt": "2026-12-11T04:04:52.010Z",
-    "processedAt": null,
-    "activationExpiresAt": "2026-12-11T04:34:51.000Z"
+    "processedAt": "2026-12-11T04:06:17.807Z",
+    "activationExpiresAt": "2026-12-11T04:34:51.000Z",
+    "approvalSource": "movantra_webhook"
   }
 ]
