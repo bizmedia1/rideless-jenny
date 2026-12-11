@@ -5292,5 +5292,16 @@
     "paymentId": "PAY-RIDELESSCHAT-6B3588B66A7F864B",
     "createdAt": "2026-12-11T13:25:53.473Z",
     "activatedAt": "2026-12-11T13:25:53.473Z"
+  },
+  {
+    "id": "RC-USER-B6FB5A56A826811D",
+    "fullName": "Glory Joseph",
+    "email": "josephglory821@gmail.com",
+    "phone": "07078576199",
+    "passwordHash": "scrypt$cd4ce38a4de3ac7bd856375fad9d0d52$a16fa3c570165ac7ca3a0b3aaf850238142b5806716440bdbdec813a8652e77bc577f09d71fc7f4b411990f5080a82089e5bfb3689e861ece17fa159c47ba044",
+    "status": "active",
+    "paymentId": "PAY-RIDELESSCHAT-AA2DEDC1736D480F",
+    "createdAt": "2026-12-11T13:32:38.844Z",
+    "activatedAt": "2026-12-11T13:32:38.844Z"
   }
 ]
