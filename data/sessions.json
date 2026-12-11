@@ -2525,5 +2525,12 @@
     "tokenHash": "60c312a910c5deacaad0362c7ecd081bea9ab727e34f0aa47d675934ed6cf2e6",
     "createdAt": "2026-12-11T08:56:26.035Z",
     "expiresAt": 1799571386035
+  },
+  {
+    "id": "a9cc00c0-c665-4e15-a0fb-c888c17e3369",
+    "userId": "RC-USER-DE7F2A3F5FF692B4",
+    "tokenHash": "2f397c2702efd5b840df12766713e22e42bfa7412c139461fbdbd71efc589500",
+    "createdAt": "2026-12-11T10:00:24.449Z",
+    "expiresAt": 1799575224449
   }
 ]
